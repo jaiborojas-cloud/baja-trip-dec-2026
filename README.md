@@ -50,8 +50,8 @@ El flujo `.github/workflows/pages.yml` ejecuta pruebas y build y publica `dist` 
 - Confirmar duración y regreso de Espíritu Santo + Balandra del 16: cita 10:45, salida 11:00, regreso habitual 17:30. El operador anuncia 6 horas, pero esa franja abarca 6 h 30 min. Saldo explícito $2,200.
 - Pago, confirmación y horarios de persona 2 y números de vuelo de Volaris; tolerancia de recogida, garantía, combustible y traslado de Álamo.
 - Horarios de entrada/salida y condiciones de Proyecto Palmita (antes Hotel Palmitas); estancia 19–20 dic y pago ya recuperados.
-- Hospedaje 16–17 y 17–18; Zar 16–17 es una alternativa. Plaza Doradas 15–16 confirmado, $1,500 por pagar en hotel.
-- Tour de Loreto del 17 propuesto; recuperar detalles y confirmación.
+- Hospedaje 16–17 (One previsto por el usuario, aún propuesto) y 17–18. Zar adicional se conserva como alternativa histórica. Plaza Doradas 15–16 confirmado, $1,500 por pagar en hotel.
+- Cumpleaños el 17: priorizar celebración y traslados de día; actividad, hospedaje y tour de Loreto por resolver.
 - Compatibilidad entre salida de Oasis en Loreto y turno de Balandra el 19.
 
 No hay coordenadas exactas verificadas de hoteles, rutas viales calculadas ni tiempos de traslado confirmados.
@@ -63,3 +63,16 @@ Se revisó el chat “Auditoría del viaje” (cinco intercambios accesibles). S
 ## Validación de esta entrega
 
 Pruebas de integridad, anticipos, totales e itinerario mediante `npm test`. `npm run build`: aprobado, con service worker y 7 entradas de precaché. La vista previa del navegador integrado falló por timeout hacia localhost; revisión visual móvil y funcionamiento offline real pendientes. Implementación desarrollada en `codex/dashboard-inicial` e integrada sobre el historial remoto existente. GitHub Pages ya está configurado para GitHub Actions en baja.nodorelacional.com. El usuario autorizó explícitamente la publicación de los datos acumulados de tour, vuelos, auto y pagos el 2 dic 2026. La revisión más reciente aprobó 11 pruebas y el build de producción.
+
+
+## Logística de cada actividad
+
+Revisar todos los traslados, incluidos hotel/estacionamiento–muelle, espera de taxi, acceso final y equipaje. Registrar fuente, fecha y margen; evitar recorridos largos de noche. No afirmar estacionamiento seguro solo por reseñas. Confirmar control de acceso, personal, horario, tarifa y SUV.
+
+MANGLE: dirección corroborada en directorios; reputación favorable con evidencia limitada y vigilancia sin verificar. Ruta OSM de referencia al muelle: 2.36 km a pie (31.4 min teóricos; prever 40–45) o 2.50 km por calles (prever 10–15 min en taxi más 10–15 de espera). Añadir estacionar y acceso final. Detalle y fuentes en trip.json, sección transfers. No se dispone de tráfico en vivo ni tarifa confirmada.
+
+
+Uber opera en La Paz, BCS, verificado el 2 dic 2026 en https://www.uber.com/global/en/r/cities/la-paz-bs-mx/ . Registrado como alternativa MANGLE–muelle. Precio, recogida y disponibilidad concreta se consultan en la app; el margen de espera del plan no es ETA observado ni garantía de auto. Mantener taxi alternativo.
+
+
+Regla nocturna explícita: máximo 60 minutos por traslado, preferiblemente menos de 30, sin imponer ese límite al manejo diurno. El itinerario local del 16 propone salir de Plaza Doradas a las 06:25 BCS (salida solar de referencia 06:52), con alternativas One o MANGLE antes de cita 10:45. Planes condicionales, no horarios garantizados: confirmar estacionamiento y equipaje, controlar espera del transporte y recalcular ante retrasos. Fuentes y desglose en departurePlans/transfers de trip.json.

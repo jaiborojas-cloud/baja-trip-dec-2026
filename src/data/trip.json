@@ -258,7 +258,7 @@
       "end": "2026-12-17",
       "time": null,
       "place": "La Paz",
-      "note": "Alternativa en evaluación; no es una reservación confirmada.",
+      "note": "Alternativa en evaluación; no es una reservación confirmada. Actualización 02 dic: el usuario ahora prevé One para esa noche. Se conserva esta alternativa histórica sin interpretarla como reserva.",
       "source": "Brief del usuario · 02 dic 2026"
     },
     {
@@ -357,7 +357,7 @@
       "end": "2026-12-16",
       "time": null,
       "place": "San José del Cabo",
-      "note": "Reserva confirmada en captura del usuario para 15–16 dic, contextualizada en el viaje de 2026. Importe $1,500 MXN por pagar en el hotel, confirmado por el usuario. Entrada desde 15:00 y salida hasta 12:00, hora local BCS UTC−7. La salida máxima no es la hora prevista de partida: el 16 hay cita 10:45 en el Muelle Fiscal de La Paz. Estacionamiento gratuito y recepción 24/7 según captura. Sin dirección exacta ni coordenadas verificadas. No se publican imagen, correo ni número de itinerario.",
+      "note": "Reserva confirmada en captura del usuario para 15–16 dic, contextualizada en el viaje de 2026. Importe $1,500 MXN por pagar en el hotel, confirmado por el usuario. Entrada desde 15:00 y salida hasta 12:00, hora local BCS UTC−7. La salida máxima no es la hora prevista de partida: el 16 hay cita 10:45 en el Muelle Fiscal de La Paz. Estacionamiento gratuito y recepción 24/7 según captura. Sin dirección exacta ni coordenadas verificadas. No se publican imagen, correo ni número de itinerario. Plan propuesto del 16: salida 06:25 para llegar al tour pasando por One o MANGLE; ver plan completo del día. Check-out y pago pendientes deben resolverse antes de salir.",
       "source": "Captura y mensajes del usuario · 02 dic 2026 · importe y pago en hotel",
       "hotelDetails": {
         "checkInTime": "15:00",
@@ -372,6 +372,34 @@
           "Servicio de limpieza"
         ]
       }
+    },
+    {
+      "id": "one-lapaz",
+      "title": "One La Paz · intención de reserva",
+      "kind": "hotel",
+      "status": "propuesto",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": null,
+      "place": "La Paz",
+      "note": "El usuario planea reservar del 16 al 17 por su cercanía al muelle. No consta reserva realizada, importe, pago, horarios ni ubicación exacta verificada. Confirmar si permiten dejar auto y equipaje antes del check-in para asistir al tour del 16. La cercanía es el motivo indicado por el usuario, no una distancia verificada.",
+      "source": "Mensaje del usuario · 02 dic 2026 · intención de reservar"
+    },
+    {
+      "id": "mangle-parking",
+      "title": "Estacionamiento MANGLE · plan B",
+      "kind": "estacionamiento",
+      "status": "propuesto",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-16",
+      "end": null,
+      "time": null,
+      "place": "Héroes de Independencia, Zona Central, 23000 La Paz, BCS",
+      "note": "Dirección aportada por el usuario y corroborada en directorios; sin número exterior. Monitor ubica la calle entre 5 de Febrero y Antonio Navarro. El Centinela publica ubicación 24.145823,-110.317607 y 5/5 sin muestra de opiniones verificable; anuncia 24 h, no confirmado directamente. Tres reseñas positivas de hace un año en la captura, sin evidencia suficiente para garantizar seguridad. Confirmar acceso controlado, personal presente, cámaras, custodia/condiciones, cupo SUV, precio y retiro después de 18:00 (regreso habitual del tour 17:30 más traslado). No dejar equipaje visible; priorizar guardaequipaje autorizado del hotel. MANGLE y 4 Molinos son establecimientos distintos. Ruta al muelle: 2.36 km/31.4 min a pie calculados, planear 40–45; en taxi 2.50 km, planear 10–15 min de recorrido más 10–15 de espera, sin tráfico en vivo. Los puntos del directorio y acceso al muelle requieren validar la entrada y encuentro exactos. Plan B no reservado ni pagado. Uber opera en La Paz según fuente oficial consultada el 02 dic 2026; alternativa de traslado registrada sin confirmar tarifa ni vehículo disponible.",
+      "source": "Usuario, Monitor y El Centinela; cálculo OSRM/OpenStreetMap · 02 dic 2026"
     }
   ],
   "places": [
@@ -456,6 +484,18 @@
     {
       "id": "plaza-doradas-payment",
       "title": "Pagar $1,500 en Plaza Doradas y planear salida diurna del 16 hacia La Paz"
+    },
+    {
+      "id": "birthday-17",
+      "title": "Planear cumpleaños del 17 y hospedaje 17–18, con traslados de día"
+    },
+    {
+      "id": "mangle-parking",
+      "title": "Confirmar MANGLE: tarifa, horario de retiro, cupo SUV, control/vigilancia, equipaje y taxi"
+    },
+    {
+      "id": "uber-lapaz",
+      "title": "Comprobar tarifa, disponibilidad y punto de recogida Uber en La Paz; mantener taxi alternativo"
     }
   ],
   "decisions": [
@@ -518,11 +558,217 @@
       "date": "2026-12-02",
       "title": "Plaza Doradas confirmado para 15–16; pago en hotel",
       "detail": "Captura del usuario: Hotel Boutique Plaza Doradas, San José del Cabo, entrada 15 dic desde 15:00 y salida 16 dic hasta 12:00; año contextualizado en viaje de 2026. Habitación Confort King, estacionamiento gratis y recepción 24/7. Usuario informa importe $1,500 y pago pendiente en hotel. Se registra una sola vez como saldo explícito, sin marcarlo pagado ni como reemplazo destructivo de Zar cancelado. Sin imagen ni identificadores personales. Quedan noches 16–17 y 17–18 por reservar. Totales históricos conocidos $27,222.18; pagos brutos $18,115.18; saldos explícitos $3,700 (Baja Vice $2,200 y hotel $1,500)."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "One propuesto y cumpleaños del 17 como prioridad",
+      "detail": "El usuario planea reservar One La Paz del 16 al 17 por cercanía al muelle; se registra intención, no reserva confirmada. Importe, pago y posibilidad de estacionar antes del check-in por confirmar. La noche 17–18 sigue sin definir. Se registra el 17 como cumpleaños sin nombre de viajera en archivos públicos; debe guiar celebración, hospedaje y traslados diurnos. No se reservan restaurantes ni se confirma un tour. Zar adicional se conserva como propuesta histórica, con nota de preferencia actual por One."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "MANGLE como alternativa de estacionamiento del 16",
+      "detail": "Usuario propone Estacionamiento MANGLE desde una captura de Maps. Se registra plan B, propuesto y sin importe, horario, dirección exacta ni coordenadas confirmadas. Mantener One como primera opción solo si autoriza estacionar antes del check-in. Verificar disponibilidad, precio, horario para recuperar auto tras el tour y traslado al muelle. En el mapa también figura 4 Molinos, establecimiento distinto. No se incorporan nombres ni reseñas de terceros ni se infiere una garantía de seguridad. No se reserva ni se publica la imagen."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Logística completa y evaluación de MANGLE",
+      "detail": "Usuario exige revisar todos los traslados y estacionamiento con resguardo, no solo distancias entre ciudades. Regla añadida a AGENTS. Dirección MANGLE corroborada; directorio anuncia 5/5 y 24 h sin muestra ni confirmación directa. No se garantiza vigilancia. Rutas de referencia OSM: a pie 2355.9 m y 31.4 min; automóvil 2495.6 m y 2.45 min teóricos, reemplazados para planear por 10–15 min urbanos más 10–15 de espera. Caminata con margen 40–45 min. Los intervalos son estimaciones, no citas. Faltan tarifa, cupo, control de acceso y guardaequipaje. No se publican reseñas personales ni se reservan servicios."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Uber verificado en La Paz",
+      "detail": "Fuente oficial Uber para La Paz, Baja California Sur confirma operación y advierte posibles esperas mayores que en ciudades grandes. Se registra alternativa MANGLE–Muelle Fiscal con misma ruta OSM, sin tarifa ni reserva. Margen de espera propuesto 15–30 min no es un ETA observado. No se extrapolan permisos o disponibilidad de recogida en aeropuertos. Mantener taxi alternativo y objetivo de llegar antes de las 10:45."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Regla nocturna y salida propuesta del 16 a las 06:25",
+      "detail": "El usuario aclara que máximo 1 hora y preferencia menos de 30 min se refieren a conducción nocturna, no a todo el traslado. Regla añadida a AGENTS y datos. Sol 06:52 San José el 16 según timeanddate. Salida 06:25 implica 27 min previos como referencia, sin prometer luz o visibilidad en todo el recorrido. OSM desde Plaza Doradas: One 187.36 km/152.49 min, MANGLE 185.99 km/150.42 min por MEX 1D/MEX 19. Plan de conducción 165–180 min más estacionar/equipaje y acceso final; One a muelle 1.04 km/13.83 min peatonales, planear 20 más5. One permite margen mayor si autoriza entrega de auto y equipaje antes de check-in. MANGLE más espera Uber30 y recorrido15 deja solo10 min antes de cita10:45. Condiciones por confirmar, no promesa de puntualidad. No se modifican reservas."
     }
   ],
   "timeNotice": {
     "text": "Baja California Sur (SJD, La Paz y Loreto) tiene una hora menos que Guanajuato (BJX) en las fechas del viaje: UTC−7 frente a UTC−6. Cada vuelo se muestra en hora local de su aeropuerto. Tours y citas en BCS se consultan en hora local de BCS: cita 10:45 en La Paz equivale a 11:45 en BJX. Verifica la hora del teléfono al llegar; no vuelvas a restar una hora a la llegada indicada en el boleto.",
     "sourceUrl": "https://www.cenam.mx/hora_oficial/Default2.aspx",
     "verifiedOn": "2026-12-02"
-  }
+  },
+  "importantDates": [
+    {
+      "date": "2026-12-17",
+      "title": "Cumpleaños",
+      "note": "Prioridad para planear la celebración y el hospedaje del 17–18. Evitar traslados largos de noche y reservar tiempo para disfrutar el día. Lugar, cena, actividad y horario aún por decidir.",
+      "source": "Mensaje del usuario · 02 dic 2026 · sin nombres en datos públicos"
+    }
+  ],
+  "transfers": [
+    {
+      "id": "mangle-muelle-walk",
+      "date": "2026-12-16",
+      "origin": "Estacionamiento MANGLE",
+      "destination": "Acceso Muelle Fiscal de La Paz",
+      "mode": "a pie",
+      "distanceMeters": 2355.9,
+      "calculatedMinutes": 31.41,
+      "planningMinutesMin": 40,
+      "planningMinutesMax": 45,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.317607,24.145823;-110.318436,24.161194?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Puntos de referencia: directorio MANGLE y acceso al muelle publicado en MAPS.ME. Ruta peatonal OSM, sin comprobación de accesibilidad de todas las banquetas. Añadir 15–20 min para estacionar y guardar equipaje antes de caminar y 5 min de acceso final. Objetivo propuesto llegar al muelle 10:25, cita confirmada 10:45; salir de MANGLE 09:40–09:45. No es horario contratado."
+    },
+    {
+      "id": "mangle-muelle-taxi",
+      "date": "2026-12-16",
+      "origin": "Estacionamiento MANGLE",
+      "destination": "Acceso Muelle Fiscal de La Paz",
+      "mode": "taxi",
+      "distanceMeters": 2495.6,
+      "calculatedMinutes": 2.45,
+      "planningMinutesMin": 10,
+      "planningMinutesMax": 15,
+      "waitingMinutesMin": 10,
+      "waitingMinutesMax": 15,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.317607,24.145823;-110.318436,24.161194?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "El motor devuelve 2.45 min teóricos: no se usa como tiempo real urbano. Plan prudente: 10–15 min de recorrido más 10–15 de espera; añadir 15–20 para estacionar y 5 de caminata final. Llegada propuesta al estacionamiento 09:40 y taxi listo para solicitar a las 10:00, con objetivo muelle 10:25–10:35 y cita 10:45. No incluye tráfico en vivo ni tarifa; verificar accesos y disponibilidad. Regreso requiere volver a calcular y confirmar hora del tour."
+    },
+    {
+      "id": "mangle-muelle-uber",
+      "date": "2026-12-16",
+      "origin": "Estacionamiento MANGLE",
+      "destination": "Acceso Muelle Fiscal de La Paz",
+      "mode": "Uber",
+      "distanceMeters": 2495.6,
+      "calculatedMinutes": 2.45,
+      "planningMinutesMin": 10,
+      "planningMinutesMax": 15,
+      "waitingMinutesMin": 15,
+      "waitingMinutesMax": 30,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.317607,24.145823;-110.318436,24.161194?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Uber confirma que opera en La Paz, BCS, y advierte que las recogidas pueden tardar más que en ciudades grandes. Opción para MANGLE–Muelle Fiscal, sin viaje reservado. Ruta vial OSM de referencia: 2.50 km; prever 10–15 min en vehículo y reservar un margen orientativo de 15–30 min para asignación/recogida, no un ETA real de la app. Añadir estacionar/equipaje y acceso final. Consultar tarifa, punto permitido de recogida y disponibilidad en la app ese día; no hay precio confirmado. Si no se asigna auto con margen para cita 10:45, activar taxi acordado; caminata requiere 40–45 min y no sirve como alternativa de último minuto.",
+      "providerSourceUrl": "https://www.uber.com/global/en/r/cities/la-paz-bs-mx/"
+    },
+    {
+      "id": "plaza-one-drive",
+      "date": "2026-12-16",
+      "origin": "Hotel Boutique Plaza Doradas",
+      "destination": "One La Paz (propuesto)",
+      "mode": "auto",
+      "distanceMeters": 187358.7,
+      "calculatedMinutes": 152.49,
+      "planningMinutesMin": 165,
+      "planningMinutesMax": 180,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-109.70295630,23.06246986;-110.31343,24.15503?overview=false&steps=true",
+      "checkedOn": "2026-12-02",
+      "note": "Ruta OSM consultada por MEX 1, MEX 1D y MEX 19. Sin tráfico en vivo. Coordenadas publicadas por los hoteles; validar entradas. Planear 2 h 45–3 h incluye colchón sobre motor, no paradas largas adicionales. Preparar combustible la víspera; confirmar peaje y tarifa sin inventar costo. One debe autorizar estacionamiento y guardaequipaje antes de check-in."
+    },
+    {
+      "id": "plaza-mangle-drive",
+      "date": "2026-12-16",
+      "origin": "Hotel Boutique Plaza Doradas",
+      "destination": "Estacionamiento MANGLE",
+      "mode": "auto",
+      "distanceMeters": 185993.6,
+      "calculatedMinutes": 150.42,
+      "planningMinutesMin": 165,
+      "planningMinutesMax": 180,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-109.70295630,23.06246986;-110.317607,24.145823?overview=false&steps=true",
+      "checkedOn": "2026-12-02",
+      "note": "Ruta OSM por MEX 1, MEX 1D y MEX 19, sin tráfico en vivo. Llegar no resuelve guardaequipaje ni resguardo del auto: ambos deben confirmarse. No contar disponibilidad Uber como garantizada. Validar apertura, cupo, tarifa, acceso y regreso."
+    },
+    {
+      "id": "one-muelle-walk",
+      "date": "2026-12-16",
+      "origin": "One La Paz (propuesto)",
+      "destination": "Acceso Muelle Fiscal de La Paz",
+      "mode": "a pie",
+      "distanceMeters": 1037.6,
+      "calculatedMinutes": 13.83,
+      "planningMinutesMin": 20,
+      "planningMinutesMax": 20,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31343,24.15503;-110.318436,24.161194?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Ruta peatonal de referencia 1.04 km. Añadir 20 min para dejar auto/equipaje previamente y 5 min para ubicar al operador. No confirma accesibilidad de banquetas ni autorización del hotel."
+    }
+  ],
+  "drivingRules": {
+    "maxNightMinutes": 60,
+    "preferredNightMinutesUnder": 30,
+    "note": "Límite indicado por el usuario para la parte nocturna de cada traslado; no limita la conducción diurna total. Evaluar salida/puesta del sol, ruta, visibilidad y contingencias. Si supera 60 min, replantear. Preferir menos de 30."
+  },
+  "departurePlans": [
+    {
+      "date": "2026-12-16",
+      "departureTime": "06:25",
+      "origin": "Hotel Boutique Plaza Doradas, San José del Cabo",
+      "meetingTime": "10:45",
+      "sunriseTime": "06:52",
+      "sunriseSourceUrl": "https://www.timeanddate.com/sun/mexico/san-jose-del-cabo?month=12",
+      "note": "Plan propuesto, no horario reservado. Todo en hora local BCS UTC−7. Salir realmente a las 06:25 con check-out, desayuno y equipaje ya resueltos. Sol sale 06:52 en San José: 27 min previos como referencia; la luz a lo largo de la ruta y el clima pueden variar. Viajar por ruta calculada MEX 1D/MEX 19, validar navegación antes de salir. Motor 2 h 30–32 min, presupuesto de conducción 2 h 45–3 h sin paradas largas extra. Con retrasos se recalcula; no acelerar ni omitir trámites para cumplir.",
+      "options": [
+        {
+          "title": "Plan A · One autoriza dejar auto y equipaje",
+          "steps": [
+            {
+              "time": "06:25",
+              "description": "Salir de Plaza Doradas hacia La Paz."
+            },
+            {
+              "time": "09:10–09:25",
+              "description": "Llegada estimada a One, según rango de conducción previsto."
+            },
+            {
+              "time": "09:25–09:45",
+              "description": "Reservar hasta 20 minutos para estacionar y entregar equipaje con autorización previa."
+            },
+            {
+              "time": "09:45–10:10",
+              "description": "Caminar al muelle: 20 minutos de planificación y 5 de acceso/encuentro."
+            },
+            {
+              "time": "10:45",
+              "description": "Cita confirmada con Baja Vice; salida del tour a las 11:00."
+            }
+          ],
+          "conditions": "One todavía no está reservado. Obtener autorización de estacionamiento y guardaequipaje de mañana; no intentar check-in completo. Margen propuesto de 35 min ante cita si llegada al hotel es 09:25. Si el hotel no autoriza, decidir MANGLE antes de salir de San José."
+        },
+        {
+          "title": "Plan B · MANGLE + Uber o taxi",
+          "steps": [
+            {
+              "time": "06:25",
+              "description": "Salir de Plaza Doradas hacia MANGLE, ya confirmados cupo, horario y resguardo/equipaje."
+            },
+            {
+              "time": "09:10–09:25",
+              "description": "Llegada estimada a MANGLE."
+            },
+            {
+              "time": "09:25–09:45",
+              "description": "Estacionar y resolver equipaje; solicitar transporte tan pronto sea posible."
+            },
+            {
+              "time": "09:45–10:15",
+              "description": "Margen máximo propuesto de 30 minutos para asignación/recogida, no ETA de Uber."
+            },
+            {
+              "time": "10:15–10:35",
+              "description": "Hasta 15 minutos de trayecto y 5 de acceso final; llegada estimada al muelle."
+            },
+            {
+              "time": "10:45",
+              "description": "Cita confirmada; quedan solo 10 minutos de colchón en el extremo conservador."
+            }
+          ],
+          "conditions": "Menos margen que One. Tener taxi coordinado como respaldo; no añadir otra parada por hotel sin recalcular. Caminar desde MANGLE requiere 40–45 min más acceso: no sirve como rescate tardío a las 10:15. Confirmar guardaequipaje: estacionamiento no implica custodia de maletas."
+        }
+      ]
+    }
+  ]
 }

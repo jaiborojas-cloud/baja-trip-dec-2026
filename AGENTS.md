@@ -13,6 +13,10 @@ Este repositorio es la fuente oficial del viaje del 15 al 20 de diciembre de 202
 - Coordenadas del mapa: referencias aproximadas de lugares; no representan hoteles exactos. No presentar líneas rectas como rutas por carretera.
 - Ejecutar `npm test` y `npm run build` tras cambios de datos o lógica. Verificar en móvil y offline si el entorno permite vista previa; documentar límites reales.
 - Crear ramas con prefijo `codex/`. No desplegar en otro proveedor; el destino solicitado es GitHub Pages.
+- Preferencia permanente del usuario: evitar traslados largos de noche. En cada tramo revisar origen/destino exactos, ruta vial o peatonal, distancia, tiempo calculado y fuente/fecha, margen de tráfico, paradas, luz diurna y husos. No dar por viable una conexión usando solo tiempo de conducción.
+- Regla explícita de conducción nocturna: máximo 60 minutos por traslado; preferiblemente menos de 30 minutos. Este límite se refiere a la parte nocturna, no a la duración total de manejo diurno. Estimar minutos antes de salida del sol/después de puesta del sol con fecha, zona y fuente; advertir cuando se exceda el objetivo preferido y no presentar como viable un plan que supere 60 minutos nocturnos sin replantearlo con el usuario. No confundir crepúsculo con luz diurna plena ni prometer visibilidad por la hora solar.
+- En cada actividad con auto resolver estacionamiento: disponibilidad, horario compatible con regreso, tarifa, cupo SUV, control de acceso, vigilancia y qué cubre el resguardo; prever equipaje y documentos. Reseñas positivas no equivalen a seguridad verificada. Si falta evidencia, marcar pendiente.
+- Calcular también los últimos tramos: estacionamiento/hotel a muelle, taxi y espera, caminata final, dejar equipaje, trámites de renta y check-in. Incluir alternativa si falla estacionamiento o hay retraso. Separar tiempo del motor de rutas, tiempo prudente de planificación y horario confirmado; usar null si no se puede calcular con evidencia.
 
 ## Siguiente sesión
 

@@ -150,3 +150,53 @@
 - El usuario autoriza explícitamente publicar Plaza Doradas del 15–16, su importe de 1,500 MXN pendiente de pagar en hotel y horarios de entrada/salida, con imagen y datos personales excluidos.
 - Esta autorización resuelve el rechazo anterior de revisión automática para la nueva reserva.
 - Validación sin cambios posteriores de lógica: 13 pruebas y build de producción correctos. Se comprueba que el remoto coincide con la base local y se revisa el JSON público antes de subir.
+
+## 2026-12-02 · Intención One y cumpleaños del 17
+
+- El usuario planea reservar One para 16–17 por cercanía al muelle. Se registra propuesto, sin importe, pago, horarios ni confirmación de distancia o estacionamiento temprano.
+- Zar 16–17 permanece como alternativa histórica con nota de la preferencia nueva. Ninguna de las dos propuestas cubre una noche como reservación vigente.
+- 17 dic es cumpleaños: se registra hito sin nombre en datos destinados al sitio público. Pendiente decidir dónde dormir 17–18 y cómo celebrar evitando trayectos largos nocturnos.
+- No se modifica ninguna reserva ni se asume cena o actividad contratada. Totales sin cambios; actualización preparada localmente.
+
+## 2026-12-02 · Plan B de estacionamiento MANGLE
+
+- Captura y propuesta del usuario: Estacionamiento MANGLE para el tour del 16, como alternativa si One no autoriza estacionar antes del check-in.
+- Se registra propuesto, sin precio, horario, disponibilidad, dirección exacta ni coordenadas verificadas. No se infiere cercanía al Muelle Fiscal.
+- Confirmar recogida después del regreso habitual del tour 17:30 más traslado, tarifa completa y cupo para SUV. Las reseñas no garantizan seguridad o vigilancia.
+- La imagen muestra también 4 Molinos; se advierte que es otro establecimiento. No se copian captura, nombres o comentarios de terceros.
+- Se añade tipo estacionamiento al modelo. Totales sin cambios. Actualización local junto al plan de One y al hito del 17.
+
+## 2026-12-02 · Reputación y traslados MANGLE
+
+- Regla permanente solicitada: calcular todos los tramos y resolver estacionamiento/equipaje, luz, horarios y margen; añadida a AGENTS.md.
+- Dirección corroborada en https://www.monitor.com.mx/164258/estacionamiento-mangle/ (Héroes de Independencia, entre 5 de Febrero y Antonio Navarro).
+- https://elcentinelabcs.com/lugar/estacionamiento-mangle-la-paz publica 24.145823,-110.317607, valoración 5/5 y 24 h; sin cantidad verificable de opiniones ni confirmación del negocio. No garantiza seguridad.
+- Destino de referencia: acceso al Muelle Fiscal 24.161194,-110.318436 publicado en MAPS.ME; validar punto de reunión con Baja Vice.
+- Consultas reales 02 dic a OSRM/OSM: automóvil 2495.6 m, 147 s teóricos; peatón 2355.9 m, 1884.7 s. No son tráfico en vivo ni predicción del día 16.
+- Plan conservador para taxi: 10–15 min de recorrido más 10–15 de espera; caminata 40–45 min. Añadir estacionar/equipaje 15–20 y acceso final 5. Objetivo llegar antes de cita 10:45; no se crea compromiso de servicio.
+- Tarifa, disponibilidad, horario real, personal, cámaras, acceso controlado y condiciones de resguardo siguen por verificar. No copiar reseñas o nombres de terceros.
+- Datos y rutas añadidos a la versión local; no se afirman puntos exactos de entrada ni estacionamiento seguro confirmado.
+
+## 2026-12-02 · Uber en La Paz verificado
+
+- Fuente primaria: https://www.uber.com/global/en/r/cities/la-paz-bs-mx/ confirma disponibilidad de la app en La Paz, Baja California Sur; no confundir con otras ciudades llamadas La Paz.
+- Uber advierte que las recogidas pueden tardar más que en ciudades grandes. Se añade traslado alternativo MANGLE–Muelle Fiscal sin inventar tarifa ni confirmar servicio.
+- Distancia vial OSM 2.50 km y margen en vehículo 10–15 min conservados; espera propuesta 15–30 min es colchón de planificación, no tiempo reportado por la app.
+- Confirmar punto de recogida permitido, precio y vehículo el día del tour; mantener taxi como respaldo. No se infiere permiso o disponibilidad de recogida en aeropuerto.
+- Tipo Uber añadido al modelo de traslados; fuente oficial visible en el itinerario. Totales sin cambios. Registro local.
+
+## 2026-12-02 · Salida del 16 y regla de manejo nocturno
+
+- Usuario aclara y pide como regla: máximo 60 min de conducción nocturna por traslado; preferir menos de 30. Sin límite diurno inferido. Regla durable en AGENTS y drivingRules.
+- Fuentes de ubicación: Plaza Doradas sitio oficial 23.06246986,-109.70295630; One sitio oficial 24.15503,-110.31343. One anuncia estacionamiento; autorización temprana no confirmada.
+- Rutas OSM consultadas 02 dic: Plaza–One 187358.7 m/152.49 min; Plaza–MANGLE 185993.6 m/150.42 min. Pasan por MEX1,1D,19. One–muelle peatonal 1037.6 m/13.83 min. Sin tráfico en vivo; peajes/costos por verificar.
+- Sol 16 dic en San José 06:52 según https://www.timeanddate.com/sun/mexico/san-jose-del-cabo?month=12 . Salida propuesta 06:25, 27 min antes como referencia, no garantía de luz durante todo el recorrido.
+- Conducción planeada 165–180 min; estacionar/equipaje20 y acceso final5. One con caminata20 permite llegar sobre10:10; MANGLE con Uber espera30 y traslado15 permite10:35, solo10 min antes de cita10:45.
+- Confirmar estacionamiento/guardaequipaje con anticipación, resolver combustible/pago/check-out antes de06:25 y tener taxi alternativo. No se afirma conexión garantizada y no se recomiendan velocidad ni omitir descansos para cumplir. Si retraso, recalcular y contactar operador.
+- Plan añadido a itinerario local, como propuesta. Totales y reservas sin cambios.
+
+## 2026-12-02 · Publicación autorizada del plan logístico
+
+- El usuario autoriza publicar los cambios acumulados: One propuesto, hito de cumpleaños sin nombre, MANGLE como alternativa, Uber verificado, rutas calculadas, salida propuesta del 16 y regla de máximo60 min nocturnos/preferir menos30.
+- Ninguna propuesta pasa a reservada o confirmada por publicarse. No se incluyen imágenes, claves ni datos personales.
+- Se verificó la base remota y el JSON antes de subir. Validación previa sin cambios posteriores de lógica: 18 pruebas aprobadas y build correcto. GitHub Actions vuelve a validar antes del despliegue.

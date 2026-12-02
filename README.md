@@ -56,6 +56,10 @@ El flujo `.github/workflows/pages.yml` ejecuta pruebas y build y publica `dist` 
 
 No hay coordenadas exactas verificadas de hoteles, rutas viales calculadas ni tiempos de traslado confirmados.
 
+## Datos recuperados del historial
+
+Se revisó el chat “Auditoría del viaje” (cinco intercambios accesibles). Se incorporaron el periodo 15–20 de Álamo desde el resumen anterior, Isla Coronado el 17 y Bahía Concepción el 18 como propuestas, y cena El Mirador el 19 y ballena jorobada el 20 como pendientes mencionados en aquel resumen del asistente. No equivalen a nuevas reservas confirmadas. La fecha de Espíritu Santo y los detalles de Palmitas siguen sin recuperarse; esto no significa que el usuario no los haya compartido antes.
+
 ## Validación de esta entrega
 
 `npm test`: 4 pruebas aprobadas. `npm run build`: aprobado, con service worker y 7 entradas de precaché. La vista previa del navegador integrado falló por timeout hacia localhost; revisión visual móvil y funcionamiento offline real pendientes. Implementación desarrollada en `codex/dashboard-inicial` e integrada sobre el historial remoto existente. La publicación web depende de que GitHub Pages esté configurado para GitHub Actions.

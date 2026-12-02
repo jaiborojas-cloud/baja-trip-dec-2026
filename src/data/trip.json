@@ -1,24 +1,295 @@
 {
-  "title":"Baja California Sur", "start":"2026-12-15", "end":"2026-12-20", "updated":"2026-12-02", "currency":"MXN",
-  "records":[
-    {"id":"volaris","title":"Vuelos Volaris","kind":"vuelo","status":"confirmado","payment":"desconocido","amount":null,"start":"2026-12-15","end":"2026-12-20","time":null,"place":null,"note":"Recuperar aeropuertos, trayectos y horarios de ambos vuelos.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"alamo","title":"SUV · Álamo","kind":"auto","status":"confirmado","payment":"pagado","amount":6560.18,"start":null,"end":null,"time":null,"place":null,"note":"Recuperar lugar y horarios de entrega y devolución.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"zar","title":"Hotel Zar La Paz","kind":"hotel","status":"confirmado","payment":"desconocido","amount":null,"start":"2026-12-15","end":"2026-12-16","time":null,"place":"La Paz","note":"Horarios de entrada y salida e importe por recuperar.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"oasis","title":"Hotel Oasis Loreto","kind":"hotel","status":"confirmado","payment":"desconocido","amount":1860,"start":"2026-12-18","end":"2026-12-19","time":null,"place":"Loreto","note":"Importe conocido; pago y horarios no informados.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"palmitas","title":"Hotel Palmitas","kind":"hotel","status":"reservado","payment":"desconocido","amount":null,"start":null,"end":null,"time":null,"place":null,"note":"Recuperar ubicación, fechas, importe y condiciones exactas.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"balandra","title":"Balandra · 2 brazaletes","kind":"acceso","status":"confirmado","payment":"pagado","amount":130,"start":"2026-12-19","end":null,"time":null,"place":"Balandra","note":"Brazaletes adquiridos. Recuperar turno y condiciones de acceso.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"espiritu","title":"Isla Espíritu Santo · Baja Vice","kind":"tour","status":"confirmado","payment":"desconocido","amount":null,"start":null,"end":null,"time":"11:00","place":"Isla Espíritu Santo","note":"Fecha, punto de encuentro, pago y condiciones por incorporar.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"loreto-tour","title":"Tour en Loreto","kind":"tour","status":"propuesto","payment":"desconocido","amount":null,"start":"2026-12-17","end":null,"time":null,"place":"Loreto","note":"Previsto para el 17. Recuperar operador, destino, horario y confirmación.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"zar-alternativa","title":"Hotel Zar · noche adicional","kind":"hotel","status":"propuesto","payment":"desconocido","amount":null,"start":"2026-12-16","end":"2026-12-17","time":null,"place":"La Paz","note":"Alternativa en evaluación; no es una reservación confirmada.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"guerrero","title":"Guerrero Negro","kind":"tour","status":"descartado","payment":"desconocido","amount":null,"start":null,"end":null,"time":null,"place":"Guerrero Negro","note":"Destino descartado por el usuario.","source":"Brief del usuario · 02 dic 2026"},
-    {"id":"malarrimo","title":"Malarrimo · ballena gris","kind":"tour","status":"descartado","payment":"desconocido","amount":null,"start":null,"end":null,"time":null,"place":"Guerrero Negro","note":"El operador no ofrece tours en las fechas del viaje.","source":"Brief del usuario · 02 dic 2026"}
+  "title": "Baja California Sur",
+  "start": "2026-12-15",
+  "end": "2026-12-20",
+  "updated": "2026-12-02",
+  "currency": "MXN",
+  "records": [
+    {
+      "id": "volaris",
+      "title": "Vuelos Volaris",
+      "kind": "vuelo",
+      "status": "confirmado",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-15",
+      "end": "2026-12-20",
+      "time": null,
+      "place": null,
+      "note": "Recuperar aeropuertos, trayectos y horarios de ambos vuelos.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "alamo",
+      "title": "SUV · Álamo",
+      "kind": "auto",
+      "status": "confirmado",
+      "payment": "pagado",
+      "amount": 6560.18,
+      "start": "2026-12-15",
+      "end": "2026-12-20",
+      "time": null,
+      "place": null,
+      "note": "Periodo 15–20 dic recuperado del resumen previo del chat; validar contra la reserva. Lugar y horarios de entrega y devolución sin recuperar.",
+      "source": "Brief del usuario y resumen previo en Auditoría del viaje · revisado 02 dic 2026"
+    },
+    {
+      "id": "zar",
+      "title": "Hotel Zar La Paz",
+      "kind": "hotel",
+      "status": "confirmado",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "time": null,
+      "place": "La Paz",
+      "note": "Horarios de entrada y salida e importe por recuperar.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "oasis",
+      "title": "Hotel Oasis Loreto",
+      "kind": "hotel",
+      "status": "confirmado",
+      "payment": "desconocido",
+      "amount": 1860,
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "time": null,
+      "place": "Loreto",
+      "note": "Importe conocido; pago y horarios no informados.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "palmitas",
+      "title": "Hotel Palmitas",
+      "kind": "hotel",
+      "status": "reservado",
+      "payment": "desconocido",
+      "amount": null,
+      "start": null,
+      "end": null,
+      "time": null,
+      "place": null,
+      "note": "Recuperar ubicación, fechas, importe y condiciones exactas.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "balandra",
+      "title": "Balandra · 2 brazaletes",
+      "kind": "acceso",
+      "status": "confirmado",
+      "payment": "pagado",
+      "amount": 130,
+      "start": "2026-12-19",
+      "end": null,
+      "time": null,
+      "place": "Balandra",
+      "note": "Brazaletes adquiridos. Recuperar turno y condiciones de acceso.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "espiritu",
+      "title": "Isla Espíritu Santo · Baja Vice",
+      "kind": "tour",
+      "status": "confirmado",
+      "payment": "desconocido",
+      "amount": null,
+      "start": null,
+      "end": null,
+      "time": "11:00",
+      "place": "Isla Espíritu Santo",
+      "note": "Fecha, punto de encuentro, pago y condiciones por incorporar.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "loreto-tour",
+      "title": "Loreto · Isla Coronado (propuesta)",
+      "kind": "tour",
+      "status": "propuesto",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-17",
+      "end": null,
+      "time": null,
+      "place": "Loreto",
+      "note": "El usuario planteó dedicar el 17 a un tour en Loreto. Isla Coronado fue la propuesta principal del asistente; sin operador, disponibilidad ni horario confirmado. La salida 12:00–12:30 fue solo una sugerencia, no una reserva.",
+      "source": "Historial Auditoría del viaje · usuario y propuesta del asistente · revisado 02 dic 2026"
+    },
+    {
+      "id": "zar-alternativa",
+      "title": "Hotel Zar · noche adicional",
+      "kind": "hotel",
+      "status": "propuesto",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": null,
+      "place": "La Paz",
+      "note": "Alternativa en evaluación; no es una reservación confirmada.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "guerrero",
+      "title": "Guerrero Negro",
+      "kind": "tour",
+      "status": "descartado",
+      "payment": "desconocido",
+      "amount": null,
+      "start": null,
+      "end": null,
+      "time": null,
+      "place": "Guerrero Negro",
+      "note": "Destino descartado por el usuario.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "malarrimo",
+      "title": "Malarrimo · ballena gris",
+      "kind": "tour",
+      "status": "descartado",
+      "payment": "desconocido",
+      "amount": null,
+      "start": null,
+      "end": null,
+      "time": null,
+      "place": "Guerrero Negro",
+      "note": "El operador no ofrece tours en las fechas del viaje.",
+      "source": "Brief del usuario · 02 dic 2026"
+    },
+    {
+      "id": "bahia-concepcion",
+      "title": "Bahía Concepción · El Requesón, Santispac y Mulegé",
+      "kind": "tour",
+      "status": "propuesto",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-18",
+      "end": null,
+      "time": null,
+      "place": "Bahía Concepción y Mulegé",
+      "note": "Recorrido terrestre propuesto por el asistente en el historial. No implica tour contratado ni decisión confirmada; validar trayectos antes de adoptarlo.",
+      "source": "Historial Auditoría del viaje · revisado 02 dic 2026 · resumen previo del asistente"
+    },
+    {
+      "id": "mirador",
+      "title": "Cena en El Mirador",
+      "kind": "comida",
+      "status": "pendiente",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-19",
+      "end": null,
+      "time": null,
+      "place": null,
+      "note": "Figuraba como pendiente en el resumen previo del asistente. No hay confirmación de reserva, ubicación exacta, horario ni importe recuperados.",
+      "source": "Historial Auditoría del viaje · revisado 02 dic 2026 · resumen previo del asistente"
+    },
+    {
+      "id": "jorobada",
+      "title": "Avistamiento de ballena jorobada",
+      "kind": "tour",
+      "status": "pendiente",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-20",
+      "end": null,
+      "time": null,
+      "place": null,
+      "note": "Figuraba como pendiente en el resumen previo del asistente. Operador, lugar, horario y precio sin recuperar. Revisar compatibilidad con el vuelo antes de reservar.",
+      "source": "Historial Auditoría del viaje · revisado 02 dic 2026 · resumen previo del asistente"
+    }
   ],
-  "places":[
-    {"id":"paz","name":"La Paz","lat":24.1426,"lng":-110.3128,"description":"Referencia de ciudad. Hotel Zar confirmado 15–16 dic; ubicación exacta pendiente."},
-    {"id":"balandra","name":"Balandra","lat":24.3214,"lng":-110.325,"description":"Referencia aproximada de playa. Acceso adquirido para el 19 dic; turno pendiente."},
-    {"id":"espiritu","name":"Isla Espíritu Santo","lat":24.476,"lng":-110.334,"description":"Referencia aproximada de isla. Tour a las 11:00; fecha y embarque pendientes."},
-    {"id":"loreto","name":"Loreto","lat":26.0128,"lng":-111.3433,"description":"Referencia de ciudad. Oasis confirmado 18–19 dic; tour propuesto el 17."}
+  "places": [
+    {
+      "id": "paz",
+      "name": "La Paz",
+      "lat": 24.1426,
+      "lng": -110.3128,
+      "description": "Referencia de ciudad. Hotel Zar confirmado 15–16 dic; ubicación exacta pendiente."
+    },
+    {
+      "id": "balandra",
+      "name": "Balandra",
+      "lat": 24.3214,
+      "lng": -110.325,
+      "description": "Referencia aproximada de playa. Acceso adquirido para el 19 dic; turno pendiente."
+    },
+    {
+      "id": "espiritu",
+      "name": "Isla Espíritu Santo",
+      "lat": 24.476,
+      "lng": -110.334,
+      "description": "Referencia aproximada de isla. Tour a las 11:00; fecha y embarque pendientes."
+    },
+    {
+      "id": "loreto",
+      "name": "Loreto",
+      "lat": 26.0128,
+      "lng": -111.3433,
+      "description": "Referencia de ciudad. Oasis confirmado 18–19 dic; tour propuesto el 17."
+    }
   ],
-  "checklist":[{"id":"flights","title":"Recuperar horarios y aeropuertos de Volaris"},{"id":"palmitas","title":"Recuperar los datos exactos de Hotel Palmitas"},{"id":"nights","title":"Definir las dos noches de hospedaje pendientes"},{"id":"island","title":"Incorporar la fecha del tour a Espíritu Santo"},{"id":"loreto","title":"Recuperar detalles del tour de Loreto"},{"id":"balandra","title":"Verificar turno de Balandra y traslado desde Loreto"},{"id":"car","title":"Confirmar entrega y devolución del SUV"}],
-  "decisions":[{"date":"2026-12-02","title":"Repositorio como fuente oficial","detail":"Estado inicial transcrito del brief del usuario. Sin comprobantes incorporados. Los valores desconocidos se conservan como null."},{"date":"2026-12-02","title":"Guerrero Negro y Malarrimo descartados","detail":"Se conservan los registros históricos. Malarrimo no opera el tour de ballena gris en las fechas del viaje, según el usuario."},{"date":"2026-12-02","title":"Hospedaje y traslados por reconciliar","detail":"El usuario indica dos noches pendientes. Palmitas aún no tiene fechas, por lo que no se asignan noches automáticamente. Zar 16–17 es solo una propuesta."}]
+  "checklist": [
+    {
+      "id": "flights",
+      "title": "Recuperar horarios y aeropuertos de Volaris"
+    },
+    {
+      "id": "palmitas",
+      "title": "Recuperar los datos exactos de Hotel Palmitas"
+    },
+    {
+      "id": "nights",
+      "title": "Definir las dos noches de hospedaje pendientes"
+    },
+    {
+      "id": "island",
+      "title": "Incorporar la fecha del tour a Espíritu Santo"
+    },
+    {
+      "id": "loreto",
+      "title": "Recuperar detalles del tour de Loreto"
+    },
+    {
+      "id": "balandra",
+      "title": "Verificar turno de Balandra y traslado desde Loreto"
+    },
+    {
+      "id": "car",
+      "title": "Confirmar entrega y devolución del SUV"
+    },
+    {
+      "id": "mirador",
+      "title": "Revisar la cena pendiente en El Mirador del 19"
+    },
+    {
+      "id": "jorobada",
+      "title": "Decidir el tour de ballena jorobada del 20 y cotejarlo con el vuelo"
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-02",
+      "title": "Repositorio como fuente oficial",
+      "detail": "Estado inicial transcrito del brief del usuario. Sin comprobantes incorporados. Los valores desconocidos se conservan como null."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Guerrero Negro y Malarrimo descartados",
+      "detail": "Se conservan los registros históricos. Malarrimo no opera el tour de ballena gris en las fechas del viaje, según el usuario."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Hospedaje y traslados por reconciliar",
+      "detail": "El usuario indica dos noches pendientes. Palmitas aún no tiene fechas, por lo que no se asignan noches automáticamente. Zar 16–17 es solo una propuesta."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Recuperación del historial del viaje",
+      "detail": "Se revisaron los cinco intercambios accesibles del chat Auditoría del viaje. Se incorporan el periodo 15–20 de Álamo como dato del resumen previo, Isla Coronado y Bahía Concepción como propuestas, y El Mirador y ballena jorobada como pendientes mencionados por el asistente. No se convierten recomendaciones en reservas. Palmitas y la fecha de Espíritu Santo siguen sin recuperarse; no implica que el usuario nunca los haya compartido."
+    }
+  ]
 }

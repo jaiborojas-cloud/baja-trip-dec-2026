@@ -44,3 +44,15 @@
 - La base de Vite se cambia a / para servir assets y PWA desde la raíz del subdominio.
 - El dominio personalizado se configura en GitHub Pages; el workflow de Actions no requiere archivo CNAME.
 - La captura de DNS no confirma por sí sola la emisión del certificado ni el despliegue.
+
+## 2026-12-02 · Incorporación del historial recuperado
+
+- A petición del usuario se leyó el chat “Auditoría del viaje”. La herramienta devolvió cinco intercambios, sin más páginas; no se afirma haber recuperado todo el historial original del viaje.
+- Se conserva como fuente la diferencia entre mensajes del usuario y propuestas o resúmenes del asistente.
+- Álamo: periodo 15–20 recuperado del resumen previo, por cotejar con reserva; horarios desconocidos.
+- Loreto: Isla Coronado fue la propuesta principal del asistente para el 17. El horario 12:00–12:30 no es una salida confirmada y no se asigna al campo horario.
+- Se añade el recorrido propuesto del 18 por Bahía Concepción, El Requesón, Santispac y Mulegé.
+- Se recuperan cena en El Mirador del 19 y ballena jorobada del 20 como pendientes mencionados en el resumen del asistente. Sin precios, horarios, ubicaciones exactas ni confirmaciones.
+- No se incorporan como datos de reservas los horarios habituales, puntos de embarque o estimaciones de conducción sugeridos por el asistente.
+- Palmitas y fecha de Espíritu Santo siguen sin recuperarse. Se mantienen sin inventar valores.
+- El despliegue del ajuste de subdominio anterior terminó correctamente en GitHub Actions. El usuario confirmó que puede consultar el sitio.

@@ -37,3 +37,10 @@
 - Git autenticado pudo leer main en 7fc1843; solo contenía README.md. Se conserva ese historial como base del dashboard.
 - El conector continúa devolviendo 404; se utiliza Git para sincronizar.
 - Se prepara la subida a main, que activa el flujo de GitHub Pages; esto no prueba que Pages ya esté configurado o desplegado.
+
+## 2026-12-02 · Subdominio del viaje
+
+- El usuario configuró en Cloudflare el CNAME baja.nodorelacional.com hacia jaiborojas-cloud.github.io, DNS only, según su captura.
+- La base de Vite se cambia a / para servir assets y PWA desde la raíz del subdominio.
+- El dominio personalizado se configura en GitHub Pages; el workflow de Actions no requiere archivo CNAME.
+- La captura de DNS no confirma por sí sola la emisión del certificado ni el despliegue.

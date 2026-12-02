@@ -14,7 +14,7 @@ npm run build
 npm run preview
 ```
 
-Ruta local: `http://127.0.0.1:5173/baja-trip-dec-2026/`.
+Ruta local: `http://127.0.0.1:5173/`.
 
 ## Arquitectura
 
@@ -43,7 +43,7 @@ No guardar documentos, códigos, QR ni datos personales aquí: GitHub Pages y to
 
 ## GitHub Pages
 
-El flujo `.github/workflows/pages.yml` ejecuta pruebas y build y publica `dist` en pushes a `main`, o al lanzarlo manualmente. En GitHub, seleccionar **Settings → Pages → Source → GitHub Actions**. La base configurada es `/baja-trip-dec-2026/`. El flujo se activa al subir a main. La carpeta inicial solo tenía Git sin commits ni remoto configurado. Tras autorizar el acceso, Git permitió inspeccionar el remoto: contenía únicamente un README inicial. El conector de GitHub sigue devolviendo 404; la sincronización utiliza Git autenticado.
+El flujo `.github/workflows/pages.yml` ejecuta pruebas y build y publica `dist` en pushes a `main`, o al lanzarlo manualmente. En GitHub, seleccionar **Settings → Pages → Source → GitHub Actions**. La base configurada es `/` para el dominio personalizado `baja.nodorelacional.com`. Configurar ese dominio en Settings → Pages y un CNAME DNS `baja` hacia `jaiborojas-cloud.github.io` (DNS only). Con GitHub Actions, el dominio se administra en Settings; no requiere archivo CNAME. El flujo se activa al subir a main. La carpeta inicial solo tenía Git sin commits ni remoto configurado. Tras autorizar el acceso, Git permitió inspeccionar el remoto: contenía únicamente un README inicial. El conector de GitHub sigue devolviendo 404; la sincronización utiliza Git autenticado.
 
 ## Incertidumbres prioritarias
 
@@ -59,4 +59,3 @@ No hay coordenadas exactas verificadas de hoteles, rutas viales calculadas ni ti
 ## Validación de esta entrega
 
 `npm test`: 4 pruebas aprobadas. `npm run build`: aprobado, con service worker y 7 entradas de precaché. La vista previa del navegador integrado falló por timeout hacia localhost; revisión visual móvil y funcionamiento offline real pendientes. Implementación desarrollada en `codex/dashboard-inicial` e integrada sobre el historial remoto existente. La publicación web depende de que GitHub Pages esté configurado para GitHub Actions.
-

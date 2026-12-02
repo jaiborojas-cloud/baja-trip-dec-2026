@@ -344,6 +344,34 @@
       "place": null,
       "note": "El usuario pide agregar el mismo valor individual: $5,407 MXN. Pago, confirmación y horarios de esta persona por confirmar; no se copia automáticamente el itinerario de persona 1 ni se supone un pago.",
       "source": "Mensaje del usuario · 02 dic 2026 · importe igual al de persona 1"
+    },
+    {
+      "id": "plaza-doradas",
+      "title": "Hotel Boutique Plaza Doradas",
+      "kind": "hotel",
+      "status": "confirmado",
+      "payment": "pendiente",
+      "amount": 1500,
+      "balanceDue": 1500,
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "time": null,
+      "place": "San José del Cabo",
+      "note": "Reserva confirmada en captura del usuario para 15–16 dic, contextualizada en el viaje de 2026. Importe $1,500 MXN por pagar en el hotel, confirmado por el usuario. Entrada desde 15:00 y salida hasta 12:00, hora local BCS UTC−7. La salida máxima no es la hora prevista de partida: el 16 hay cita 10:45 en el Muelle Fiscal de La Paz. Estacionamiento gratuito y recepción 24/7 según captura. Sin dirección exacta ni coordenadas verificadas. No se publican imagen, correo ni número de itinerario.",
+      "source": "Captura y mensajes del usuario · 02 dic 2026 · importe y pago en hotel",
+      "hotelDetails": {
+        "checkInTime": "15:00",
+        "checkOutTime": "12:00",
+        "roomType": "Habitación Confort · 1 cama King size",
+        "amenities": [
+          "Estacionamiento gratis",
+          "Recepción 24/7",
+          "Wifi gratuito",
+          "Aire acondicionado",
+          "Alberca",
+          "Servicio de limpieza"
+        ]
+      }
     }
   ],
   "places": [
@@ -387,7 +415,7 @@
     },
     {
       "id": "nights",
-      "title": "Reservar noches 15–16 en Los Cabos, 16–17 en La Paz y 17–18 por definir"
+      "title": "Reservar hospedaje del 16–17 y 17–18 de diciembre"
     },
     {
       "id": "island",
@@ -424,6 +452,10 @@
     {
       "id": "zar-refund",
       "title": "Confirmar reembolso o penalidad de Zar cancelado del 15 al 16"
+    },
+    {
+      "id": "plaza-doradas-payment",
+      "title": "Pagar $1,500 en Plaza Doradas y planear salida diurna del 16 hacia La Paz"
     }
   ],
   "decisions": [
@@ -481,6 +513,11 @@
       "date": "2026-12-02",
       "title": "Zar del 15 cancelado; buscar hotel hasta $2,000 en Los Cabos",
       "detail": "El usuario confirma que canceló Zar 15–16 y fija máximo $2,000 MXN para dos personas la noche 15–16. Se conserva registro y pago previo $1,443 sin asumir reembolso ni penalidad. No cuenta como noche cubierta. Quedan 15–16, 16–17 y 17–18 sin hospedaje vigente. Se prioriza dormir en Los Cabos para conducir con luz el 16. Ningún hotel alternativo reservado. Importes históricos y pagos brutos conservan Zar hasta conocer devolución."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Plaza Doradas confirmado para 15–16; pago en hotel",
+      "detail": "Captura del usuario: Hotel Boutique Plaza Doradas, San José del Cabo, entrada 15 dic desde 15:00 y salida 16 dic hasta 12:00; año contextualizado en viaje de 2026. Habitación Confort King, estacionamiento gratis y recepción 24/7. Usuario informa importe $1,500 y pago pendiente en hotel. Se registra una sola vez como saldo explícito, sin marcarlo pagado ni como reemplazo destructivo de Zar cancelado. Sin imagen ni identificadores personales. Quedan noches 16–17 y 17–18 por reservar. Totales históricos conocidos $27,222.18; pagos brutos $18,115.18; saldos explícitos $3,700 (Baja Vice $2,200 y hotel $1,500)."
     }
   ],
   "timeNotice": {

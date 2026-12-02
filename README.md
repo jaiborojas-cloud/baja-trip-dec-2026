@@ -33,7 +33,7 @@ Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendie
 
 Resumen con importes conocidos, itinerario seleccionable por día, registros sin fecha, mapa con puntos aproximados y enlace a OpenStreetMap, filtros de reservas, presupuesto parcial, checklist local y exportación del JSON público. Las alertas proceden de contradicciones reportadas; no son un motor de navegación o tiempos de carretera. La ilustración de portada es decorativa; la galería fotográfica queda pendiente.
 
-Importes conocidos: **$25,722.18 MXN**. Pagos explícitos: **$18,115.18 MXN**. Saldo explícito pendiente de Baja Vice: **$2,200 MXN**, tras anticipo de $400 sobre total de $2,600. Oasis $2,001 está pagado. Zar 15–16 fue cancelado por el usuario; se conservan $1,443 pagados sin asumir reembolso. Los totales son históricos/brutos e incluyen esa reserva cancelada. El pago de los vuelos de persona 2 por $5,407 está sin verificar; no es automáticamente un saldo pendiente. No existe un presupuesto total informado.
+Importes conocidos: **$27,222.18 MXN**. Pagos explícitos: **$18,115.18 MXN**. Saldo explícito pendiente: **$3,700 MXN** (Baja Vice $2,200 tras anticipo de $400 sobre total de $2,600; Plaza Doradas $1,500 por pagar en hotel). Oasis $2,001 está pagado. Zar 15–16 fue cancelado por el usuario; se conservan $1,443 pagados sin asumir reembolso. Los totales son históricos/brutos e incluyen esa reserva cancelada. El pago de los vuelos de persona 2 por $5,407 está sin verificar; no es automáticamente un saldo pendiente. No existe un presupuesto total informado.
 
 ## Offline y privacidad
 
@@ -50,7 +50,7 @@ El flujo `.github/workflows/pages.yml` ejecuta pruebas y build y publica `dist` 
 - Confirmar duración y regreso de Espíritu Santo + Balandra del 16: cita 10:45, salida 11:00, regreso habitual 17:30. El operador anuncia 6 horas, pero esa franja abarca 6 h 30 min. Saldo explícito $2,200.
 - Pago, confirmación y horarios de persona 2 y números de vuelo de Volaris; tolerancia de recogida, garantía, combustible y traslado de Álamo.
 - Horarios de entrada/salida y condiciones de Proyecto Palmita (antes Hotel Palmitas); estancia 19–20 dic y pago ya recuperados.
-- Hospedaje del 15–16 en Los Cabos (máximo $2,000 para dos), 16–17 y 17–18; Zar 16–17 es una alternativa.
+- Hospedaje 16–17 y 17–18; Zar 16–17 es una alternativa. Plaza Doradas 15–16 confirmado, $1,500 por pagar en hotel.
 - Tour de Loreto del 17 propuesto; recuperar detalles y confirmación.
 - Compatibilidad entre salida de Oasis en Loreto y turno de Balandra el 19.
 

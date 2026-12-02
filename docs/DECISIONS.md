@@ -134,3 +134,19 @@
 - Totales conservan importes históricos y pagos brutos hasta conocer reembolso; la interfaz lo aclara. La reserva cancelada no cubre noches ni aparece como actividad vigente.
 - Tres noches por resolver: 15–16, 16–17, 17–18. Zar 16–17 continúa como propuesta independiente.
 - Presupuesto para hotel 15–16: máximo 2,000 MXN total para dos personas. Preferencia evitar traslados largos nocturnos. No se registra una recomendación como reservación.
+
+## 2026-12-02 · Plaza Doradas 15–16 reservado
+
+- Captura del usuario muestra confirmación de Hotel Boutique Plaza Doradas, San José del Cabo: 15 dic entrada 15:00 y 16 dic salida 12:00. Año contextualizado en viaje de diciembre de 2026.
+- Habitación Confort con 1 cama King, estacionamiento gratis, recepción 24/7, wifi, aire acondicionado, alberca y limpieza según captura. Capacidad publicada no se interpreta como cantidad de huéspedes.
+- Mensajes posteriores aclaran importe $1,500 y pago pendiente en el hotel. Se conserva saldo explícito $1,500 sin contar ningún pago. Dentro del presupuesto reportado de $2,000, sin inventar desglose de impuestos.
+- No se publica la captura ni se guardan el número de itinerario o correo. No se inventan dirección exacta ni coordenadas.
+- Se añade registro nuevo conservando Zar cancelado y su pago histórico sin reembolso confirmado. No se ejecutan reservas ni cancelaciones reales.
+- Quedan 16–17 y 17–18 sin hospedaje vigente. Salida del 16 por planear para llegar al Muelle Fiscal a las 10:45; el check-out máximo a las 12:00 no debe confundirse con la partida prevista.
+- Totales históricos registrados $27,222.18, pagos brutos $18,115.18 y saldos explícitos $3,700: Baja Vice $2,200 + Plaza Doradas $1,500. Persona 2 con pago desconocido no se incluye en los saldos.
+
+## 2026-12-02 · Publicación de Plaza Doradas autorizada
+
+- El usuario autoriza explícitamente publicar Plaza Doradas del 15–16, su importe de 1,500 MXN pendiente de pagar en hotel y horarios de entrada/salida, con imagen y datos personales excluidos.
+- Esta autorización resuelve el rechazo anterior de revisión automática para la nueva reserva.
+- Validación sin cambios posteriores de lógica: 13 pruebas y build de producción correctos. Se comprueba que el remoto coincide con la base local y se revisa el JSON público antes de subir.

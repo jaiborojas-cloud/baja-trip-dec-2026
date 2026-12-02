@@ -27,13 +27,13 @@ Ruta local: `http://127.0.0.1:5173/`.
 - `tests/`: verificaciones de integridad de datos y reglas del dominio.
 - `docs/DECISIONS.md`: decisiones técnicas y continuidad entre sesiones.
 
-Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendiente, propuesto y descartado. `payment` admite pagado, pendiente y desconocido. No derivar pagos de la confirmación. Los hoteles se representan con entrada inclusiva y salida exclusiva. Los vuelos conservan las fechas de ida y regreso sin suponer horarios ni aeropuertos.
+Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendiente, propuesto y descartado. `payment` admite pagado, pendiente y desconocido. `paidOn` es una fecha opcional de pago cuando existe evidencia. No derivar pagos de la confirmación. Los hoteles se representan con entrada inclusiva y salida exclusiva. Los vuelos conservan las fechas de ida y regreso sin suponer horarios ni aeropuertos.
 
 ## Qué incluye esta versión
 
 Resumen con importes conocidos, itinerario seleccionable por día, registros sin fecha, mapa con puntos aproximados y enlace a OpenStreetMap, filtros de reservas, presupuesto parcial, checklist local y exportación del JSON público. Las alertas proceden de contradicciones reportadas; no son un motor de navegación o tiempos de carretera. La ilustración de portada es decorativa; la galería fotográfica queda pendiente.
 
-Importes conocidos: **$8,550.18 MXN**. Pagos explícitos: **$6,690.18 MXN**. El pago de Oasis por $1,860 está sin verificar; no es automáticamente un saldo pendiente. No existe un presupuesto total informado.
+Importes conocidos: **$10,724.18 MXN**. Pagos explícitos: **$8,864.18 MXN**. El pago de Oasis por $1,860 está sin verificar; no es automáticamente un saldo pendiente. No existe un presupuesto total informado.
 
 ## Offline y privacidad
 
@@ -49,8 +49,8 @@ El flujo `.github/workflows/pages.yml` ejecuta pruebas y build y publica `dist` 
 
 - Fecha de Espíritu Santo (hora reportada: 11:00).
 - Horarios y aeropuertos de Volaris; condiciones y horarios de Álamo.
-- Datos exactos y fechas de Hotel Palmitas.
-- Asignación de las dos noches pendientes; Zar 16–17 es una alternativa.
+- Horarios de entrada/salida y condiciones de Proyecto Palmita (antes Hotel Palmitas); estancia 19–20 dic y pago ya recuperados.
+- Hospedaje del 16–17 y 17–18; Zar 16–17 es una alternativa.
 - Tour de Loreto del 17 propuesto; recuperar detalles y confirmación.
 - Compatibilidad entre salida de Oasis en Loreto y turno de Balandra el 19.
 
@@ -58,7 +58,7 @@ No hay coordenadas exactas verificadas de hoteles, rutas viales calculadas ni ti
 
 ## Datos recuperados del historial
 
-Se revisó el chat “Auditoría del viaje” (cinco intercambios accesibles). Se incorporaron el periodo 15–20 de Álamo desde el resumen anterior, Isla Coronado el 17 y Bahía Concepción el 18 como propuestas, y cena El Mirador el 19 y ballena jorobada el 20 como pendientes mencionados en aquel resumen del asistente. No equivalen a nuevas reservas confirmadas. La fecha de Espíritu Santo y los detalles de Palmitas siguen sin recuperarse; esto no significa que el usuario no los haya compartido antes.
+Se revisó el chat “Auditoría del viaje” (cinco intercambios accesibles). Se incorporaron el periodo 15–20 de Álamo desde el resumen anterior, Isla Coronado el 17 y Bahía Concepción el 18 como propuestas, y cena El Mirador el 19 y ballena jorobada el 20 como pendientes mencionados en aquel resumen del asistente. No equivalen a nuevas reservas confirmadas. La fecha de Espíritu Santo sigue sin recuperarse. Una captura posterior permitió completar Proyecto Palmita (antes Hotel Palmitas): 19–20 dic en El Pescadero, $2,174 MXN pagados el 1 dic 2026. La imagen no forma parte del repositorio.
 
 ## Validación de esta entrega
 

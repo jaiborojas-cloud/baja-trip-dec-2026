@@ -63,17 +63,18 @@
     },
     {
       "id": "palmitas",
-      "title": "Hotel Palmitas",
+      "title": "Proyecto Palmita",
       "kind": "hotel",
       "status": "reservado",
-      "payment": "desconocido",
-      "amount": null,
-      "start": null,
-      "end": null,
+      "payment": "pagado",
+      "amount": 2174,
+      "start": "2026-12-19",
+      "end": "2026-12-20",
       "time": null,
-      "place": null,
-      "note": "Recuperar ubicación, fechas, importe y condiciones exactas.",
-      "source": "Brief del usuario · 02 dic 2026"
+      "place": "El Pescadero, BCS",
+      "note": "Antes registrado como Hotel Palmitas. Dirección visible en la captura: km 62 Las Huertas, El Pescadero, BCS, 23300 México. Total pagado el 1 dic 2026. Fechas 19–20 dic: año contextualizado en el viaje de diciembre de 2026. Horarios de entrada/salida y condiciones aún sin recuperar. Sin coordenadas exactas verificadas.",
+      "source": "Captura de la reserva compartida por el usuario · 02 dic 2026 · imagen no publicada",
+      "paidOn": "2026-12-01"
     },
     {
       "id": "balandra",
@@ -239,11 +240,11 @@
     },
     {
       "id": "palmitas",
-      "title": "Recuperar los datos exactos de Hotel Palmitas"
+      "title": "Recuperar horarios de entrada/salida y condiciones de Proyecto Palmita"
     },
     {
       "id": "nights",
-      "title": "Definir las dos noches de hospedaje pendientes"
+      "title": "Definir hospedaje del 16 al 17 y del 17 al 18 de diciembre"
     },
     {
       "id": "island",
@@ -290,6 +291,11 @@
       "date": "2026-12-02",
       "title": "Recuperación del historial del viaje",
       "detail": "Se revisaron los cinco intercambios accesibles del chat Auditoría del viaje. Se incorporan el periodo 15–20 de Álamo como dato del resumen previo, Isla Coronado y Bahía Concepción como propuestas, y El Mirador y ballena jorobada como pendientes mencionados por el asistente. No se convierten recomendaciones en reservas. Palmitas y la fecha de Espíritu Santo siguen sin recuperarse; no implica que el usuario nunca los haya compartido."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Proyecto Palmita recuperado y pagado",
+      "detail": "La captura del usuario identifica el hospedaje antes llamado Hotel Palmitas como Proyecto Palmita, km 62 Las Huertas, El Pescadero, BCS, 23300 México. Estancia 19–20 dic, contextualizada en el viaje de 2026. Total $2,174 MXN, pagado el 1 dic 2026. Se conserva el id palmitas y el estado reservado; pago documentado no sustituye una confirmación explícita. Historial previo conservado. Con Zar 15–16, Oasis 18–19 y Palmita 19–20, faltan las noches 16–17 y 17–18; Zar adicional sigue propuesto. No se publica la imagen ni se añaden coordenadas inferidas del mapa."
     }
   ]
 }

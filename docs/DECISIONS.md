@@ -56,3 +56,15 @@
 - No se incorporan como datos de reservas los horarios habituales, puntos de embarque o estimaciones de conducción sugeridos por el asistente.
 - Palmitas y fecha de Espíritu Santo siguen sin recuperarse. Se mantienen sin inventar valores.
 - El despliegue del ajuste de subdominio anterior terminó correctamente en GitHub Actions. El usuario confirmó que puede consultar el sitio.
+
+## 2026-12-02 · Captura de Proyecto Palmita
+
+- Evidencia: imagen de la reserva compartida en este chat. Se extraen exclusivamente datos públicos de viaje; no se copia ni publica la imagen.
+- Nombre visible: Proyecto Palmita. Se conserva el id `palmitas` y el nombre anterior Hotel Palmitas como referencia histórica. Estado reservado; pago documentado no se convierte por sí solo en otro estado de reserva.
+- Entrada 19 dic y salida 20 dic. El año se contextualiza en el viaje de diciembre de 2026 y el pago fechado 1 dic 2026 de la captura.
+- Ubicación: km 62 Las Huertas, El Pescadero, BCS, 23300 México. No se estiman coordenadas a partir del mapa de la imagen.
+- Importe total $2,174 MXN, pagado el 1 dic 2026. Se añade `paidOn` opcional al modelo. No se incorpora el crédito promocional al costo ni al pago del viaje.
+- Totales actualizados: importes conocidos $10,724.18 MXN; pagos explícitos $8,864.18 MXN. Oasis $1,860 sigue con pago sin verificar.
+- Cobertura reconciliada: Zar 15–16, Oasis 18–19 y Palmita 19–20. Sin hospedaje confirmado o reservado para 16–17 y 17–18. Zar 16–17 sigue como propuesta.
+- Pendientes de Palmita: horarios de entrada/salida y condiciones. El checklist ya no pide fechas o precio recuperados.
+- Se conserva la alerta del 19 y se añade el traslado posterior hacia El Pescadero, sin inventar tiempos de conducción.

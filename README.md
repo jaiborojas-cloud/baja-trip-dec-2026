@@ -76,3 +76,7 @@ Uber opera en La Paz, BCS, verificado el 2 dic 2026 en https://www.uber.com/glob
 
 
 Regla nocturna explícita: máximo 60 minutos por traslado, preferiblemente menos de 30, sin imponer ese límite al manejo diurno. El itinerario local del 16 propone salir de Plaza Doradas a las 06:25 BCS (salida solar de referencia 06:52), con alternativas One o MANGLE antes de cita 10:45. Planes condicionales, no horarios garantizados: confirmar estacionamiento y equipaje, controlar espera del transporte y recalcular ante retrasos. Fuentes y desglose en departurePlans/transfers de trip.json.
+
+## Cena propuesta del 16
+
+El itinerario compara tres opciones: Claros Fish Jr., Asadero Rancho Viejo (Márquez de León 228) y Bismarkcito. `dinnerOptions` conserva fuentes, consulta, precios pendientes o referencia histórica y rutas peatonales calculadas desde One y hasta el muelle. Son propuestas sin reserva ni gasto comprometido. Confirmar cocina y precios antes de salir; el estacionamiento del hotel sigue pendiente de autorización.

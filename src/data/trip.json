@@ -583,6 +583,11 @@
       "date": "2026-12-02",
       "title": "Regla nocturna y salida propuesta del 16 a las 06:25",
       "detail": "El usuario aclara que máximo 1 hora y preferencia menos de 30 min se refieren a conducción nocturna, no a todo el traslado. Regla añadida a AGENTS y datos. Sol 06:52 San José el 16 según timeanddate. Salida 06:25 implica 27 min previos como referencia, sin prometer luz o visibilidad en todo el recorrido. OSM desde Plaza Doradas: One 187.36 km/152.49 min, MANGLE 185.99 km/150.42 min por MEX 1D/MEX 19. Plan de conducción 165–180 min más estacionar/equipaje y acceso final; One a muelle 1.04 km/13.83 min peatonales, planear 20 más5. One permite margen mayor si autoriza entrega de auto y equipaje antes de check-in. MANGLE más espera Uber30 y recorrido15 deja solo10 min antes de cita10:45. Condiciones por confirmar, no promesa de puntualidad. No se modifican reservas."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Tres opciones de cena después del tour del 16",
+      "detail": "Claros recomendada para cenar temprano, Asadero Rancho Viejo (Márquez de León 228) como respaldo de horario y Bismarkcito frente al malecón. Son propuestas, sin reserva ni gasto comprometido. Rutas peatonales OSM consultadas el 2 de diciembre; precios actuales de Claros y Rancho Viejo pendientes. Bismarkcito usa carta 2025, sin asumir vigencia. Dejar auto solo con estacionamiento autorizado; no se garantiza vigilancia."
     }
   ],
   "timeNotice": {
@@ -767,6 +772,113 @@
             }
           ],
           "conditions": "Menos margen que One. Tener taxi coordinado como respaldo; no añadir otra parada por hotel sin recalcular. Caminar desde MANGLE requiere 40–45 min más acceso: no sirve como rescate tardío a las 10:15. Confirmar guardaequipaje: estacionamiento no implica custodia de maletas."
+        }
+      ]
+    }
+  ],
+  "dinnerOptions": [
+    {
+      "id": "claros",
+      "date": "2026-12-16",
+      "name": "Claros Fish Jr.",
+      "status": "propuesto",
+      "amount": null,
+      "reason": "Recomendada · tacos de pescado y camarón",
+      "address": "Nicolás Bravo 33, esquina Mutualismo",
+      "suggestedTime": "19:00–19:15",
+      "hours": "Directorio: 09:00–21:00; otras fichas indican cierre a las 20:00. Confirmar cocina antes de salir.",
+      "priceNote": "Precio actual pendiente; no hay una carta vigente verificada. Pedir tacos por pieza para controlar el gasto.",
+      "sourceUrl": "https://elcentinelabcs.com/lugar/claros-fish-jr-la-paz",
+      "menuUrl": null,
+      "checkedOn": "2026-12-02",
+      "routes": [
+        {
+          "origin": "One La Paz",
+          "destination": "Claros Fish Jr.",
+          "distanceMeters": 696.4,
+          "calculatedMinutes": 9.28,
+          "planningMinutesMin": 12,
+          "planningMinutesMax": 15,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31343,24.15503;-110.318832,24.1584?overview=false"
+        },
+        {
+          "origin": "Claros Fish Jr.",
+          "destination": "Muelle Fiscal · paseo por malecón",
+          "distanceMeters": 390.4,
+          "calculatedMinutes": 5.21,
+          "planningMinutesMin": 7,
+          "planningMinutesMax": 10,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.318832,24.1584;-110.318436,24.161194?overview=false"
+        }
+      ]
+    },
+    {
+      "id": "rancho",
+      "date": "2026-12-16",
+      "name": "Asadero Rancho Viejo",
+      "status": "propuesto",
+      "amount": null,
+      "reason": "Alternativa · carne asada y tacos; más margen si el tour se retrasa",
+      "address": "General Manuel Márquez de León 228",
+      "suggestedTime": "19:00–20:00",
+      "hours": "Directorio: miércoles 07:00–03:00 del día siguiente; confirmar cocina. Esta es la sucursal Márquez de León, no Rancho Viejo Malecón.",
+      "priceNote": "Precio actual pendiente; menú secundario sin importes. Confirmar costo de tacos y bebidas antes de ordenar.",
+      "sourceUrl": "https://elcentinelabcs.com/lugar/asadero-rancho-viejo-la-paz",
+      "menuUrl": null,
+      "checkedOn": "2026-12-02",
+      "routes": [
+        {
+          "origin": "One La Paz",
+          "destination": "Asadero Rancho Viejo",
+          "distanceMeters": 1271.4,
+          "calculatedMinutes": 16.95,
+          "planningMinutesMin": 20,
+          "planningMinutesMax": 25,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31343,24.15503;-110.322697,24.154256?overview=false"
+        },
+        {
+          "origin": "Asadero Rancho Viejo",
+          "destination": "Muelle Fiscal · paseo por malecón",
+          "distanceMeters": 1052.3,
+          "calculatedMinutes": 14.03,
+          "planningMinutesMin": 18,
+          "planningMinutesMax": 22,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.322697,24.154256;-110.318436,24.161194?overview=false"
+        }
+      ]
+    },
+    {
+      "id": "bismark",
+      "date": "2026-12-16",
+      "name": "Bismarkcito",
+      "status": "propuesto",
+      "amount": null,
+      "reason": "Alternativa · mariscos frente al malecón; cuidar el presupuesto",
+      "address": "Paseo Álvaro Obregón, entre Constitución e Hidalgo",
+      "suggestedTime": "19:00–20:00",
+      "hours": "OpenTable indica 08:00–23:00; confirmar cocina. El menú oficial 2025 limita tacos y sopes a las 18:00: no contar con ellos para esta cena.",
+      "priceNote": "Menú oficial 2025: tostada de pescado $45, camarón $55 y refresco $40. Ejemplo de dos tostadas y refresco: $140 por persona / $280 por dos, antes de propina; confirmar vigencia y disponibilidad nocturna. Los platos fuertes pueden elevar el gasto.",
+      "sourceUrl": "https://www.opentable.com/r/bismarkcito-la-paz?lang=es",
+      "menuUrl": "https://cleomgruporestaurantero.com/wp-content/uploads/2025/05/Menu-malecon-2025_20250530_175542_0000_compressed.pdf",
+      "checkedOn": "2026-12-02",
+      "routes": [
+        {
+          "origin": "One La Paz",
+          "destination": "Bismarkcito",
+          "distanceMeters": 1579.5,
+          "calculatedMinutes": 21.06,
+          "planningMinutesMin": 25,
+          "planningMinutesMax": 30,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31343,24.15503;-110.313697,24.164922?overview=false"
+        },
+        {
+          "origin": "Bismarkcito",
+          "destination": "Muelle Fiscal · paseo por malecón",
+          "distanceMeters": 673.5,
+          "calculatedMinutes": 8.98,
+          "planningMinutesMin": 12,
+          "planningMinutesMax": 15,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.313697,24.164922;-110.318436,24.161194?overview=false"
         }
       ]
     }

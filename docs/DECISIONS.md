@@ -195,8 +195,22 @@
 - Confirmar estacionamiento/guardaequipaje con anticipación, resolver combustible/pago/check-out antes de06:25 y tener taxi alternativo. No se afirma conexión garantizada y no se recomiendan velocidad ni omitir descansos para cumplir. Si retraso, recalcular y contactar operador.
 - Plan añadido a itinerario local, como propuesta. Totales y reservas sin cambios.
 
+## 2026-12-02 · Tres opciones para cada decisión
+
+- El usuario solicita siempre tres opciones para decisiones como restaurantes, hoteles, estacionamientos y tours, para comparar y evitar repetir búsquedas.
+- Regla añadida a AGENTS.md: una recomendada y dos alternativas, con motivos, costos con fuente o pendientes, horario, distancias/tiempos, estacionamiento y límites.
+- No se inventan alternativas viables para completar el número; marcar las provisionales si faltan verificaciones. No se modifican reservas ni importes por esta preferencia.
+
 ## 2026-12-02 · Publicación autorizada del plan logístico
 
 - El usuario autoriza publicar los cambios acumulados: One propuesto, hito de cumpleaños sin nombre, MANGLE como alternativa, Uber verificado, rutas calculadas, salida propuesta del 16 y regla de máximo60 min nocturnos/preferir menos30.
 - Ninguna propuesta pasa a reservada o confirmada por publicarse. No se incluyen imágenes, claves ni datos personales.
 - Se verificó la base remota y el JSON antes de subir. Validación previa sin cambios posteriores de lógica: 18 pruebas aprobadas y build correcto. GitHub Actions vuelve a validar antes del despliegue.
+
+## 2026-12-02 · Cena del 16: investigación y publicación autorizada
+
+- Usuario pide buscar las tres opciones faltantes y publicar. Claros recomendada para cena temprana, Asadero Rancho Viejo de Márquez de León 228 para más margen y Bismarkcito frente al malecón. Ninguna se confirma ni se suma al presupuesto.
+- Fuentes de horarios/ubicaciones: directorio El Centinela para Claros y Rancho Viejo; OpenTable y menú oficial del grupo Cleom 2025 para Bismarkcito. Horarios de diciembre y precios actuales no garantizados. No usar tacos de Bismarkcito después de las 18:00.
+- Seis rutas OSM peatonales consultadas el 02 dic: One–Claros 696.4m/9.28min, Claros–muelle390.4m/5.21min; One–Rancho1271.4m/16.95min, Rancho–muelle1052.3m/14.03min; One–Bismark1579.5m/21.06min, Bismark–muelle673.5m/8.98min. Coordenadas de restaurantes del directorio son referencias, no seguridad verificada. UI muestra márgenes prudentes y fuentes.
+- Comparación visible en itinerario del 16 y datos separados en dinnerOptions con contrato TypeScript. Se aclara estacionamiento por autorizar, custodia, regreso a One o MANGLE y alternativa ante cansancio. Se corrige encabezado genérico de traslados que decía al muelle incluso para otros destinos.
+- Validación local: 18 pruebas aprobadas, TypeScript y build de producción correctos; precaché PWA generado. No se realizó nueva comprobación visual móvil ni navegación offline.

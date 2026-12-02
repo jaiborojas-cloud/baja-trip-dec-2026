@@ -11,4 +11,4 @@ export function totals(records:RecordItem[]) {
     unverified:active.filter(r=>r.amount===null||r.payment==='desconocido').length
   };
 }
-export function onDay(r:RecordItem,day:string) { return r.start===day || (r.end===day && (r.kind==='vuelo'||r.kind==='auto')) || (r.kind==='hotel' && r.start!==null && r.end!==null && day>=r.start && day<r.end); }
+export function onDay(r:RecordItem,day:string) { return r.status!=='cancelado' && (r.start===day || (r.end===day && (r.kind==='vuelo'||r.kind==='auto')) || (r.kind==='hotel' && r.start!==null && r.end!==null && day>=r.start && day<r.end)); }

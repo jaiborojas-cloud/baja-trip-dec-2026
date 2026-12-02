@@ -1,4 +1,4 @@
-export type ReservationStatus = 'confirmado' | 'reservado' | 'pendiente' | 'propuesto' | 'descartado';
+export type ReservationStatus = 'confirmado' | 'reservado' | 'pendiente' | 'propuesto' | 'descartado' | 'cancelado';
 export type PaymentStatus = 'pagado' | 'parcial' | 'pendiente' | 'desconocido';
 export interface TourDetails { participants:number; unitPrice:number; advertisedDurationHours:number; includes:string[]; route:string[]; recommendations:string[]; conditions:string[]; }
 export interface FlightLeg { date:string; origin:string; destination:string; departureTime:string; arrivalTime:string; departureOffset:string; arrivalOffset:string; }

@@ -116,7 +116,7 @@
         "alerts": [
           "15 dic: aterrizaje SJD 17:28 y recogida 18:00, solo 32 minutos. Confirmar margen y tolerancia con Álamo considerando desembarque, equipaje y traslado al mostrador; no se declara viable automáticamente.",
           "20 dic: devolución 15:00 y salida del vuelo 17:58, intervalo de 2 h 58 min. Ese intervalo incluye revisión del auto, traslado, documentación y seguridad; no es tiempo libre ni garantía de llegar al embarque.",
-          "Los intervalos usan hora local de Los Cabos UTC−7. El traslado SJD–La Paz para Hotel Zar el 15 comienza después de recoger el auto; ruta y tiempo aún por verificar."
+          "Horarios en hora local de Los Cabos UTC−7. Zar del 15 fue cancelado; buscar hospedaje en Los Cabos para evitar el traslado nocturno. La Paz el 16 requiere llegar al Muelle Fiscal a las 10:45."
         ]
       }
     },
@@ -124,15 +124,15 @@
       "id": "zar",
       "title": "Hotel Zar La Paz",
       "kind": "hotel",
-      "status": "confirmado",
+      "status": "cancelado",
       "payment": "pagado",
       "amount": 1443,
       "start": "2026-12-15",
       "end": "2026-12-16",
       "time": null,
       "place": "La Paz",
-      "note": "Importe $1,443 MXN y pago confirmados por el usuario para la estancia 15–16 dic. Horarios de entrada/salida y fecha de pago no informados. No corresponde a la noche adicional 16–17 que sigue como propuesta.",
-      "source": "Mensaje del usuario · 02 dic 2026 · importe y pago de estancia existente"
+      "note": "El usuario informa cancelación de la estancia 15–16 dic el 2 dic 2026. Pago previo $1,443 MXN conservado; reembolso, penalidad y plazo sin confirmar. No se considera hospedaje vigente. La propuesta independiente del 16–17 no se cancela ni confirma con este mensaje.",
+      "source": "Mensajes del usuario · 02 dic 2026 · pago previo y cancelación reportada"
     },
     {
       "id": "oasis",
@@ -352,7 +352,7 @@
       "name": "La Paz",
       "lat": 24.1426,
       "lng": -110.3128,
-      "description": "Referencia de ciudad. Hotel Zar confirmado 15–16 dic; ubicación exacta pendiente."
+      "description": "Referencia de ciudad. Zar 15–16 cancelado por el usuario; reembolso sin confirmar. Hospedaje del 16–17 pendiente."
     },
     {
       "id": "balandra",
@@ -387,7 +387,7 @@
     },
     {
       "id": "nights",
-      "title": "Definir hospedaje del 16 al 17 y del 17 al 18 de diciembre"
+      "title": "Reservar noches 15–16 en Los Cabos, 16–17 en La Paz y 17–18 por definir"
     },
     {
       "id": "island",
@@ -420,6 +420,10 @@
     {
       "id": "car-documents",
       "title": "Preparar licencia, identificación y tarjeta de crédito vigentes a nombre de la persona conductora"
+    },
+    {
+      "id": "zar-refund",
+      "title": "Confirmar reembolso o penalidad de Zar cancelado del 15 al 16"
     }
   ],
   "decisions": [
@@ -472,6 +476,11 @@
       "date": "2026-12-02",
       "title": "Oasis y Zar pagados; importe Oasis corregido",
       "detail": "El usuario confirma Oasis $2,001 MXN y Zar $1,443 MXN, ambos pagados. Oasis sustituye el importe anterior $1,860, conservado aquí y en el historial previo, sin crear otro gasto. Se mantienen Oasis 18–19 y Zar 15–16; la noche Zar 16–17 sigue propuesta. No se inventan fechas de pago ni horarios. Totales locales: conocidos $25,722.18; pagados $18,115.18; saldo explícito Baja Vice $2,200; vuelos persona 2 $5,407 con pago sin verificar."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Zar del 15 cancelado; buscar hotel hasta $2,000 en Los Cabos",
+      "detail": "El usuario confirma que canceló Zar 15–16 y fija máximo $2,000 MXN para dos personas la noche 15–16. Se conserva registro y pago previo $1,443 sin asumir reembolso ni penalidad. No cuenta como noche cubierta. Quedan 15–16, 16–17 y 17–18 sin hospedaje vigente. Se prioriza dormir en Los Cabos para conducir con luz el 16. Ningún hotel alternativo reservado. Importes históricos y pagos brutos conservan Zar hasta conocer devolución."
     }
   ],
   "timeNotice": {

@@ -126,3 +126,11 @@
 - Se verificó que main remoto coincide con la base local antes de integrar. Se publica mediante el flujo existente de GitHub Pages.
 - Validación previa sin cambios de lógica posteriores: 11 pruebas aprobadas y build de producción correcto. Se revisan los datos públicos antes de subir.
 - Los registros y decisiones históricas se conservan; las notas anteriores sobre trabajo local describen el estado de sus respectivas actualizaciones.
+
+## 2026-12-02 · Cancelación reportada de Zar 15–16
+
+- El usuario informa que ya canceló Zar 15–16; no se ejecutó ninguna cancelación desde esta aplicación.
+- Estado cancelado incorporado; el registro y pago previo se conservan. No se infiere devolución, penalidad ni fecha de reembolso.
+- Totales conservan importes históricos y pagos brutos hasta conocer reembolso; la interfaz lo aclara. La reserva cancelada no cubre noches ni aparece como actividad vigente.
+- Tres noches por resolver: 15–16, 16–17, 17–18. Zar 16–17 continúa como propuesta independiente.
+- Presupuesto para hotel 15–16: máximo 2,000 MXN total para dos personas. Preferencia evitar traslados largos nocturnos. No se registra una recomendación como reservación.

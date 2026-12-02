@@ -1,0 +1,39 @@
+# Registro de decisiones
+
+## 2026-12-02 · Inicio
+
+- Fuente de viaje: brief del usuario en esta sesión. No se han recibido comprobantes ni documentos privados.
+- Inspección local: repositorio Git sin commits, archivos ni remoto configurado. GitHub no fue accesible por DNS en la shell y el conector devolvió 404. No se afirma haber inspeccionado el contenido remoto.
+- Se adopta la arquitectura solicitada: React + TypeScript, Vite, Tailwind, Leaflet/OpenStreetMap, JSON y PWA. Destino: GitHub Pages, sin registro ni publicación en Sites.
+- Se separan estado de reserva, pago, importe, fecha y fuente. Los datos no informados permanecen en null. Se conserva la diferencia entre reservado y confirmado.
+- Guerrero Negro y Malarrimo permanecen como descartados; no se borran.
+- Dos noches pendientes se muestran como dato reportado, sin asignar fechas porque Palmitas todavía no tiene fechas.
+- Se señala el posible conflicto Loreto–Balandra del 19 sin inventar distancias, tiempos ni turno de acceso.
+- La unión La Paz–Loreto del mapa es esquemática, sin promesa de ruta vial. Los puntos son referencias geográficas aproximadas, no direcciones verificadas.
+- Avance del checklist exclusivamente local. Completar una tarea no cambia reservas ni confirma datos del viaje.
+- Portada ilustrada con CSS; galería de fotografías y rutas detalladas quedan para una iteración posterior con fuentes verificadas.
+- Service worker de producción precarga la aplicación y datos; los mapas requieren red. No se prometen mosaicos offline.
+- No se han modificado reservas reales, publicado el sitio ni enviado cambios al remoto.
+
+## Próximas decisiones con evidencia
+
+1. Recuperar acceso al repositorio remoto y comparar su contenido antes de sincronizar.
+2. Reconciliar Palmitas, dos noches pendientes y propuesta Zar 16–17.
+3. Incorporar fecha de Espíritu Santo y detalles de Loreto.
+4. Verificar traslado Loreto–Balandra contra horarios reales.
+5. Completar galería con imágenes autorizadas, y evaluación móvil y offline en navegador.
+
+## 2026-12-02 · Validación de la primera versión
+
+- Dependencias instaladas; `package-lock.json` conserva las versiones resueltas para `npm ci`.
+- `npm test`: 4 pruebas aprobadas de integridad, totales, noches y preservación de incertidumbres.
+- `npm run build`: TypeScript y Vite aprobados. Workbox generó service worker con 7 entradas de precaché (433.09 KiB).
+- Vista previa iniciada con Vite; el navegador integrado no pudo conectar al localhost (timeout). No se ha verificado visualmente en móvil ni probado offline en navegador. La generación del service worker no sustituye esa prueba.
+- Rama local creada: `codex/dashboard-inicial`. No hay commit ni push; el remoto sigue sin verificarse.
+
+## 2026-12-02 · Acceso autorizado a GitHub
+
+- El usuario autorizó el acceso y la subida al repositorio.
+- Git autenticado pudo leer main en 7fc1843; solo contenía README.md. Se conserva ese historial como base del dashboard.
+- El conector continúa devolviendo 404; se utiliza Git para sincronizar.
+- Se prepara la subida a main, que activa el flujo de GitHub Pages; esto no prueba que Pages ya esté configurado o desplegado.

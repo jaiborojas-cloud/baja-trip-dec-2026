@@ -1,5 +1,8 @@
 export type ReservationStatus = 'confirmado' | 'reservado' | 'pendiente' | 'propuesto' | 'descartado';
-export type PaymentStatus = 'pagado' | 'pendiente' | 'desconocido';
-export interface RecordItem { id:string; title:string; kind:'vuelo'|'auto'|'hotel'|'tour'|'acceso'|'comida'; status:ReservationStatus; payment:PaymentStatus; paidOn?:string|null; amount:number|null; start:string|null; end:string|null; time:string|null; place:string|null; note:string; source:string; }
+export type PaymentStatus = 'pagado' | 'parcial' | 'pendiente' | 'desconocido';
+export interface TourDetails { participants:number; unitPrice:number; advertisedDurationHours:number; includes:string[]; route:string[]; recommendations:string[]; conditions:string[]; }
+export interface FlightLeg { date:string; origin:string; destination:string; departureTime:string; arrivalTime:string; departureOffset:string; arrivalOffset:string; }
+export interface RentalDetails { category:string; vehicle:string; features:string[]; branch:string; pickupAt:string; dropoffAt:string; coverage:string[]; exclusions:string[]; paymentItems:{label:string;amount:number}[]; requirements:string[]; alerts:string[]; }
+export interface RecordItem { id:string; title:string; kind:'vuelo'|'auto'|'hotel'|'tour'|'acceso'|'comida'; status:ReservationStatus; payment:PaymentStatus; paidOn?:string|null; amountPaid?:number|null; balanceDue?:number|null; meetingTime?:string|null; meetingPoint?:string|null; returnTime?:string|null; tourDetails?:TourDetails; flightLegs?:FlightLeg[]; rentalDetails?:RentalDetails; amount:number|null; start:string|null; end:string|null; time:string|null; place:string|null; note:string; source:string; }
 export interface Place { id:string; name:string; lat:number; lng:number; description:string; }
-export interface TripData { title:string; start:string; end:string; updated:string; currency:string; records:RecordItem[]; places:Place[]; checklist:{id:string;title:string}[]; decisions:{date:string;title:string;detail:string}[]; }
+export interface TripData { title:string; start:string; end:string; updated:string; currency:string; timeNotice:{text:string;sourceUrl:string;verifiedOn:string}; records:RecordItem[]; places:Place[]; checklist:{id:string;title:string}[]; decisions:{date:string;title:string;detail:string}[]; }

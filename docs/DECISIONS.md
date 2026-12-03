@@ -262,3 +262,14 @@
 - Guía visual de Sites consultada, con destino GitHubPages establecido por usuario; no se crea Site ni otro proveedor.
 
 - Validación:22 pruebas aprobadas, TypeScript/build correctos; precaché12 entradas,1.66MiB incluyendo5fotos. Miniaturas inspeccionadas visualmente. Vista previaIAB hacia127.0.0.1:5173 volvió a fallar por timeout; interacción móvil y offline real no comprobadas. El servidor local sí inició.
+
+## 2026-12-02 · Restaurante Oasis y actividades18
+
+- Usuario desea cenar/descansar enOasis17, confirma intención de reservar mañana03dic Coronado18 con Sea and Land Tours; no confirma compra ni noche adicional. Se conserva Oasis18–19 pagado y17–18propuesto.
+- Oasis oficial anuncia restauranteDelCarmen y roomservice, horario general07:30–22 y comida/cena13–22; diferencia de desayuno07/07:30 pendiente. No repetir su atardecer genérico19:00 para diciembre: referencia solar18dic17:37. Cena no incluida ni pagada por inferencia. Menú oficialPDF2026 enlazado, precio total desconocido.
+- Sea and Land Tours identificado por toursloreto.com (no usar oferta de empresa distinta explore-loreto.com). Página pública1600porpersona, salida orientativa09/regreso13:30–14:30, comida/bebidas/equipo y neopreno en invierno. Tarifa deparque110 publicada puede estar desactualizada: confirmar paquete completo. Todo en publicOffer separado, amount/time delregistro permanecennull.
+- Tres opciones18: MiLoreto (Salvatierra50, referencia10–21:30), Zopilote(Davis13, horarios16:30/18–22 según fuente; menú primario hotel1697), Oasis. Orlando aparece temporalmentecerrado y LosMandiles se mudó aNopoló: no ofrecerlos como alternativas céntricas verificadas.
+- Rutas peatonales OSRM02dic Oasis–MiLoreto1536.4m/20.49min, regreso20.52; Zopilote1336.6/17.82, regreso17.86; misión1486.3/19.82, regreso19.85; marina912.7/12.17, regreso12.24. ReferenciasNominatim/directorios; acceso real delhotel y atajosmalecón no verificados. Márgenes25–30,22–27,25–30 y20–25 respectivamente. Tour sumar10min y confirmar punto real antes de fijar salida.
+- Propuesta ligera de misión/plaza/malecón, sinSanJavier ni conducciónextra. INAH publica museo martes-sábado09–15: no garantizar visita posttour. Tarifas, ingresoiglesia y condicionespeatonales pendientes.
+
+- Validación final:23 pruebas aprobadas y build correcto con12 entradasPWA. Se corrigió formato de fechasISO detectado por prueba de márgenesÁlamo; valores originales de recogida/devolución conservados. Vista móvil/offline no repetida en esta actualización.

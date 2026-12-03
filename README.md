@@ -98,3 +98,7 @@ Salida a carretera máxima07:15, después de desayuno, check-out y combustible u
 Galería con cinco fotografías identificadas y licenciadas de Bahía Concepción, créditos en docs/IMAGE_CREDITS.md y metadatos en trip.json. Armenta queda sin foto verificada. Las fotos son históricas y no acreditan condiciones actuales. Se empaquetan localmente y se incluyen en la precaché PWA; necesitan una primera carga completa con conexión.
 
 Cada persona puede marcar favoritas, quizá o pasar, y copiar sus preferencias. Se guardan solo en el navegador; no se sincronizan entre dispositivos ni modifican reservas o itinerario. El proyecto prioriza la participación de ambas personas en el regalo de cumpleaños, sin publicar identidades.
+
+## Loreto17–19 · comidas y tour
+
+Cena17 propuesta en restauranteDelCarmen deOasis (web hasta22:00), sin cena incluida por inferencia. Coronado18 con Sea and Land Tours elegido por usuario, previsto reservar03dic; oferta pública de referencia separada de reserva/precio/horario confirmado. Oasis18–19 ya pagado;17–18adicional pendiente. Después deltour: descanso y centro/misión/malecón, con tresopcionesdecena: MiLoreto,Zopilote,Oasis. Museo cierra15:00 segúnINAH, visita no garantizada. Rutas peatonales calculadas con márgenes; verificar acceso delhotel y punto deltour.

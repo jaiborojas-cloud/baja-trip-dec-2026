@@ -360,3 +360,7 @@ Resumen: tarjetas accionables yPreparativos nombrados igual al menú, diferentes
 ## 2026-12-03 · DesayunoOasis y Armenta
 
 Usuario confirma desayunos18/19incluidos enOasis. Campo breakfastDetails porreserva confecha yhorarionull; visibleenreservas/resumen/itinerario. Confirmar horario temprano19para salida07:15. Armenta ysu alternativa/rutas se archivanactive:false, no se borranhistóricos; galería5activas conserva6registros. Presupuesto sin cambios.
+
+## 2026-12-03 · Mirador reservado
+
+Usuario confirma reserva19dic16:30BCS. Estadoreservado, amountnull/paymentdesconocido; bolsa2500estimada se mantiene. Pendientecerrado ypreparativoarchivado, sin darpagoporhecho. Resumen/reservaciones/presupuesto/itinerario19 actualizados. Proyecciones sin cambio; realReservations ahora11 con1importe/pagodesconocido, no deuda inventada.

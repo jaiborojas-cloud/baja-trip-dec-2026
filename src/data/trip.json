@@ -326,17 +326,17 @@
     },
     {
       "id": "mirador",
-      "title": "El Mirador · atardecer (por reservar)",
+      "title": "El Mirador · cena y atardecer",
       "kind": "comida",
-      "status": "pendiente",
+      "status": "reservado",
       "payment": "desconocido",
       "amount": null,
       "start": "2026-12-19",
       "end": null,
-      "time": null,
+      "time": "16:30",
       "place": "El Mirador Ocean View Restaurant · Todos Santos",
-      "note": "Usuario desea atardecer el sábado 19 y planea reservar el 03 dic 2026. No hay reserva, hora ni precio contratados. Sugerencia pedir mesa 16:30 con vista al mar; puesta solar 17:38 en Todos Santos el 19 dic. OficialGuaycura abre 13:00–21:00; OpenTable anuncia estacionamiento 40 autos, sin vigilancia confirmada. Precio de referencia más$500 por persona, no cotización final; confirmar carta, mesa normal frente a experiencias especiales, cupoSUV y acceso. Regreso aPalmita 20–30 min planeados con referencia del mapa oficial del hotel; prever ruta y estacionamiento de noche, sin exceder 60 min nocturnos.",
-      "source": "Usuario ·02dic2026 · intención de reservar; https://www.guaycura.com/restaurantes/el-mirador-restaurante y calendario solarTodosSantos",
+      "note": "Reserva informada por el usuario para sábado19dic2026 a las16:30, hora localBCS. Pago o anticipo no informados; importe contratado desconocido. Presupuesto previsto para ambos$2,500, no cotización. Puesta solar de referencia17:38. Confirmar mesa/vista, carta y condiciones de estacionamiento; regreso directo aPalmita20–30min planeados, máximo60min nocturnos.",
+      "source": "Usuario · 03 dic 2026 · reserva19dic16:30; datos privados no publicados",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Mirador%20Ocean%20View%20Restaurant%20Todos%20Santos"
     },
     {
@@ -626,8 +626,8 @@
       "lat": 23.4354314,
       "lng": -110.2330918,
       "category": "Comida",
-      "statusLabel": "Por reservar19",
-      "description": "Mesa 16:30 sugerida para atardecer 17:38. Confirmar estacionamiento y precio.",
+      "statusLabel": "Reservado · 19 dic16:30",
+      "description": "Mesa reservada16:30 para el atardecer17:38. Presupuesto para ambos$2,500; pago/anticipo no informado. Confirmar carta y estacionamiento.",
       "sourceUrl": "https://www.guaycura.com/restaurantes/el-mirador-restaurante"
     },
     {
@@ -687,7 +687,7 @@
     {
       "id": "mirador",
       "title": "Reservar El Mirador 19: solicitar mesa 16:30, vista al mar y precio",
-      "active": true,
+      "active": false,
       "category": "Reservas y pagos"
     },
     {
@@ -1015,6 +1015,11 @@
       "date": "2026-12-03",
       "title": "Desayuno Oasis incluido y Armenta retirada",
       "detail": "Usuario confirma desayuno incluido enOasis ambas mañanas18/19. Se incorpora areservas, resumen e itinerario; horarios desconocidos siguenporconfirmar, enespecialsalida07:15del19. Armenta se retira de galería, alternativas y rutas visibles conactive:false, conservando antecedentes. No se altera presupuesto: desayunos incluidos sin cargo adicional informado."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "El Mirador reservado19 a16:30",
+      "detail": "Usuario informa reserva sábado19dic16:30BCS. Statusreservado sin inventar pago,anticipo o preciofinal. Amountnull/pagodesconocido; bolsa2500estimada se mantiene sin duplicar. Pendientereservarresuelto ypreparativoarchivado. Resumen, itinerario19,reservaciones ypresupuesto actualizados. Coronados sigueporreservar."
     }
   ],
   "timeNotice": {
@@ -2383,14 +2388,14 @@
     {
       "id": "mirador-booking",
       "title": "Reservar atardecer en El Mirador",
-      "status": "pendiente",
+      "status": "resuelto",
       "amount": null,
       "startedOn": null,
       "periodDays": null,
       "dueOn": "2026-12-03",
       "calculationNote": null,
-      "note": "19 dic, solicitar mesa16:30 vista al mar. Presupuesto conjunto$2,500, no cotización ni pago; confirmar carta, estacionamiento y acceso.",
-      "source": "Usuario ·02dic2026 · lo hará mañana"
+      "note": "Usuario informa reserva19dic16:30. No implica pago ni anticipo; presupuesto2500paraambos separado.",
+      "source": "Usuario · 03 dic 2026 · reserva realizada"
     },
     {
       "id": "bjx-return-night",
@@ -2458,7 +2463,7 @@
       "date": "2026-12-19",
       "title": "Sábado19 · Todos Santos y atardecer en El Mirador",
       "sourceUrl": "https://www.guaycura.com/restaurantes/el-mirador-restaurante",
-      "note": "Plan propuesto en hora localBCS UTC−7. Recomendación omitir Balandra del recorrido principal, conservarla opcional. Loreto–Todos Santos432.11km/5h22 calculados; prever5h45–6h15 de conducción más combustible y descansos. Salida07:15 tras amanecerLoreto cercano07:07. Puesta solarTodosSantos17:38; pedir mesa16:30, sin reserva confirmada. El Mirador no es económico: OpenTable publica más$500por persona como categoría orientativa; confirmar carta y no confundir mesa normal con experiencia especial.",
+      "note": "Plan propuesto en hora localBCS UTC−7. Recomendación omitir Balandra del recorrido principal, conservarla opcional. Loreto–Todos Santos432.11km/5h22 calculados; prever5h45–6h15 de conducción más combustible y descansos. Salida07:15 tras amanecerLoreto cercano07:07. Puesta solarTodosSantos17:38; Mesa reservada16:30 según el usuario03dic2026. El Mirador no es económico: OpenTable publica más$500por persona como categoría orientativa; confirmar carta y no confundir mesa normal con experiencia especial.",
       "steps": [
         {
           "time": "Antes de07:15",
@@ -2485,8 +2490,8 @@
           "description": "Hasta25–30min hacia El Mirador más margen para estacionar. Si el centro se retrasó, acortarlo; no retrasar esta salida para acumular actividades."
         },
         {
-          "time": "16:30 · mesa a solicitar",
-          "description": "Llegar con tiempo para luz de tarde y atardecer17:38. Guaycura publica13:00–21:00. No es reserva confirmada; cupo, mesa al mar, carta y tarifa pendientes."
+          "time": "16:30 · reservado",
+          "description": "Reserva informada por el usuario. Llegar con tiempo para estacionar y luz de tarde; atardecer17:38. Presupuesto2500paraambos; pago no informado. Confirmar carta y vista."
         },
         {
           "time": "Después de cenar ·20–30min de traslado",
@@ -2520,7 +2525,7 @@
     },
     {
       "title": "Las reservas que faltan",
-      "detail": "Coronado 18 con Sea and Land Tours y El Mirador 19 al atardecer siguen por reservar. El Mirador: solicitar mesa 16:30. Fechas previstas de gestión 03 dic."
+      "detail": "Coronados18 con Sea and Land Tours sigue por reservar. El Mirador ya reservado para19dic16:30; presupuesto para ambos$2,500, pago/anticipo no informados."
     },
     {
       "title": "Playas del cumpleaños por elegir",
@@ -2567,8 +2572,8 @@
     {
       "date": "2026-12-19",
       "title": "Todos Santos y el atardecer",
-      "detail": "DesayunoOasis incluido · salida07:15 propuesta · Palmita pagado · Mirador por reservar · Balandra opcional",
-      "badge": "Reservar cena"
+      "detail": "DesayunoOasis incluido · salida07:15propuesta · Palmita pagado · Mirador reservado16:30 · Balandra opcional",
+      "badge": "Mirador reservado"
     },
     {
       "date": "2026-12-20",
@@ -2710,7 +2715,7 @@
       "id": "mirador-meal",
       "title": "El Mirador · cena para dos",
       "amount": 2500,
-      "note": "Presupuesto indicado por el usuario; no es cotización ni reserva. Confirmar si alcanza para bebidas y propina.",
+      "note": "Mesa reservada19dic16:30. Presupuesto conjunto$2,500 indicado por el usuario, no precio final contratado. Pago/anticipo no informados; confirmar bebidas y propina.",
       "sourceUrl": null,
       "checkedOn": "2026-12-02"
     },
@@ -2833,9 +2838,9 @@
           "detail": "13.3 km desde Palmita; reservar 25–30 min más tiempo para estacionar."
         },
         {
-          "time": "16:30 · mesa por reservar",
+          "time": "16:30 · reservado",
           "title": "El Mirador · cena y atardecer",
-          "detail": "Presupuesto para dos: $2,500. Atardecer previsto 17:38. Solicitar mesa con vista al mar; reserva aún pendiente."
+          "detail": "Mesa reservada para ambos. Presupuesto$2,500; no se ha informado pago/anticipo. Atardecer de referencia17:38; confirmar vista y carta."
         },
         {
           "time": "Después de cenar",

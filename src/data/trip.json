@@ -146,9 +146,15 @@
       "end": "2026-12-19",
       "time": null,
       "place": "Loreto",
-      "note": "Importe actualizado por el usuario a $2,001 MXN y pago confirmado. Importe previo reportado: $1,860 MXN, conservado en el historial. Fechas 18–19 dic sin cambios; horarios de entrada/salida y fecha de pago no informados.",
-      "source": "Mensaje del usuario · 02 dic 2026 · corrección de importe y confirmación de pago",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur"
+      "note": "Importe actualizado por el usuario a $2,001 MXN y pago confirmado. Importe previo reportado: $1,860 MXN, conservado en el historial. Fechas 18–19 dic sin cambios; horarios de entrada/salida y fecha de pago no informados. Desayuno incluido confirmado por el hotel según el usuario; horario por confirmar.",
+      "source": "Mensaje del usuario · 02 dic 2026 · corrección de importe y confirmación de pago; desayuno confirmado por el usuario03dic2026",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur",
+      "breakfastDetails": {
+        "included": true,
+        "date": "2026-12-19",
+        "time": null,
+        "source": "Hotel, confirmado por el usuario · 03 dic 2026"
+      }
     },
     {
       "id": "palmitas",
@@ -315,7 +321,7 @@
       "end": null,
       "time": null,
       "place": "Bahía Concepción y Mulegé",
-      "note": "El usuario solicita mover del 18 al 17 El Requesón y playas cercanas, con Mulegé si cabe. Plan condicionado tras La Paz–Loreto: se recomienda solo El Requesón y volver a Loreto antes de anochecer. El Coyote queda alternativa breve si van adelantados; no se considera viable asegurar tres playas y Mulegé con descansos. La fecha anterior propuesta del 18 se conserva en decisiones. Revisión del usuario: salida máxima a carretera 07:15,20 min de gasolina en Constitución y visitas 10 min por playa/30 en una. Se recomienda terna Santispac–Coyote–Requesón con cortes de luz; seis playas y mirador se conservan como deseo no validado por accesos/horario. Véase roadPlans.",
+      "note": "El usuario solicita mover del 18 al 17 El Requesón y playas cercanas, con Mulegé si cabe. Plan condicionado tras La Paz–Loreto: se recomienda solo El Requesón y volver a Loreto antes de anochecer. El Coyote queda alternativa breve si van adelantados; no se considera viable asegurar tres playas y Mulegé con descansos. La fecha anterior propuesta del 18 se conserva en decisiones. Revisión del usuario: salida máxima a carretera 07:15,20 min de gasolina en Constitución y visitas 10 min por playa/30 en una. Se recomienda terna Santispac–Coyote–Requesón con cortes de luz; seis playas y mirador se conservan como deseo no validado por accesos/horario. Véase roadPlans. Armenta retirada del recorrido por el usuario03dic2026; no se incluye en las opciones activas.",
       "source": "Mensaje del usuario · 02 dic 2026 · cambio solicitado del 18 al 17; viabilidad revisada con rutas OSM"
     },
     {
@@ -459,12 +465,18 @@
       "end": "2026-12-18",
       "time": null,
       "place": "Loreto",
-      "note": "Oasis 17–18 dic 2026: habitación estándar vista al mar, dos adultos y una noche. Confirmado por el hotel según el usuario; $2,320 MXN pagados, saldo $0. La noche 18–19 por $2,001 pagados conserva su registro independiente. La confirmación no acredita misma habitación, acceso temprano a equipaje ni condiciones del estacionamiento; consultar esos detalles logísticos. Antecedentes conservados en el historial.",
-      "source": "Usuario · 02 dic 2026 · confirmación del hotel y pago de $2,320",
+      "note": "Oasis 17–18 dic 2026: habitación estándar vista al mar, dos adultos y una noche. Confirmado por el hotel según el usuario; $2,320 MXN pagados, saldo $0. La noche 18–19 por $2,001 pagados conserva su registro independiente. La confirmación no acredita misma habitación, acceso temprano a equipaje ni condiciones del estacionamiento; consultar esos detalles logísticos. Antecedentes conservados en el historial. Desayuno incluido confirmado por el hotel según el usuario; horario por confirmar.",
+      "source": "Usuario · 02 dic 2026 · confirmación del hotel y pago de $2,320; desayuno confirmado por el usuario03dic2026",
       "confirmationPending": false,
       "amountPaid": 2320,
       "balanceDue": 0,
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur"
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur",
+      "breakfastDetails": {
+        "included": true,
+        "date": "2026-12-18",
+        "time": null,
+        "source": "Hotel, confirmado por el usuario · 03 dic 2026"
+      }
     },
     {
       "id": "oasis-dinner17",
@@ -998,6 +1010,11 @@
       "date": "2026-12-03",
       "title": "Navegación móvil y ubicaciones",
       "detail": "TarjetasResumen abren sección relacionada; Antesdesalir pasa aPreparativos, conteos identifican accioneslocales. Se archiva agrupadorduplicado logísticaÁlamoBJX sin dartrámitesporhechos. Botónvolverarriba,navegacióninferiormóvil,safeareaSafari,menúdesplazable yobjetivostáctiles44px. GoogleMapsdehoteles/restaurantes mediantebúsquedas públicas pornombre/lugar, no fichas exactas inventadas. Presupuesto sin cambios."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Desayuno Oasis incluido y Armenta retirada",
+      "detail": "Usuario confirma desayuno incluido enOasis ambas mañanas18/19. Se incorpora areservas, resumen e itinerario; horarios desconocidos siguenporconfirmar, enespecialsalida07:15del19. Armenta se retira de galería, alternativas y rutas visibles conactive:false, conservando antecedentes. No se altera presupuesto: desayunos incluidos sin cargo adicional informado."
     }
   ],
   "timeNotice": {
@@ -1301,7 +1318,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-111.7815625,26.5669375?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
     },
     {
       "id": "beach17-mirador-santispac",
@@ -1317,7 +1334,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.7815625,26.5669375;-111.8881726,26.7649923?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
     },
     {
       "id": "beach17-santispac-escondida",
@@ -1333,7 +1350,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8881726,26.7649923;-111.896174,26.745447?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
     },
     {
       "id": "beach17-escondida-burro",
@@ -1349,7 +1366,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.896174,26.745447;-111.907,26.73278?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
     },
     {
       "id": "beach17-burro-coyote",
@@ -1365,7 +1382,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.907,26.73278;-111.9083050,26.7245320?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
     },
     {
       "id": "beach17-coyote-requeson",
@@ -1381,7 +1398,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.9083050,26.7245320;-111.8320651,26.6374759?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
     },
     {
       "id": "beach17-requeson-armenta",
@@ -1397,7 +1414,8 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8320651,26.6374759;-111.8094098,26.6244620?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas.",
+      "active": false
     },
     {
       "id": "beach17-armenta-oasis",
@@ -1413,7 +1431,8 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8094098,26.6244620;-111.3391741,26.0061295?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a 564 m, Santispac 196 m, Requesón 259 m, Armenta 173 m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas.",
+      "active": false
     },
     {
       "id": "loreto18-mi-out",
@@ -2130,7 +2149,12 @@
         },
         {
           "title": "3 · Las seis playas + mirador: recorrido deseado, sin viabilidad asegurada",
-          "detail": "Santispac 10, Escondida 10, El Burro 10, El Coyote 10, El Requesón 30 y Armenta 10 =80 min de visitas, más 5 de mirador. Accesos, maniobras, pagos y caminar requieren tiempo adicional. Estimación prudente de regreso 18:15–18:45 si salen Loreto 12:30, unos 38–68 min tras la puesta solar 17:37: supera la preferencia de menos 30 y puede superar el máximo 60. No se adopta como plan viable. Escondida/Armenta quedan candidatas a recortar; no se añade Mulegé pueblo."
+          "detail": "Santispac 10, Escondida 10, El Burro 10, El Coyote 10, El Requesón 30 y Armenta 10 =80 min de visitas, más 5 de mirador. Accesos, maniobras, pagos y caminar requieren tiempo adicional. Estimación prudente de regreso 18:15–18:45 si salen Loreto 12:30, unos 38–68 min tras la puesta solar 17:37: supera la preferencia de menos 30 y puede superar el máximo 60. No se adopta como plan viable. Escondida/Armenta quedan candidatas a recortar; no se añade Mulegé pueblo.",
+          "active": false
+        },
+        {
+          "title": "3 · Solo El Requesón si hay retraso",
+          "detail": "Reducir el recorrido a la playa prioritaria:30min de visita, más acceso/estacionamiento. La alternativa anterior ya fijaba regresar desde esta playa15:30 si salen tarde deLoreto. Si se pierde el margen de luz, omitir playas y descansar enLoreto. Sin agregarMulegé."
         }
       ],
       "fuelStops": [
@@ -2193,7 +2217,8 @@
           "name": "Armenta",
           "priority": "5 · candidata a omitir",
           "visitMinutes": 10,
-          "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a 173 m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada."
+          "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a 173 m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada.",
+          "active": false
         },
         {
           "name": "La Escondida",
@@ -2301,8 +2326,9 @@
       "date": "2026-12-17",
       "visitMinutes": 10,
       "priority": "5 · candidata a omitir",
-      "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a 173 m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada.",
-      "photo": null
+      "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a 173 m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada. Retirada del plan por el usuario03dic2026; registro histórico.",
+      "photo": null,
+      "active": false
     }
   ],
   "pendingTasks": [
@@ -2490,7 +2516,7 @@
     },
     {
       "title": "Cinco noches previstas",
-      "detail": "Plaza Doradas 15–16, One 16–17, Oasis 17–19 y Palmita 19–20. Oasis 17–18 está confirmado por el hotel y pagado."
+      "detail": "Plaza Doradas 15–16, One 16–17, Oasis 17–19 y Palmita 19–20. Oasis 17–18 está confirmado por el hotel y pagado. Desayunos18y19 incluidos enOasis, confirmados por el hotel; horarios por confirmar."
     },
     {
       "title": "Las reservas que faltan",
@@ -2535,13 +2561,13 @@
     {
       "date": "2026-12-18",
       "title": "Coronado y Loreto",
-      "detail": "Tour con Sea and Land por reservar · tarde en Loreto · Oasis pagado",
+      "detail": "DesayunoOasis incluido · Coronados por reservar · Zopilote opcional · Oasis pagado",
       "badge": "Reservar tour"
     },
     {
       "date": "2026-12-19",
       "title": "Todos Santos y el atardecer",
-      "detail": "Salida propuesta 07:15 · Palmita pagado · El Mirador por reservar · Balandra opcional",
+      "detail": "DesayunoOasis incluido · salida07:15 propuesta · Palmita pagado · Mirador por reservar · Balandra opcional",
       "badge": "Reservar cena"
     },
     {
@@ -2575,7 +2601,7 @@
     {
       "time": "12:05 · llegada estimada",
       "title": "Hotel Oasis · estancia 17–19",
-      "detail": "Confirmado y pagado: 17–18 $2,320 + 18–19 $2,001 = $4,321 MXN. Dejar equipaje antes de las playas solo con autorización; confirmar misma habitación y estacionamiento. Esta hora es llegada prevista, no check-in confirmado."
+      "detail": "Confirmado y pagado: 17–18 $2,320 + 18–19 $2,001 = $4,321 MXN. Dejar equipaje antes de las playas solo con autorización; confirmar misma habitación y estacionamiento. Esta hora es llegada prevista, no check-in confirmado. Desayunos del18 y19 incluidos; horarios por confirmar."
     },
     {
       "time": "12:30 · corte para tres playas",
@@ -2612,7 +2638,7 @@
     {
       "time": "Antes de salir · hora por acordar",
       "title": "Desayuno y preparación en Oasis",
-      "detail": "Hospedaje 18–19 confirmado y pagado: $2,001 MXN. Confirmar desayuno y resguardo de auto/equipaje durante el tour; misma habitación entre noches por acordar."
+      "detail": "Desayuno incluido en Oasis, confirmado por el hotel para la mañana del18; horario por confirmar antes de fijar salida al muelle. Estancia17–19 pagada. Acordar resguardo de auto/equipaje durante el tour y continuidad de habitación."
     },
     {
       "time": "Antes de la cita · traslado a pie",
@@ -2779,7 +2805,7 @@
         {
           "time": "Antes de salir",
           "title": "Desayuno y check-out de Oasis",
-          "detail": "Preparar equipaje y combustible; respetar la salida 07:15. Desayuno incluido y horario por confirmar."
+          "detail": "Desayuno incluido en Oasis, confirmado por el hotel para la mañana del19. Confirmar servicio temprano y preparar equipaje y combustible para salir07:15."
         },
         {
           "time": "07:15 · propuesta",

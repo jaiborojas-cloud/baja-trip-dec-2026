@@ -356,3 +356,7 @@ EncabezadoPresupuesto:17714faltantesbase/22314conopcional. Tabla3700reservas pen
 ## 2026-12-03 · Navegación móvil y lenguaje
 
 Resumen: tarjetas accionables yPreparativos nombrados igual al menú, diferentes dePendientesdelviaje. GrupoÁlamoBJXarchivado por duplicado; acciones concretas conservadas. Botónarriba ybarra inferior móvil, safeareaSafari,menúscroll yobjetivos44px. GoogleMaps como búsqueda de nombre/lugar público en hoteles/restaurantes, sinIDs inventados. Sin cambios financieros. VerificaciónSafari física sujeta a disponibilidad de dispositivo.
+
+## 2026-12-03 · DesayunoOasis y Armenta
+
+Usuario confirma desayunos18/19incluidos enOasis. Campo breakfastDetails porreserva confecha yhorarionull; visibleenreservas/resumen/itinerario. Confirmar horario temprano19para salida07:15. Armenta ysu alternativa/rutas se archivanactive:false, no se borranhistóricos; galería5activas conserva6registros. Presupuesto sin cambios.

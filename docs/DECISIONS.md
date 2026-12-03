@@ -324,3 +324,7 @@ Página oficial revisada: cronograma09–14:30 orientativo,1600porpersona y parq
 ## 2026-12-02 · Estimaciones presupuestarias
 
 TourCoronados3200 + parque220 referencia porconfirmar y gasolina3000 de provisión, separados de pagos/saldos reales. Gasolina1400km (tramos medidos más provisión de tramos locales/aeropuerto no medidos),25/L usuario,13km/Lbase y12–15 supuesto. Consumo no homologado ni garantizado: Hyundai advierte diferencia entre laboratorio y uso real; vehículo Creta o similar aún no entregado. No se asume tanque lleno ni tipo de combustible real. Proyección parcial36619.18, sin comidas/peajes.
+
+## 2026-12-02 · Comidas y días19/20
+
+Mirador2500, cenaLaPaz1000 y bolsaOasis1500 segúnusuario;2500k interpretado2500MXN. Proyección41619.18, no pagos nuevos. Días19/20 en línea temporal, sin actividadballenas inventada. Palmita–SJD cálculoOSRM101275.9m/5011s hacia referencia pública aeropuerto; confirmar sucursalÁlamo, margen105–120min más30–45gas/acceso. Salida12 propuesta/devolución15/vuelo17:58 locales. Sustituir jergaOSM por etiquetas legibles, conservar atribución del mapa.

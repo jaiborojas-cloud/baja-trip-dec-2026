@@ -918,6 +918,11 @@
       "date": "2026-12-02",
       "title": "Presupuesto estimado de tour y gasolina",
       "detail": "Se agregan estimaciones separadas de reservas: Coronados3200 para2, parque220 publicado porconfirmar y gasolinareserva3000. Gasolina:1400km de planificación (base calculada1244.05km más provisión no medida), Magna25/L aportado porusuario, base13km/L/rango12–15 supuestos, costo base2692.31/rango2333.33–2916.67. No cambia pagado26499.18 ni saldo confirmado3700. Proyección parcial36619.18, sin comidas/peajes/otros gastos."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Comidas presupuestadas y cierre del viaje ordenado",
+      "detail": "Usuario2500k interpretado2500MXN Mirador,1000 cenaLaPaz16 y1500 bolsa totalOasis, sin multiplicar por noches. Proyección41619.18. Días19/20 cronológicos; ballenas solo antecedente no confirmado. Palmita–SJD motor101.28km/83.52min, margen105–120 más30–45gas/acceso, salida12 propuesta ydevolución15confirmada. Endpoint aproximado aeropuerto no sucursal. Se simplifican textos técnicos OSM a Ver ruta/tiempo estimado sin tráfico."
     }
   ],
   "timeNotice": {
@@ -1606,6 +1611,22 @@
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.325,24.3214;-110.183717226,23.368180035?overview=false",
       "checkedOn": "2026-12-02",
       "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sun20-palmita-sjd",
+      "date": "2026-12-20",
+      "origin": "Proyecto Palmita",
+      "destination": "Zona aeropuerto SJD · acceso Álamo por confirmar",
+      "mode": "auto",
+      "distanceMeters": 101275.9,
+      "calculatedMinutes": 83.52,
+      "planningMinutesMin": 105,
+      "planningMinutesMax": 120,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.183717226,23.368180035;-109.72104,23.15185?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Destino aproximado del aeropuerto, no mostrador exacto ni acceso de devolución. Confirmar sucursal; agregar combustible y devolución por separado. Coordenada pública de SJD corroborada en OurAirports."
     }
   ],
   "drivingRules": {
@@ -2515,6 +2536,30 @@
       "note": "Reserva redondeada, sin pago registrado. Escenario de 1,400 km a $25/L: aproximadamente $2,692 con 13 km/L; rango $2,333–$2,917 usando 15–12 km/L. No se suma el cálculo base además de esta reserva.",
       "sourceUrl": "https://www.hyundai.com.mx/modelos/creta-2026/especificaciones",
       "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "mirador-meal",
+      "title": "El Mirador · cena para dos",
+      "amount": 2500,
+      "note": "Presupuesto indicado por el usuario; no es cotización ni reserva. Confirmar si alcanza para bebidas y propina.",
+      "sourceUrl": null,
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "lapaz-meal",
+      "title": "La Paz · cena del 16 para dos",
+      "amount": 1000,
+      "note": "Presupuesto conjunto para Piccolo Pomodoro, Dulce Romero o Claros Fish. Se cuenta una sola cena, no las tres opciones.",
+      "sourceUrl": null,
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "oasis-meal",
+      "title": "Oasis · comida para dos",
+      "amount": 1500,
+      "note": "Bolsa total indicada por el usuario para comer en Oasis; no se multiplica por noche. Definir qué comidas cubre; sin pago registrado.",
+      "sourceUrl": null,
+      "checkedOn": "2026-12-02"
     }
   ],
   "fuelEstimate": {
@@ -2539,5 +2584,97 @@
     "maxKmPerLiter": 15,
     "reserveAmount": 3000,
     "note": "Kilometraje presupuestado, no ruta completa medida: el recorrido principal calculado suma aproximadamente 1244 km; se completa hasta 1,400 km como provisión para aeropuerto–hotel del15, Palmita–SJD del20, accesos y movimientos locales todavía sin medir. Balandra opcional y cambios de circuito requieren recalcular. Consumo 12–15 km/L y base13 son supuestos prudentes de planificación para Creta o similar, no rendimiento homologado ni garantizado. Precio Magna$25/L indicado por el usuario, no cotización en estaciones. Revisar combustible requerido por el vehículo entregado. Se presupuesta reponer lo consumido, sin asumir tanque inicial lleno, garantía ni cargos de abastecimiento."
-  }
+  },
+  "budgetMissing": [
+    "Cena en Zopilote del 18 y comidas/desayunos fuera de las tres bolsas asignadas.",
+    "Peajes y estacionamientos de pago.",
+    "Propinas y bebidas si no caben en los presupuestos de comida.",
+    "Taxi/Uber si se necesitan y margen para imprevistos.",
+    "Confirmar tarifa del parque de Coronados y precio final del tour.",
+    "Garantía de Álamo: monto por confirmar; puede ser retención, no gasto."
+  ],
+  "closingDays": [
+    {
+      "date": "2026-12-19",
+      "title": "Loreto → Todos Santos → Palmita → El Mirador",
+      "steps": [
+        {
+          "time": "Antes de salir",
+          "title": "Desayuno y check-out de Oasis",
+          "detail": "Preparar equipaje y combustible; respetar la salida 07:15. Desayuno incluido y horario por confirmar."
+        },
+        {
+          "time": "07:15 · propuesta",
+          "title": "Salir de Loreto",
+          "detail": "Hasta Todos Santos: 432 km, planear 5 h 45–6 h 15 de conducción, más paradas. Salir con luz de día."
+        },
+        {
+          "time": "En ruta · 20–30 min",
+          "title": "Ciudad Constitución: gasolina y descanso",
+          "detail": "Parada combinada. Si se necesitan más descansos, tomarlos y recortar el paseo por Todos Santos."
+        },
+        {
+          "time": "13:30–14:00 aprox.",
+          "title": "Paseo por Todos Santos",
+          "detail": "Plaza y centro durante 45–60 min solo si hay margen y resguardo adecuado para equipaje. Si no, ir directo a Palmita."
+        },
+        {
+          "time": "15:00–15:30 · objetivo",
+          "title": "Proyecto Palmita · noche 19–20",
+          "detail": "Reservado y pagado: $2,174. Todos Santos → Palmita: 11.4 km; prever 20–25 min. Confirmar hora de entrada, estacionamiento e instrucciones del acceso nocturno."
+        },
+        {
+          "time": "16:00 · propuesta",
+          "title": "Salir hacia El Mirador",
+          "detail": "13.3 km desde Palmita; reservar 25–30 min más tiempo para estacionar."
+        },
+        {
+          "time": "16:30 · mesa por reservar",
+          "title": "El Mirador · cena y atardecer",
+          "detail": "Presupuesto para dos: $2,500. Atardecer previsto 17:38. Solicitar mesa con vista al mar; reserva aún pendiente."
+        },
+        {
+          "time": "Después de cenar",
+          "title": "Volver directo a Palmita",
+          "detail": "12.1 km; planear 20–30 min de manejo nocturno. Conocer el acceso desde la tarde. Límite máximo nocturno: 60 min; preferir menos de 30."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Mañana tranquila y vuelo de regreso",
+      "steps": [
+        {
+          "time": "Por la mañana · flexible",
+          "title": "Desayuno y preparar maletas",
+          "detail": "Descansar en Palmita. Confirmar hora de salida del hotel y desayuno. No hay tour de ballenas reservado ni horario compatible validado; no se añade al plan principal."
+        },
+        {
+          "time": "12:00 · salida propuesta",
+          "title": "Palmita → zona del aeropuerto SJD",
+          "detail": "101 km y 1 h 24 calculados hasta una referencia del aeropuerto; reservar 1 h 45–2 h. Confirmar el acceso exacto de Álamo, que puede cambiar el trayecto final. Llevar equipaje y resolver check-out antes."
+        },
+        {
+          "time": "Antes de las 15:00",
+          "title": "Gasolina y revisión del auto",
+          "detail": "Reservar 30–45 min para cargar según la política contratada y llegar a la sucursal. La reserva de gasolina ya está incluida en el presupuesto; conservar recibos."
+        },
+        {
+          "time": "15:00 · confirmado",
+          "title": "Devolver SUV en Álamo",
+          "detail": "Los Cabos · Aeropuerto Check In. Hacer revisión y traslado a la terminal. Hasta el vuelo quedan 2 h 58 min para todos los trámites; confirmar traslado con la arrendadora."
+        },
+        {
+          "time": "Después de la devolución",
+          "title": "Documentación y seguridad",
+          "detail": "Ir directo a la terminal indicada por Volaris; revisar hora límite de documentación y embarque en los pases de ambas personas."
+        },
+        {
+          "time": "17:58 BCS → 20:34 Guanajuato",
+          "title": "Volaris SJD → BJX · ambas personas",
+          "detail": "Vuelos confirmados y pagados. SJD usa UTC−7 y BJX UTC−6: al llegar se adelanta el reloj una hora. Duración calculada: 1 h 36 min."
+        }
+      ]
+    }
+  ]
 }

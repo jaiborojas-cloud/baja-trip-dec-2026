@@ -33,7 +33,7 @@ Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendie
 
 Resumen con importes conocidos, itinerario seleccionable por día, registros sin fecha, mapa con puntos aproximados y enlace a OpenStreetMap, filtros de reservas, presupuesto parcial, checklist local y exportación del JSON público. Las alertas proceden de contradicciones reportadas; no son un motor de navegación o tiempos de carretera. La ilustración de portada es decorativa; la galería fotográfica queda pendiente.
 
-Presupuesto vigente de reservas reales: **$24,792.18 MXN**. Pagado: **$18,772.18 MXN**. Saldo explícito: **$6,020 MXN** (Baja Vice $2,200, Plaza Doradas $1,500 y Oasis17–18 $2,320). Oasis17–18 está recibido y pendiente de confirmación final, sin pago. Zar cancelado conserva $1,443 pagados en historial y su reembolso se sigue en Pendientes, sin asumir abono. La referencia de vuelos de persona2 por $5,407 y las propuestas no forman parte del presupuesto vigente hasta verificar reserva. No existe un presupuesto objetivo total informado.
+Presupuesto vigente de reservas reales: **$30,199.18 MXN**. Pagado: **$26,499.18 MXN**. Saldo explícito: **$3,700 MXN** (Baja Vice $2,200 y Plaza Doradas $1,500). Oasis17–18 está pagado y pendiente de confirmación final del hotel. Zar cancelado conserva $1,443 pagados en historial y su reembolso se sigue en Pendientes, sin asumir abono. Los vuelos de persona2 por $5,407 ya están pagados e incluidos; fechas/horarios aún pendientes. Las propuestas no forman parte del presupuesto vigente. No existe un presupuesto objetivo total informado.
 
 ## Offline y privacidad
 
@@ -108,3 +108,7 @@ Cena17 propuesta en restauranteDelCarmen deOasis (web hasta22:00), sin cena incl
 Oasis17–18: solicitud recibida, confirmación final pendiente, total$2,320, pagado$0, saldo$2,320. Se conserva separado del18–19 pagado. Reservaciones y Presupuesto solo incluyen confirmado/reservado y se ordenan por fecha. realReservations centraliza el filtro; totals conserva cálculo genérico para auditoría. Propuestas/cancelaciones y referencias se conservan en Decisiones, sin ruido en vistas principales.
 
 Presupuesto vigente: $24,792.18, pagado$18,772.18, pendiente explícito$6,020. Zar cancelado$1,443 y vuelo persona2$5,407 no verificado quedan fuera de esta vista. No se supone reembolso recibido. Pendientes en columna derecha en escritorio y debajo en móvil. PlazoZar7días hábiles desde02dic; seguimiento11dic contando desde día siguiente y excluyendo finesdesemana, a corroborar con hotel. Alertas de app independientes: prueba02dic22:00 y seguimiento11dic09:00, America/Mexico_City.
+
+## Actualización de pagos y sábado19
+
+Oasis17–18 ya pagado2320; confirmación final del hotel pendiente de aportar. Vuelos2 pagados5407, incluidos como compra real, sin copiar fechas/horarios no aportados. Presupuesto vigente30199.18, pagado26499.18, saldo3700. El19: Loreto–TodosSantos–Palmita–ElMirador, mesa sugerida16:30 para puesta17:38; restaurante por reservar03dic. Balandra pasa a visita opcional con brazaletes pagados intactos. LocalPlans conserva tres alternativas y traslados calculados, con regreso nocturno corto y estacionamiento/equipaje pendientes de verificar.

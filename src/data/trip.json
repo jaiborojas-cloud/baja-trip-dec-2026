@@ -174,8 +174,9 @@
       "end": null,
       "time": null,
       "place": "Balandra",
-      "note": "Brazaletes adquiridos. Recuperar turno y condiciones de acceso.",
-      "source": "Brief del usuario · 02 dic 2026"
+      "note": "Dos brazaletes adquiridos y pagados: se conserva $130 sin cancelación ni reembolso asumidos. Usuario informa turno de tarde y evalúa omitir la visita para priorizar Todos Santos y atardecer en El Mirador. CONANP publica turno13:00–17:00; corroborar comprobante y condiciones/cupo. Es una opción, no actividad obligatoria. Si se elige, visita corta y salida objetivo14:00; no quedarse hasta17:00 si se mantiene El Mirador.",
+      "source": "Usuario y https://descubreanp.conanp.gob.mx/es/conanp/anp?suri=9 · consultado02dic2026",
+      "itineraryRole": "opcional"
     },
     {
       "id": "espiritu",
@@ -315,7 +316,7 @@
     },
     {
       "id": "mirador",
-      "title": "Cena en El Mirador",
+      "title": "El Mirador · atardecer (por reservar)",
       "kind": "comida",
       "status": "pendiente",
       "payment": "desconocido",
@@ -323,9 +324,9 @@
       "start": "2026-12-19",
       "end": null,
       "time": null,
-      "place": null,
-      "note": "Figuraba como pendiente en el resumen previo del asistente. No hay confirmación de reserva, ubicación exacta, horario ni importe recuperados.",
-      "source": "Historial Auditoría del viaje · revisado 02 dic 2026 · resumen previo del asistente"
+      "place": "El Mirador Ocean View Restaurant · Todos Santos",
+      "note": "Usuario desea atardecer el sábado19 y planea reservar el03dic2026. No hay reserva, hora ni precio contratados. Sugerencia pedir mesa16:30 con vista al mar; puesta solar17:38 en Todos Santos el19dic. OficialGuaycura abre13:00–21:00; OpenTable anuncia estacionamiento40autos, sin vigilancia confirmada. Precio de referencia más$500por persona, no cotización final; confirmar carta, mesa normal frente a experiencias especiales, cupoSUV y acceso. Regreso aPalmita20–30min planeados con referencia del mapa oficial del hotel; prever ruta y estacionamiento de noche, sin exceder60min nocturnos.",
+      "source": "Usuario ·02dic2026 · intención de reservar; https://www.guaycura.com/restaurantes/el-mirador-restaurante y calendario solarTodosSantos"
     },
     {
       "id": "jorobada",
@@ -343,17 +344,17 @@
     },
     {
       "id": "volaris-persona-2",
-      "title": "Vuelos · persona 2 (importe reportado)",
+      "title": "Vuelos · persona2",
       "kind": "vuelo",
-      "status": "pendiente",
-      "payment": "desconocido",
+      "status": "reservado",
+      "payment": "pagado",
       "amount": 5407,
       "start": null,
       "end": null,
       "time": null,
       "place": null,
-      "note": "El usuario pide agregar el mismo valor individual: $5,407 MXN. Pago, confirmación y horarios de esta persona por confirmar; no se copia automáticamente el itinerario de persona 1 ni se supone un pago.",
-      "source": "Mensaje del usuario · 02 dic 2026 · importe igual al de persona 1"
+      "note": "El usuario confirma vuelos de persona2 pagados por $5,407 MXN, mismo importe individual. Se incorpora como compra real. Horarios, fechas exactas del billete y números de vuelo todavía no aportados para esta persona: no copiar flightLegs de persona1. Antecedente: solo importe de referencia y pago desconocido, conservado en historial.",
+      "source": "Usuario ·02dic2026 · vuelos persona2 pagados, mismo importe individual $5,407"
     },
     {
       "id": "plaza-doradas",
@@ -424,17 +425,17 @@
       "title": "Hotel Oasis Loreto · 17–18",
       "kind": "hotel",
       "status": "reservado",
-      "payment": "pendiente",
+      "payment": "pagado",
       "amount": 2320,
       "start": "2026-12-17",
       "end": "2026-12-18",
       "time": null,
       "place": "Loreto",
-      "note": "Solicitud de reserva recibida por Oasis para17–18dic2026, habitación estándar vista al mar,2adultos,1noche. El correo indica expresamente pendiente de confirmación: no marcar confirmado. Total$2,320MXN, importe pagado$0 y saldo$2,320 según captura. La noche18–19 por$2,001 pagados conserva su registro independiente. Solicitar vincular ambas reservas, continuidad de habitación, estacionamientoSUV y guardaequipaje temprano. No se publican captura, localizador ni datos de viajeros.",
-      "source": "Captura y mensaje del usuario ·02dic2026 · solicitud recibida, confirmación pendiente, total y saldo explícitos",
+      "note": "Oasis17–18dic2026: habitación estándar vista al mar, dos adultos y una noche. Total$2,320MXN, ya pagado según el usuario; saldo$0. El correo inicial decía pendiente de confirmación y aún falta confirmación final del hotel. La noche18–19 por$2,001 pagados conserva su registro independiente. Solicitar vincular ambas noches, continuidad de habitación, estacionamientoSUV y guardaequipaje temprano. Antecedente de pago anterior conservado en el historial; no se publican captura ni identificadores personales.",
+      "source": "Captura previa y actualización del usuario ·02dic2026 · importe $2,320 pagado; fecha de pago no informada",
       "confirmationPending": true,
-      "amountPaid": 0,
-      "balanceDue": 2320
+      "amountPaid": 2320,
+      "balanceDue": 0
     },
     {
       "id": "oasis-dinner17",
@@ -491,7 +492,7 @@
   "checklist": [
     {
       "id": "flights",
-      "title": "Recuperar números de vuelo y confirmar reserva, horarios y pago de persona 2; preparar check-in"
+      "title": "Ambos vuelos pagados: verificar fechas/horarios de persona2 y números de vuelo; preparar check-in"
     },
     {
       "id": "palmitas",
@@ -511,7 +512,7 @@
     },
     {
       "id": "balandra",
-      "title": "Verificar turno de Balandra y traslado desde Loreto"
+      "title": "Decidir Balandra19 opcional turno tarde frente a Todos Santos; no cancelar ni asumir reembolso de brazaletes"
     },
     {
       "id": "car",
@@ -519,7 +520,7 @@
     },
     {
       "id": "mirador",
-      "title": "Revisar la cena pendiente en El Mirador del 19"
+      "title": "Reservar El Mirador para19: mesa sugerida16:30, vista al mar, precio y estacionamiento"
     },
     {
       "id": "jorobada",
@@ -563,7 +564,7 @@
     },
     {
       "id": "oasis-extra",
-      "title": "Confirmar Oasis17–18, pagar saldo$2,320 y vincular con18–19: habitación, equipaje y estacionamiento"
+      "title": "Oasis17–18 pagado: obtener confirmación final y vincular18–19; misma habitación, equipaje y estacionamiento"
     },
     {
       "id": "one-breakfast",
@@ -704,6 +705,11 @@
       "date": "2026-12-02",
       "title": "Oasis17–18 recibido; vistas limpias y seguimientoZar",
       "detail": "Captura: Oasis17–18,2adultos,1noche estándar vista al mar,$2,320 total,$0pagado,$2,320saldo; correo dice pendiente de confirmación. Se registra reservado con confirmationPending, sin convertirlo en confirmado. Reservaciones/Presupuesto muestran solo confirmados o reservados, por fecha; propuestas, cancelados y pendientes no acreditados siguen en historial. Presupuesto real$24,792.18: pagado$18,772.18 y saldo$6,020; excluye Zar$1,443 cancelado y referencia de vuelo persona2$5,407. ReembolsoZar se sigue aparte:7días hábiles desde02dic, seguimiento11dic bajo cómputo lunes-viernes desde día siguiente. Alertas app: prueba02dic22 y seguimiento11dic09, America/Mexico_City; no modifican reservas."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Pagos de Oasis y vuelos2; plan del sábado19",
+      "detail": "Usuario confirma Oasis17–18 pagado2320 y vuelospersona2 pagados5407. Pago no sustituye confirmación finalOasis ni permite copiar horarios del otro billete. Vuelos2 pasan a reservado como compra real, fechas/horarios pendientes. Presupuesto vigente30199.18,pagado26499.18,saldo3700. Usuario propone Todos Santos y El Mirador19, reserva prevista03dic; mesa16:30 sugerida y puesta17:38. Balandra comprado130 sigue opcional turno tarde, sin cancelar ni borrar. Plan principalLoreto–TodosSantos–Palmita–Mirador, nocturno20–30min haciaPalmita; alternativas de descanso o Balandra breve sinpaseo."
     }
   ],
   "timeNotice": {
@@ -1248,6 +1254,150 @@
       "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-111.3392766,26.0149115;-111.3391741,26.0061295?overview=false",
       "checkedOn": "2026-12-02",
       "note": "Ruta de referencia OSM desde punto de hotel. La entrada peatonal real y posibles atajos por malecón pueden cambiar el recorrido: confirmar con recepción y recalcular. No acredita iluminación o seguridad. Para tour sumar 10 min de acceso y usar muelle/cita del operador cuando se confirmen. Auto solo con estacionamiento autorizado; vigilancia aún sin confirmar."
+    },
+    {
+      "id": "sat19-oasis-troje",
+      "date": "2026-12-19",
+      "origin": "Oasis Loreto",
+      "destination": "Ciudad Constitución · La Troje candidata",
+      "mode": "auto",
+      "distanceMeters": 145071.5,
+      "calculatedMinutes": 103.79,
+      "planningMinutesMin": 110,
+      "planningMinutesMax": 125,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-111.6860512,25.0607765?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-troje-todos",
+      "date": "2026-12-19",
+      "origin": "Ciudad Constitución · La Troje candidata",
+      "destination": "Todos Santos · referencia del centro",
+      "mode": "auto",
+      "distanceMeters": 287037.9,
+      "calculatedMinutes": 218.08,
+      "planningMinutesMin": 230,
+      "planningMinutesMax": 250,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.6860512,25.0607765;-110.2253740,23.4500670?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-oasis-todos",
+      "date": "2026-12-19",
+      "origin": "Oasis Loreto",
+      "destination": "Todos Santos · referencia del centro",
+      "mode": "auto",
+      "distanceMeters": 432109.4,
+      "calculatedMinutes": 321.86,
+      "planningMinutesMin": 345,
+      "planningMinutesMax": 375,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-110.2253740,23.4500670?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-todos-palmita",
+      "date": "2026-12-19",
+      "origin": "Todos Santos · referencia del centro",
+      "destination": "Proyecto Palmita · referencia del mapa oficial",
+      "mode": "auto",
+      "distanceMeters": 11415.3,
+      "calculatedMinutes": 13.81,
+      "planningMinutesMin": 20,
+      "planningMinutesMax": 25,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.2253740,23.4500670;-110.183717226,23.368180035?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-palmita-mirador",
+      "date": "2026-12-19",
+      "origin": "Proyecto Palmita · referencia del mapa oficial",
+      "destination": "El Mirador · Todos Santos",
+      "mode": "auto",
+      "distanceMeters": 13275.3,
+      "calculatedMinutes": 16.93,
+      "planningMinutesMin": 25,
+      "planningMinutesMax": 30,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.183717226,23.368180035;-110.2330918,23.4354314?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-mirador-palmita",
+      "date": "2026-12-19",
+      "origin": "El Mirador · Todos Santos",
+      "destination": "Proyecto Palmita · referencia del mapa oficial",
+      "mode": "auto",
+      "distanceMeters": 12098.8,
+      "calculatedMinutes": 15.58,
+      "planningMinutesMin": 20,
+      "planningMinutesMax": 30,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.2330918,23.4354314;-110.183717226,23.368180035?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-oasis-balandra",
+      "date": "2026-12-19",
+      "origin": "Oasis Loreto",
+      "destination": "Balandra · alternativa opcional",
+      "mode": "auto",
+      "distanceMeters": 382090.8,
+      "calculatedMinutes": 286.13,
+      "planningMinutesMin": 305,
+      "planningMinutesMax": 330,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-110.325,24.3214?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-balandra-mirador",
+      "date": "2026-12-19",
+      "origin": "Balandra · alternativa opcional",
+      "destination": "El Mirador · Todos Santos",
+      "mode": "auto",
+      "distanceMeters": 111353.2,
+      "calculatedMinutes": 102.73,
+      "planningMinutesMin": 115,
+      "planningMinutesMax": 130,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.325,24.3214;-110.2330918,23.4354314?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+    },
+    {
+      "id": "sat19-balandra-palmita",
+      "date": "2026-12-19",
+      "origin": "Balandra · alternativa opcional",
+      "destination": "Proyecto Palmita · referencia del mapa oficial",
+      "mode": "auto",
+      "distanceMeters": 119106.5,
+      "calculatedMinutes": 105.88,
+      "planningMinutesMin": 115,
+      "planningMinutesMax": 135,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.325,24.3214;-110.183717226,23.368180035?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     }
   ],
   "drivingRules": {
@@ -1857,12 +2007,12 @@
       "id": "oasis-confirmation",
       "title": "Confirmación de Oasis17–18",
       "status": "pendiente",
-      "amount": 2320,
+      "amount": null,
       "startedOn": null,
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "El hotel recibió la reserva y el correo dice pendiente de confirmación. Pagado$0; saldo$2,320. Vincular con18–19 y confirmar continuidad, equipaje y estacionamiento.",
+      "note": "Oasis17–18 por $2,320 ya pagado según el usuario. Falta confirmación final del hotel y vincular ambas noches, misma habitación, equipaje y estacionamiento.",
       "source": "Captura del usuario ·02dic2026"
     },
     {
@@ -1879,15 +2029,83 @@
     },
     {
       "id": "flight-other",
-      "title": "Verificar vuelos de persona2",
+      "title": "Verificar horarios de vuelos de persona2",
       "status": "pendiente",
       "amount": null,
       "startedOn": null,
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Importe de referencia conservado en historial; falta verificar reserva, horarios y pago. No se incluye en el presupuesto real hasta confirmarlo.",
+      "note": "Compra y pago $5,407 confirmados; ya incluidos en presupuesto real. Solo faltan fechas exactas, horarios y números de vuelo para no duplicar sin evidencia el itinerario de persona1.",
       "source": "Historial del usuario ·02dic2026"
+    },
+    {
+      "id": "mirador-booking",
+      "title": "Reservar atardecer en El Mirador",
+      "status": "pendiente",
+      "amount": null,
+      "startedOn": null,
+      "periodDays": null,
+      "dueOn": "2026-12-03",
+      "calculationNote": null,
+      "note": "Para sábado19; solicitar mesa16:30 y vista al mar. Confirmar precio, carta, estacionamientoSUV y acceso. Aún sin reserva.",
+      "source": "Usuario ·02dic2026 · lo hará mañana"
+    }
+  ],
+  "localPlans": [
+    {
+      "date": "2026-12-19",
+      "title": "Sábado19 · Todos Santos y atardecer en El Mirador",
+      "sourceUrl": "https://www.guaycura.com/restaurantes/el-mirador-restaurante",
+      "note": "Plan propuesto en hora localBCS UTC−7. Recomendación omitir Balandra del recorrido principal, conservarla opcional. Loreto–Todos Santos432.11km/5h22 calculados; prever5h45–6h15 de conducción más combustible y descansos. Salida07:15 tras amanecerLoreto cercano07:07. Puesta solarTodosSantos17:38; pedir mesa16:30, sin reserva confirmada. El Mirador no es económico: OpenTable publica más$500por persona como categoría orientativa; confirmar carta y no confundir mesa normal con experiencia especial.",
+      "steps": [
+        {
+          "time": "Antes de07:15",
+          "description": "Check-out, equipaje y combustible inicial preparados. Revisar autonomía del vehículo real; no asumir tanque lleno. Cargar preferentemente en Loreto el18 si encaja, verificando horarios."
+        },
+        {
+          "time": "07:15 · salida propuesta",
+          "description": "Salir de Oasis rumbo al sur, carreteraMEX1. Tomar descansos cuando hagan falta; se recorta el paseo para mantener cena sin prisas."
+        },
+        {
+          "time": "Ciudad Constitución ·20–30min",
+          "description": "Combustible, baño y descanso combinados. La Troje candidata ya registrada, suministro/calidad/horario pendientes; elegir alternativa urbana si hace falta. Si necesitan otra carga o descanso en La Paz, añadir su tiempo y reducir visita al centro."
+        },
+        {
+          "time": "13:30–14:00 aprox.",
+          "description": "Llegada objetivo a Todos Santos, según demoras. Paseo y comida ligera45–60min por plaza/centro/galerías con horarios por comprobar. Estacionar en lugar permitido, no dejar maletas desatendidas: si no hay resguardo adecuado, ir primero a Palmita y omitir el paseo."
+        },
+        {
+          "time": "15:00–15:30 · objetivo Palmita",
+          "description": "Dejar maletas y hacer check-in solo a hora autorizada. Web deGoogleHotel cita entrada15:00, pero reserva específica/recepción por confirmar. Conseguir instrucciones del camino y acceso nocturno durante esta visita diurna."
+        },
+        {
+          "time": "16:00 aprox. · salir de Palmita",
+          "description": "Hasta25–30min hacia El Mirador más margen para estacionar. Si el centro se retrasó, acortarlo; no retrasar esta salida para acumular actividades."
+        },
+        {
+          "time": "16:30 · mesa a solicitar",
+          "description": "Llegar con tiempo para luz de tarde y atardecer17:38. Guaycura publica13:00–21:00. No es reserva confirmada; cupo, mesa al mar, carta y tarifa pendientes."
+        },
+        {
+          "time": "Después de cenar ·20–30min de traslado",
+          "description": "Regreso directo a Palmita con ruta conocida. Es conducción nocturna: objetivo menor30, máximo60. No añadir visita nocturna larga; si no quieren conducir, coordinar transporte de ida y vuelta con hotel/restaurante antes, sin asumir Uber disponible."
+        }
+      ],
+      "options": [
+        {
+          "title": "1 · Recomendada: Todos Santos, Palmita y El Mirador",
+          "detail": "Paseo breve si llegan a tiempo, resguardo de equipaje y cena16:30. Mantiene prioridades con margen y solo un traslado nocturno corto de referencia. Precios de comida, combustible y estacionamientos pendientes."
+        },
+        {
+          "title": "2 · Descanso: Palmita y El Mirador",
+          "detail": "Omitir Balandra y recortar Todos Santos si hay cansancio/retraso o no pueden custodiar equipaje. Hotel y camino final de día; cena de atardecer y regreso20–30min."
+        },
+        {
+          "title": "3 · Balandra opcional, sin paseo de Todos Santos",
+          "detail": "Turno vespertino publicado13–17, usuario indica tarde. Solo visita corta si llegan para entrar pronto y salir14:00 como objetivo; luego Palmita y El Mirador. Añade aproximadamente1h de conducción respecto al corredor directo, más entrada, visita y equipaje. No quedarse hasta17:00: impediría llegar al atardecer. Acceso/cupo/comprobante y tiempos reales por confirmar; no prometer compatibilidad."
+        }
+      ]
     }
   ]
 }

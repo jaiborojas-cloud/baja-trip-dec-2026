@@ -282,3 +282,14 @@
 - Usuario indica Zar7días hábiles desdehoy02dic. Se calcula seguimiento11dic (desde día siguiente,lunes-viernes), no fecha de abono garantizado. Automatizaciones app creadas activas: prueba-de-alerta-del-viaje (02dic22:00 interpretado como22por hora actual20:43) y verificar-reembolso-de-hotel-zar (11dic09:00), horaAmerica/Mexico_City, una ejecución cada una. No se modifican reservas ni se contacta a nadie.
 
 - Validación:25 pruebas aprobadas, TypeScript/build correctos, totales históricos y vigentes verificados separadamente. La UI se revisará sobre el despliegue; no se afirma prueba offline real.
+
+## 2026-12-02 · Pagos y sábado19
+
+- Usuario confirma pagoOasis17–18 por2320 y vuelos2 por5407. Oasis mantiene reservado/confirmationPending porque pago no prueba confirmación final; saldo0. Vuelos2 compra real reservada/pagada, sin inventar fechas u horarios. Historial anterior conservado. Presupuesto vigente30199.18,pagado26499.18,saldo3700.
+- ElMirador19 elegido para atardecer, reserva futura03dic. OficialGuaycura13–21; sugerencia mesa16:30, puesta17:38 según sunrisesunset.io/mx/baja-california-sur/todos-santos/ calendarioDiciembre2026. No asumir mesa disponible ni promoción privada. OpenTable refiere más500/persona y40autos, no vigilancia.
+- Balandra130pagado conserva status confirmado y nuevo itineraryRole:opcional; usuario informa tarde, CONANP13–17. No se cancela ni se infiere reembolso. Turno/cupo/comprobante por corroborar. Tresplanes: TodosSantos/Palmita/Mirador; descanso/Palmita/Mirador; Balandrabrief sincentro y salir14:00.
+- Palmita23.368180035,-110.183717226 del mapa incrustado enweboficial; referencia, no portónexacto. Mirador23.4354314,-110.2330918 yTodosSantos23.450067,-110.225374 deNominatimOSM.
+- Rutas02dic: Oasis–Troje145071.5m/103.79min; Troje–Todos287037.9/218.08; Oasis–Todos432109.4/321.86; Todos–Palmita11415.3/13.81; Palmita–Mirador13275.3/16.93; Mirador–Palmita12098.8/15.58; Oasis–Balandra382090.8/286.13; Balandra–Mirador111353.2/102.73. Margen nocturnoMirador–Palmita20–30min, máximo60 y preferencia<30. Seguridad/estacionamiento/equipaje sin verificar. No se asumen vías autorizadas solo por línea delmapa.
+- Preparación y pendientes actualizados; no se crean recordatorios adicionales ni reservas reales.
+
+- Validación:26 pruebas aprobadas y build correcto conprecachéPWA. Pago deOasis no altera confirmationPending; vuelos2 sinflightLegs inventados; Balandra conserva pago y condiciónopcional. Historial y presupuesto vigente cotejados. Último tramoBalandra–Palmita119106.5m/105.88min, margen115–135, añadido para alternativa.

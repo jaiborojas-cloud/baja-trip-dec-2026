@@ -364,3 +364,7 @@ Usuario confirma desayunos18/19incluidos enOasis. Campo breakfastDetails porrese
 ## 2026-12-03 · Mirador reservado
 
 Usuario confirma reserva19dic16:30BCS. Estadoreservado, amountnull/paymentdesconocido; bolsa2500estimada se mantiene. Pendientecerrado ypreparativoarchivado, sin darpagoporhecho. Resumen/reservaciones/presupuesto/itinerario19 actualizados. Proyecciones sin cambio; realReservations ahora11 con1importe/pagodesconocido, no deuda inventada.
+
+## 2026-12-03 · Hampton de respaldo y diseñoBCS
+
+HamptonInnSilao–AeropuertoBajío propuesto20–21 a peticiónusuario. No reserva/pago/precio. Hilton publica4km,shuttle/parking/desayunogratuitos; confirmar nocturnidad/custodia/tarifa; parking no figura vigilado. Margen15–20min provisional+espera. Misma opción en resumen/itinerario20/pendientes/presupuesto. Mirador sigue reservado19a16:30 yGoogleMaps. Diseño mar/turquesa/arena/coral, fotoRequesón propia galería conatribución completa, aviso huso plegable; navegaciónmóvil ysafeareas conservadas.

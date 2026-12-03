@@ -2,7 +2,7 @@
   "title": "Baja California Sur",
   "start": "2026-12-15",
   "end": "2026-12-20",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "currency": "MXN",
   "records": [
     {
@@ -492,6 +492,21 @@
       "note": "Oasis confirma restaurante y servicio a habitación; web publica atención hasta 22:00 y franja de comida/cena 13:00–22:00. Propuesta para regresar de las playas, cenar y descansar en hotel sin traslado en auto. Confirmar última orden y mesa para la noche 17; cena no incluida ni pagada por inferencia. Hospedaje 17–18 confirmado y pagado; cena independiente. No aplicar noche italiana de miércoles al jueves 17.",
       "source": "https://hoteloasis.com/restaurante/ y carta oficial2026 · consulta02dic2026",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante%20del%20Carmen%20Hotel%20Oasis%20Loreto"
+    },
+    {
+      "id": "hampton-return",
+      "title": "Hampton Inn by Hilton Silao–Aeropuerto Bajío · opción de descanso",
+      "kind": "hotel",
+      "status": "propuesto",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-20",
+      "end": "2026-12-21",
+      "time": null,
+      "place": "Silao · cerca de BJX",
+      "note": "Propuesta del usuario para descansar si regresan tarde o cansados. No reservado ni pagado; precio y disponibilidad20–21por cotizar. Hilton publica desayuno y estacionamiento gratuitos y traslado al aeropuerto; confirmar horarios, recepción nocturna y tarifa concreta. El estacionamiento no figura como vigilado en la web oficial. No asumir custodia del Virtus ni traslado nocturno disponible sin acuerdo previo.",
+      "source": "Usuario y web oficialHilton · 03 dic2026",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hampton+Inn+by+Hilton+Silao+Aeropuerto+Bajio"
     }
   ],
   "places": [
@@ -788,7 +803,7 @@
     },
     {
       "id": "bjx-night",
-      "title": "Resolver pernocta o alternativa al llegar aBJX20:34; evitar casi2h de manejo nocturno",
+      "title": "Decidir Hampton20–21 u otra alternativa cerca deBJX; cotizar y confirmar traslado nocturno/estacionamiento",
       "active": true,
       "category": "Traslados y hoteles"
     },
@@ -1020,6 +1035,11 @@
       "date": "2026-12-03",
       "title": "El Mirador reservado19 a16:30",
       "detail": "Usuario informa reserva sábado19dic16:30BCS. Statusreservado sin inventar pago,anticipo o preciofinal. Amountnull/pagodesconocido; bolsa2500estimada se mantiene sin duplicar. Pendientereservarresuelto ypreparativoarchivado. Resumen, itinerario19,reservaciones ypresupuesto actualizados. Coronados sigueporreservar."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Hampton opcional y nueva identidad visual",
+      "detail": "Usuario proponeHamptonSilaoAeropuertoBajío20–21paradescanso. Propuesto/no pagado/precionull, no se suma. Hilton anunciaubicación4kmdelaeropuerto,desayuno/parking/shuttlegratuitos; horarios,custodia ytarifaconcreta porconfirmar. Resumen,itinerario20,pendientes ypresupuesto lo identifican. Mirador sigue reservado19dic16:30 con GoogleMaps; pendientesresueltos soloenarchivo. DiseñoBCS turquesa,mar,arena,coral; fotoRequesónconlicenciaexistente, móvilprimero ysafeareasiOS."
     }
   ],
   "timeNotice": {
@@ -2399,14 +2419,14 @@
     },
     {
       "id": "bjx-return-night",
-      "title": "Resolver regreso BJX a Aguascalientes",
+      "title": "Decidir descanso cerca de BJX · Hampton",
       "status": "pendiente",
       "amount": null,
       "startedOn": "2026-12-02",
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Vuelo20dic llega20:34. Después de equipaje y auto, casi2h de manejo nocturno superarían el máximo60min. Definir pernocta cerca deBJX/León u otra alternativa compatible. Hotel y posible díaextra de estacionamiento no presupuestados.",
+      "note": "El vuelo20dic llega20:34. Hampton Inn Silao–Aeropuerto Bajío queda como opción20–21, no reservado y precio por cotizar. Confirmar disponibilidad, llegada nocturna, traslado y dónde queda el Virtus. No programar casi2h de carretera nocturna aAguascalientes.",
       "source": "Horarios del usuario y regla nocturna; ruta calculada02dic2026"
     },
     {
@@ -2541,7 +2561,7 @@
     },
     {
       "title": "Domingo20 y regreso a Aguascalientes",
-      "detail": "Elegir Todos Santos, descanso o tour opcional$4,600 según gasto previo y horarios. DevoluciónÁlamo15:00, vuelo17:58–20:34 local por aeropuerto. Resolver pernocta/alternativa enBJX: manejar casi2h nocturnas excede60min."
+      "detail": "Elegir Todos Santos, descanso o tour$4,600 según gasto y horarios. Álamo15:00, vuelo17:58→20:34 por hora local. Hampton Inn Silao–Aeropuerto Bajío: opción de descanso20–21, no reservado ni presupuestado. Confirmar llegada nocturna y resguardo del Virtus; mantener límite60min de manejo nocturno."
     }
   ],
   "summaryDays": [
@@ -2572,14 +2592,14 @@
     {
       "date": "2026-12-19",
       "title": "Todos Santos y el atardecer",
-      "detail": "DesayunoOasis incluido · salida07:15propuesta · Palmita pagado · Mirador reservado16:30 · Balandra opcional",
+      "detail": "Desayuno Oasis incluido · salida 07:15 propuesta · Palmita pagado · El Mirador reservado 16:30 · Balandra opcional",
       "badge": "Mirador reservado"
     },
     {
       "date": "2026-12-20",
       "title": "Domingo: elegir plan y regresar",
-      "detail": "Todos Santos / descanso / tour opcional $4,600 · Álamo15:00 · vuelo17:58 · regreso terrestreBJX pendiente",
-      "badge": "Decidir mañana y regreso"
+      "detail": "Todos Santos / descanso / tour opcional $4,600 · Álamo 15:00 · vuelo 17:58 · BJX 20:34 · Hampton opcional",
+      "badge": "Hampton por decidir"
     }
   ],
   "day17Timeline": [
@@ -2799,7 +2819,7 @@
     "Taxi/Uber si se necesitan y margen para imprevistos.",
     "Confirmar tarifa del parque de Coronados y precio final del tour.",
     "Garantía de Álamo: monto por confirmar; puede ser retención, no gasto.",
-    "Regreso BJX–Aguascalientes: posible hotel y día extra de estacionamiento por límite nocturno; tarifas finales de peajes del Virtus (provisión incluida).",
+    "Regreso BJX–Aguascalientes: posible noche en Hampton (precio por cotizar) y día extra de estacionamiento por límite nocturno; tarifas finales de peajes del Virtus (provisión incluida).",
     "Si eligen Todos Santos el domingo: entrada al museo, café y estacionamiento; importe aún no verificado."
   ],
   "closingDays": [
@@ -2891,7 +2911,7 @@
         {
           "time": "20:34 · llegada a BJX",
           "title": "Equipaje y Virtus · regreso terrestre por resolver",
-          "detail": "No programar conducción directa a Aguascalientes: casi2h de noche superarían el máximo60min. Definir dónde dormir u otra alternativa antes del viaje; gasto aún sin presupuestar."
+          "detail": "Recuperar equipaje tras aterrizar20:34. Hampton Inn Silao–Aeropuerto Bajío es opción para descansar20–21, no reservado. Confirmar disponibilidad y traslado nocturno; evitar casi2h de conducción nocturna aAguascalientes. Precio y estacionamiento por verificar."
         }
       ]
     }
@@ -3199,5 +3219,16 @@
         "tolls-estimate"
       ]
     }
-  ]
+  ],
+  "returnStay": {
+    "recordId": "hampton-return",
+    "title": "¿Noche larga? Dormir cerca de BJX",
+    "date": "2026-12-20",
+    "name": "Hampton Inn by Hilton Silao–Aeropuerto Bajío",
+    "note": "Opción para la noche20–21 si llegan cansados. Sin reserva y precio por cotizar; no está sumado al presupuesto. Decidir y confirmar disponibilidad antes de viajar, sin esperar a estar agotados.",
+    "transferNote": "Hilton lo ubica a unos4km del aeropuerto. Prever15–20min de traslado como margen provisional más espera del transporte; no es navegación en vivo. Confirmar punto de recogida y servicio nocturno. Si recuperan el Virtus, coordinar estacionamiento en el hotel; si queda enBJX hasta el21, revisar posible cobro adicional.",
+    "sourceUrl": "https://www.hilton.com/es/hotels/bjxsghx-hampton-silao-aeropuerto-bajio/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hampton+Inn+by+Hilton+Silao+Aeropuerto+Bajio",
+    "checkedOn": "2026-12-03"
+  }
 }

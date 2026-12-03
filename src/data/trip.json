@@ -934,6 +934,11 @@
       "date": "2026-12-02",
       "title": "Traslado Aguascalientes a BJX",
       "detail": "GAP149/día×6=894. Virtus2026reserva600:320km/15kmLsupuesto×25=533.33. CentroAGS a parkingGAP148051.8m/6501.8s,plan3h+30minparking:salida11,terminal14:30,vuelo16:39. Regreso20tras20:34 supera60nocturnos: pendiente resolver sin inventar hotel. Proyección43113.18. Alerta15dic10:30."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Qué llevar y casetas",
+      "detail": "Se añade secciónQué llevar con lista práctica porcategorías y checks locales independientes dePreparativos. FuentesVolaris/operadorCoronados consultadas02dic. RCO noviembreautos182Encarnación+192León=374corredor,748ida/vuelta; accesosBJX porvalidar. CAPUFE30novSJD–SanJosé52/SanJosé–CSL95/SJD–CSL120 segúnrecorrido. Provisiónpeajes1100sinpagos; proyección44213.18. No confundir enlaceElMangle conparkingMANGLE. No se afirman rutas libres con tiempos de cuota."
     }
   ],
   "timeNotice": {
@@ -2599,6 +2604,14 @@
       "note": "320km presupuestados/15km por litro supuesto ×$25 = $533; reserva$600. Aparte de la SUV en BCS. Versión y rendimiento real desconocidos; no incluye peajes.",
       "sourceUrl": null,
       "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "tolls-estimate",
+      "title": "Casetas · provisión de ambos autos",
+      "amount": 1100,
+      "note": "Aguascalientes–León ida/vuelta y posibles libramientos en LosCabos. Reserva provisional; ruta final, accesos y tarifas por confirmar. No pagado.",
+      "sourceUrl": "https://redviacorta.mx/documents/d/red-v%C3%ADa-corta/tarifas-vigentes-farac",
+      "checkedOn": "2026-12-02"
     }
   ],
   "fuelEstimate": {
@@ -2626,12 +2639,12 @@
   },
   "budgetMissing": [
     "Cena en Zopilote del 18 y comidas/desayunos fuera de las tres bolsas asignadas.",
-    "Peajes y estacionamientos de pago.",
+    "Confirmar cobro final de casetas (provisión ya incluida) y estacionamientos adicionales.",
     "Propinas y bebidas si no caben en los presupuestos de comida.",
     "Taxi/Uber si se necesitan y margen para imprevistos.",
     "Confirmar tarifa del parque de Coronados y precio final del tour.",
     "Garantía de Álamo: monto por confirmar; puede ser retención, no gasto.",
-    "Regreso BJX–Aguascalientes: posible hotel y día extra de estacionamiento por límite nocturno; peajes del Virtus."
+    "Regreso BJX–Aguascalientes: posible hotel y día extra de estacionamiento por límite nocturno; tarifas finales de peajes del Virtus (provisión incluida)."
   ],
   "closingDays": [
     {
@@ -2742,5 +2755,215 @@
     "parkingSourceUrl": "https://www.aeropuertosgap.com.mx/es/guanajuato/estacionamiento.html",
     "airlineSourceUrl": "https://cms.volaris.com/es/informacion-util/en-el-aeropuerto/",
     "checkedOn": "2026-12-02"
+  },
+  "packingGroups": [
+    {
+      "title": "Documentos y dinero",
+      "items": [
+        {
+          "id": "id",
+          "title": "Identificación oficial vigente",
+          "note": "Cada persona; llevar el documento aceptado por Volaris. Guardar copias privadas offline."
+        },
+        {
+          "id": "driver",
+          "title": "Licencia y tarjeta de crédito de la persona conductora",
+          "note": "Vigentes y a su nombre, según requisitos de Álamo; confirmar monto de garantía."
+        },
+        {
+          "id": "passes",
+          "title": "Pases de abordar y reservas descargadas",
+          "note": "Vuelos, hoteles, tours y brazaletes: guardar en privado, nunca en el sitio público."
+        },
+        {
+          "id": "cash",
+          "title": "Dinero y medio de pago para casetas",
+          "note": "Revisar efectivo y/o TAG aceptado, saldo y tarjetas; conservar tickets y boleto de estacionamiento."
+        }
+      ]
+    },
+    {
+      "title": "Ropa y calzado",
+      "items": [
+        {
+          "id": "daily",
+          "title": "Ropa cómoda para seis días",
+          "note": "Como guía por persona: ropa interior para seis días, calcetines, camisetas y pantalón cómodo; ajustar a la maleta contratada."
+        },
+        {
+          "id": "warm",
+          "title": "Sudadera y chamarra ligera que corte el viento",
+          "note": "Para salidas tempranas, lancha y noches de diciembre; revisar pronóstico antes de empacar."
+        },
+        {
+          "id": "swim",
+          "title": "Traje de baño y ropa de cambio seca",
+          "note": "Por persona; llevar una muda en la mochila del tour y bolsa para ropa mojada."
+        },
+        {
+          "id": "sandals",
+          "title": "Sandalias con buena sujeción",
+          "note": "Para playa y ducha; evitar caminar trayectos largos con calzado resbaloso."
+        },
+        {
+          "id": "shoes",
+          "title": "Tenis cómodos y con agarre",
+          "note": "Para centro, malecón y accesos a playas. Zapatos de agua solo si ya los usan o el operador los recomienda."
+        },
+        {
+          "id": "dinner",
+          "title": "Un cambio para la cena de cumpleaños/El Mirador",
+          "note": "Cómodo y con una capa de abrigo; consultar si el restaurante exige vestimenta particular."
+        }
+      ]
+    },
+    {
+      "title": "Playa y tours",
+      "items": [
+        {
+          "id": "sunglasses",
+          "title": "Lentes de sol",
+          "note": "Por persona; cordón de sujeción opcional para la lancha."
+        },
+        {
+          "id": "hat",
+          "title": "Gorra o sombrero que no se vuele",
+          "note": "Por persona; preferir sujeción para el viento."
+        },
+        {
+          "id": "sun",
+          "title": "Bloqueador solar y camiseta de manga larga para el agua",
+          "note": "Llevar el producto solicitado por el operador y respetar las reglas del parque. Revisar tamaño del envase para el vuelo."
+        },
+        {
+          "id": "towel",
+          "title": "Toalla de secado rápido",
+          "note": "Una por persona; no asumir préstamo del hotel para tours."
+        },
+        {
+          "id": "drybag",
+          "title": "Bolsa impermeable y funda para celular",
+          "note": "Mantener protegidos teléfono, documentos y una muda; comprobar cierres antes del tour."
+        },
+        {
+          "id": "bottle",
+          "title": "Botella reutilizable y agua para carretera",
+          "note": "Los tours anuncian bebidas; el agua para traslados y playas por cuenta propia se prepara aparte."
+        },
+        {
+          "id": "snack",
+          "title": "Botanas y comida práctica para el circuito del 17",
+          "note": "Preparar antes de salir a playas; considerar tiempo para comer y recoger toda la basura."
+        },
+        {
+          "id": "gear",
+          "title": "Confirmar talla de chaleco, aletas y neopreno",
+          "note": "Equipo de snorkel incluido según operadores; no hace falta comprarlo. Coronados anuncia neopreno en invierno, verificar al reservar."
+        }
+      ]
+    },
+    {
+      "title": "Electrónica y navegación",
+      "items": [
+        {
+          "id": "phone",
+          "title": "Teléfono, cable y cargador de pared",
+          "note": "Revisar conectores de ambos teléfonos y cargar desde la noche anterior."
+        },
+        {
+          "id": "carusb",
+          "title": "Cable para CarPlay/Android Auto y cargador de auto",
+          "note": "Comprobar compatibilidad con el vehículo entregado; adaptador USB si ya lo tienen."
+        },
+        {
+          "id": "power",
+          "title": "Batería externa cargada",
+          "note": "Llevar en cabina y revisar las restricciones vigentes de Volaris para su capacidad y uso."
+        },
+        {
+          "id": "maps",
+          "title": "Mapas y datos esenciales descargados",
+          "note": "Guardar rutas y reservas offline; el mapa del sitio necesita internet."
+        },
+        {
+          "id": "storage",
+          "title": "Espacio libre para fotos",
+          "note": "Copia de seguridad previa y teléfono protegido para el agua."
+        }
+      ]
+    },
+    {
+      "title": "Aseo y cuidados personales",
+      "items": [
+        {
+          "id": "toiletries",
+          "title": "Cepillo, pasta y artículos de higiene",
+          "note": "Envases de hasta100ml si van en equipaje de mano; revisar reglas de Volaris."
+        },
+        {
+          "id": "meds",
+          "title": "Medicamentos personales habituales",
+          "note": "Cantidad suficiente y documentación si aplica. No incorporar recetas ni datos de salud al sitio."
+        },
+        {
+          "id": "basics",
+          "title": "Kit pequeño de cuidado personal",
+          "note": "Curitas, pañuelos y gel en envase permitido; útil en caminatas y carretera."
+        },
+        {
+          "id": "repellent",
+          "title": "Repelente, si suelen necesitarlo",
+          "note": "Opcional; revisar restricciones del envase y del lugar antes de llevarlo."
+        }
+      ]
+    },
+    {
+      "title": "Auto y antes de salir",
+      "items": [
+        {
+          "id": "virtus",
+          "title": "Revisar Virtus antes de ir a BJX",
+          "note": "Combustible, presión y estado de llantas, refacción o kit, luces y documentos del auto."
+        },
+        {
+          "id": "rental",
+          "title": "Inspeccionar SUV al recogerla",
+          "note": "Fotos privadas de daños y combustible; comprobar llantas, equipo de auxilio y teléfono de asistencia."
+        },
+        {
+          "id": "litter",
+          "title": "Bolsa para residuos y ropa húmeda",
+          "note": "No dejar basura en playas ni objetos de valor visibles dentro del auto."
+        },
+        {
+          "id": "limits",
+          "title": "Verificar peso y medidas del equipaje contratado",
+          "note": "No se conoce la franquicia de ambas personas; revisar billetes antes de cerrar maletas."
+        }
+      ]
+    }
+  ],
+  "packingSources": [
+    {
+      "title": "Volaris: restricciones de equipaje",
+      "url": "https://cms.volaris.com/es/informacion-util/politicas-de-equipaje/equipaje-restringido-y-prohibido/"
+    },
+    {
+      "title": "Coronados: equipo incluido y recomendaciones",
+      "url": "https://www.toursloreto.com/es/isla-coronados/"
+    }
+  ],
+  "tollInfo": {
+    "note": "Sí hay peajes. Aguascalientes–León por45D: tablas RCO noviembre2026 publican Encarnación182 y León192, corredor completo374 por sentido,748 ida/vuelta. El importe exacto aBJX depende de entradas/salidas. LosCabos: CAPUFE publica aeropuerto–SanJosé52, SanJosé–CaboSanLucas95 y aeropuerto–CaboSanLucas120 para auto. Son recorridos distintos, no sumar todos por un único paso. ElMangle de la autopista es un enlace, no el estacionamientoMANGLE deLaPaz. Para planificar se apartan1100:748 corredor principal más bolsa352 de libramientos/variaciones. No es cotización de ruta cerrada; validar navegación antes de salir. Elegir libre cambia tiempos y requiere recalcular la salida.",
+    "sources": [
+      {
+        "title": "RCO · tarifas noviembre2026",
+        "url": "https://redviacorta.mx/documents/d/red-v%C3%ADa-corta/tarifas-vigentes-farac"
+      },
+      {
+        "title": "CAPUFE · tarifas desde30nov2026",
+        "url": "https://pot.capufe.mx/gobmx/transparencia/Doc/TransparenciaF/Tarifas/Vigentes/2026/Tarifas-vigentes-2026.pdf"
+      }
+    ]
   }
 }

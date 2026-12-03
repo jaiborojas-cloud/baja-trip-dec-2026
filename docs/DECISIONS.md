@@ -332,3 +332,7 @@ Mirador2500, cenaLaPaz1000 y bolsaOasis1500 segúnusuario;2500k interpretado2500
 ## 2026-12-02 · Aguascalientes a BJX
 
 GAP149/día×6=894provisión. Virtus320km/15supuesto×25=533.33,reserva600. CentroAGS–parkingGAP148051.8m/6501.8s,plan3h+30parking,salida11/terminal14:30. Origen no domiciliario. Regreso20tras20:34excede60nocturnos:pendientepernocta/alternativa, sin inventar gasto. Proyección43113.18. Alerta app15dic10:30America/Mexico_City.
+
+## 2026-12-02 · Equipaje y peajes
+
+Qué llevar separado dePreparativos, conchecks locales.31objetos prácticos, sin compras deequipo incluido ni medicación recomendada. Volaris restricciones yCoronados consultados. RCO noviembre:autosEncarnación182/León192;corredor374por sentido, depende accesos. CAPUFE30nov:52aeropuerto–SanJosé,95SanJosé–CSL,120aeropuerto–CSL. Reserva1100peajes, no pago ni cotizaciónexacta. Proyección44213.18. Revisar ruta antes desalida; no afirmar sincasetas.

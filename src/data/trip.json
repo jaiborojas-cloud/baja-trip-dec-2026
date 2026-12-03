@@ -246,7 +246,7 @@
       "time": null,
       "place": "Loreto",
       "note": "El usuario elige Isla Coronado con Loreto Sea and Land Tours para la mañana del 18 y planea reservar el 03 dic 2026; todavía no reservado. Fecha anterior propuesta: 17 dic, trasladada al 18. Web toursloreto.com publica salida orientativa 09:00 desde marina y regreso 13:30–14:30, con alimentos/bebidas/equipo; no son horarios ni inclusiones de una reserva confirmada. Cotizar paquete, impuesto/acceso al parque, neopreno, comida, cita y muelle exactos. No confundir con otras empresas o dominios de nombre parecido. Traslado de referencia Oasis–marina 912.7 m/12.17 min calculados, prever 20–25 min más 10 de acceso; no fijar salida de hotel hasta tener cita.",
-      "source": "Usuario ·02dic2026 · elección de operador y reserva futura; oferta https://www.toursloreto.com/es/isla-coronados/ consultada02dic",
+      "source": "Usuario y página oficial toursloreto.com/es/isla-coronados/ · consulta 02 dic 2026",
       "publicOffer": {
         "operator": "Loreto Sea and Land Tours",
         "plannedBookingOn": "2026-12-03",
@@ -255,7 +255,7 @@
         "referenceDepartureTime": "09:00",
         "referenceReturnWindow": "13:30–14:30",
         "referencePricePerPerson": 1600,
-        "note": "Oferta pública de referencia, no cotización ni reserva: confirmar total para dos, comida, brazaletes y condiciones. Tarifa de parque publicada 110 MXN puede estar desactualizada; verificar sin presupuestarla como vigente."
+        "note": "Referencia pública: $1,600 por persona ($3,200 para dos), sin reserva. Incluye alimentos, bebidas y equipo de snorkel, con neopreno en invierno/primavera. Propinas y alcohol no incluidos. La web separa acceso al parque de $110 por persona: confirmar vigencia y total final antes de pagar."
       }
     },
     {
@@ -908,6 +908,11 @@
       "date": "2026-12-02",
       "title": "Itinerario del 17 simplificado",
       "detail": "Línea de tiempo única: desayuno, salida máxima07:15, gasolina, Oasis, playas, regreso16 y cena. EstanciaOasis17–19 en una tarjeta confirmada/pagada por4321, sin unir registros contables ni dar cena por pagada. Horas propuestas identificadas; check-in exacto desconocido no equivale a fecha sin confirmar. Rutas, alternativas y combustible bajo consulta plegada. Usuario autoriza publicar todos los cambios acumulados."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Coronados18 y cena Zopilote",
+      "detail": "Página oficial consultada02dic:1600porpersona, alimentos/bebidas/equipo y neopreno invierno; salida09/regreso13:30–14:30 orientativos. Parque110 publicado porpersona separado, vigencia por confirmar. No se confirma reserva/pago. Día18 en secuencia cronológica, Oasis pagado, regreso propio y paseo flexible. Usuario pide conservar solo Zopilote como opción de cena; MiLoreto/Oasis archivados active:false. Se añade GoogleMaps y enlace oficial restaurante."
     }
   ],
   "timeNotice": {
@@ -1864,7 +1869,7 @@
       "date": "2026-12-18",
       "name": "Mi Loreto",
       "status": "propuesto",
-      "active": true,
+      "active": false,
       "amount": null,
       "reason": "Recomendada para variar después del tour: cocina mexicana y paseo por el centro",
       "address": "Andador Juan María de Salvatierra 50, Centro",
@@ -1902,7 +1907,7 @@
       "status": "propuesto",
       "active": true,
       "amount": null,
-      "reason": "Alternativa casual: pizza y cocina de pub junto a la plaza",
+      "reason": "Opción elegida para cenar: pizza y cerveza artesanal junto a la plaza; sin reserva.",
       "address": "Calle Davis 13, Centro",
       "suggestedTime": "18:00–19:00",
       "hours": "Fuentes discrepan:16:30–22:00 o 18:00–22:00; las 18:00 encajan como propuesta, confirmar ese día. No programar comida temprana aquí sin verificar.",
@@ -1929,14 +1934,15 @@
           "planningMinutesMax": 27,
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-111.341588,26.011084;-111.3391741,26.0061295?overview=false"
         }
-      ]
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Zopilote%20Brewing%20Co.%20Calle%20Davis%2013%20Loreto%20Baja%20California%20Sur"
     },
     {
       "id": "oasis18",
       "date": "2026-12-18",
       "name": "Restaurante del Carmen · Oasis",
       "status": "propuesto",
-      "active": true,
+      "active": false,
       "amount": null,
       "reason": "Alternativa de descanso: cenar en el hotel sin mover el auto",
       "address": "Dentro de Hotel Oasis, extremo sur del malecón",
@@ -2431,6 +2437,53 @@
       "time": "Después del regreso · sin hora reservada",
       "title": "Cumpleaños, cena y descanso",
       "detail": "Propuesta: cenar en el restaurante del Carmen de Oasis, sin otro traslado en auto. Horario publicado de cena hasta 22:00; confirmar última orden y mesa. La cena no está incluida ni pagada con el hospedaje."
+    }
+  ],
+  "day18Timeline": [
+    {
+      "time": "Antes de salir · hora por acordar",
+      "title": "Desayuno y preparación en Oasis",
+      "detail": "Hospedaje 18–19 confirmado y pagado: $2,001 MXN. Confirmar desayuno y resguardo de auto/equipaje durante el tour; misma habitación entre noches por acordar."
+    },
+    {
+      "time": "Antes de la cita · traslado a pie",
+      "title": "Oasis → marina de Loreto",
+      "detail": "Referencia: 913 m; reservar 20–25 min a pie más 10 min de acceso. Fijar salida del hotel cuando el operador confirme la cita y el muelle exactos; no requiere conducir."
+    },
+    {
+      "time": "09:00 · referencia del operador",
+      "title": "Isla Coronados · Sea and Land Tours",
+      "detail": "Por reservar para el 18; sin pago ni horario confirmado. Precio publicado $1,600 por persona ($3,200 para dos), con acceso al parque separado. Confirmar total y condiciones."
+    },
+    {
+      "time": "09:00–09:30 · orientativo",
+      "title": "Fauna alrededor de la isla",
+      "detail": "Recorrido por colonias de lobos marinos y aves; avistamientos y actividades sujetos a condiciones."
+    },
+    {
+      "time": "09:30–11:00 · orientativo",
+      "title": "Snorkel",
+      "detail": "Exploración alrededor de la isla. Equipo incluido; el operador anuncia neopreno en invierno y primavera."
+    },
+    {
+      "time": "11:00–13:30 · orientativo",
+      "title": "Playa y picnic",
+      "detail": "Playa, almuerzo y tiempo para explorar o hacer snorkel. Alimentos y bebidas incluidos en la oferta pública; avisar restricciones alimentarias al reservar."
+    },
+    {
+      "time": "13:30–14:30 · regreso de referencia",
+      "title": "Regreso a Loreto",
+      "detail": "Franja estimada del operador, ajustable por clima y operación. Volver a Oasis: reservar 20–25 min caminando desde la marina, sujeto al punto real de desembarque."
+    },
+    {
+      "time": "Después del regreso · flexible",
+      "title": "Descanso y paseo por Loreto",
+      "detail": "Descansar en Oasis y, si apetece, caminar por misión, plaza y malecón. Oasis → misión: prever 25–30 min a pie por trayecto. El museo cierra a las 15:00 según la referencia consultada; no contar con visitarlo después del tour."
+    },
+    {
+      "time": "18:00–19:00 · propuesta",
+      "title": "Cena en Zopilote Brewing",
+      "detail": "Única alternativa de cena mostrada. Desde Oasis: 1.34 km, reservar 22–27 min a pie por trayecto. Consultar carta y apertura; elegir taxi si el cansancio o las condiciones del regreso lo aconsejan."
     }
   ]
 }

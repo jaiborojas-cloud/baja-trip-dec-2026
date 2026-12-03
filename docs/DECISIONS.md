@@ -316,3 +316,7 @@ Ruta principal por One; MANGLE solo referencia breve de respaldo. Zar adicional 
 ## 2026-12-02 · Día17 cronológico y publicación autorizada
 
 Vista única del17 con once pasos breves, estanciaOasis17–19 en una tarjeta confirmada/pagada4321. Los dos registros contables siguen separados; cena propuesta no pagada. Rutas y alternativas plegadas. Eliminadas contradicciones antiguas de confirmación en notas vigentes. Usuario autoriza publicar correcciones acumuladas15–17.
+
+## 2026-12-02 · Día18 y oferta oficial Coronados
+
+Página oficial revisada: cronograma09–14:30 orientativo,1600porpersona y parque110 publicado aparte; tarifa final por confirmar. Incluye picnic/bebidas/equipo/neopreno en invierno. Reserva/pago siguen desconocidos. Vista cronológica breve, traslado peatonal con margen, regreso y descanso; solo Zopilote activo para cena por instrucción explícita (excepción a terna). Enlaces oficial y GoogleMaps. Otras cenas archivadas.

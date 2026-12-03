@@ -293,3 +293,14 @@
 - Preparación y pendientes actualizados; no se crean recordatorios adicionales ni reservas reales.
 
 - Validación:26 pruebas aprobadas y build correcto conprecachéPWA. Pago deOasis no altera confirmationPending; vuelos2 sinflightLegs inventados; Balandra conserva pago y condiciónopcional. Historial y presupuesto vigente cotejados. Último tramoBalandra–Palmita119106.5m/105.88min, margen115–135, añadido para alternativa.
+
+## 2026-12-02 · Vuelos compartidos y limpieza de vistas
+
+- Usuario confirma mismos vuelos y horarios para ambos. Se incorporan flightLegs con evidencia explícita; pagos5407cadauno intactos. Pendiente de horariospersona2 resuelto; números de vuelo/check-in permanecen.
+- Resumen6días y6decisiones vigentes separados de la bitácora completa, conservada plegada. Preparativos agrupa16acciones vigentes, duplicados/respaldo conservados conactive:false. Progreso y conteos usan soloactivas, sin alterar marcas locales previas.
+- Mapa incluye hoteles, muelle, playas, TodosSantos, Mirador yCoronado. Coronado26.117915,-111.2735184 segúnNominatimOSM. ReferenciaPlazaDoradas ya documentada con enlaceOSM; no se inventa fuentehotelera.
+- DieztrazadosOSRM calculados02dic enmap-routes.json conoverview=simplified/geometries=geojson desdeURLsya verificadas. Se elimina línea recta, se añaden filtros yBalandraopcional. Sin tráfico en vivo, ni rutasmarinas inventadas. Accesos y estacionamientos exactos por corroborar.
+
+- Se añade aviso de actualización PWA cuando haya serviceworker nuevo, para que futuras versiones puedan recargarse desde el sitio sin cerrar todas las pestañas. No altera preferencias locales. La primera actualización desde versiones anteriores puede requerir reabrir. Se limpian espacios de textos visibles sin tocar fechasISO ni URLs.
+
+- Validación:29pruebas aprobadas, TypeScript/build correctos y12entradas deprecachéPWA. Presupuesto sin cambio30199.18,pagado26499.18,saldo3700. Pruebas verifican vuelos iguales, archivo conservado, accionesactivas ygeometrías de10rutas. Revisión visual deldespliegue pendiente.

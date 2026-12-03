@@ -131,7 +131,7 @@
       "end": "2026-12-16",
       "time": null,
       "place": "La Paz",
-      "note": "El usuario informa cancelación de la estancia 15–16 dic el 2 dic 2026. Pago previo $1,443 MXN conservado; reembolso, penalidad y plazo sin confirmar. No se considera hospedaje vigente. La propuesta independiente del 16–17 no se cancela ni confirma con este mensaje. Seguimiento de reembolso: usuario indica plazo7días hábiles desde02dic2026. Fecha de seguimiento11dic contando desde el día siguiente y excluyendo sábados/domingo; no se afirma abono recibido.",
+      "note": "El usuario informa cancelación de la estancia 15–16 dic el 2 dic 2026. Pago previo $1,443 MXN conservado; reembolso, penalidad y plazo sin confirmar. No se considera hospedaje vigente. La propuesta independiente del 16–17 no se cancela ni confirma con este mensaje. Seguimiento de reembolso: usuario indica plazo 7 días hábiles desde 02 dic 2026. Fecha de seguimiento 11 dic contando desde el día siguiente y excluyendo sábados/domingo; no se afirma abono recibido.",
       "source": "Mensajes del usuario · 02 dic 2026 · pago previo y cancelación reportada"
     },
     {
@@ -174,7 +174,7 @@
       "end": null,
       "time": null,
       "place": "Balandra",
-      "note": "Dos brazaletes adquiridos y pagados: se conserva $130 sin cancelación ni reembolso asumidos. Usuario informa turno de tarde y evalúa omitir la visita para priorizar Todos Santos y atardecer en El Mirador. CONANP publica turno13:00–17:00; corroborar comprobante y condiciones/cupo. Es una opción, no actividad obligatoria. Si se elige, visita corta y salida objetivo14:00; no quedarse hasta17:00 si se mantiene El Mirador.",
+      "note": "Dos brazaletes adquiridos y pagados: se conserva $130 sin cancelación ni reembolso asumidos. Usuario informa turno de tarde y evalúa omitir la visita para priorizar Todos Santos y atardecer en El Mirador. CONANP publica turno 13:00–17:00; corroborar comprobante y condiciones/cupo. Es una opción, no actividad obligatoria. Si se elige, visita corta y salida objetivo 14:00; no quedarse hasta 17:00 si se mantiene El Mirador.",
       "source": "Usuario y https://descubreanp.conanp.gob.mx/es/conanp/anp?suri=9 · consultado02dic2026",
       "itineraryRole": "opcional"
     },
@@ -325,7 +325,7 @@
       "end": null,
       "time": null,
       "place": "El Mirador Ocean View Restaurant · Todos Santos",
-      "note": "Usuario desea atardecer el sábado19 y planea reservar el03dic2026. No hay reserva, hora ni precio contratados. Sugerencia pedir mesa16:30 con vista al mar; puesta solar17:38 en Todos Santos el19dic. OficialGuaycura abre13:00–21:00; OpenTable anuncia estacionamiento40autos, sin vigilancia confirmada. Precio de referencia más$500por persona, no cotización final; confirmar carta, mesa normal frente a experiencias especiales, cupoSUV y acceso. Regreso aPalmita20–30min planeados con referencia del mapa oficial del hotel; prever ruta y estacionamiento de noche, sin exceder60min nocturnos.",
+      "note": "Usuario desea atardecer el sábado 19 y planea reservar el 03 dic 2026. No hay reserva, hora ni precio contratados. Sugerencia pedir mesa 16:30 con vista al mar; puesta solar 17:38 en Todos Santos el 19 dic. OficialGuaycura abre 13:00–21:00; OpenTable anuncia estacionamiento 40 autos, sin vigilancia confirmada. Precio de referencia más$500 por persona, no cotización final; confirmar carta, mesa normal frente a experiencias especiales, cupoSUV y acceso. Regreso aPalmita 20–30 min planeados con referencia del mapa oficial del hotel; prever ruta y estacionamiento de noche, sin exceder 60 min nocturnos.",
       "source": "Usuario ·02dic2026 · intención de reservar; https://www.guaycura.com/restaurantes/el-mirador-restaurante y calendario solarTodosSantos"
     },
     {
@@ -344,17 +344,37 @@
     },
     {
       "id": "volaris-persona-2",
-      "title": "Vuelos · persona2",
+      "title": "Vuelos Volaris · persona 2",
       "kind": "vuelo",
-      "status": "reservado",
+      "status": "confirmado",
       "payment": "pagado",
       "amount": 5407,
-      "start": null,
-      "end": null,
+      "start": "2026-12-15",
+      "end": "2026-12-20",
       "time": null,
-      "place": null,
-      "note": "El usuario confirma vuelos de persona2 pagados por $5,407 MXN, mismo importe individual. Se incorpora como compra real. Horarios, fechas exactas del billete y números de vuelo todavía no aportados para esta persona: no copiar flightLegs de persona1. Antecedente: solo importe de referencia y pago desconocido, conservado en historial.",
-      "source": "Usuario ·02dic2026 · vuelos persona2 pagados, mismo importe individual $5,407"
+      "place": "BJX – SJD · SJD – BJX",
+      "note": "El usuario confirma que ambas personas viajan juntas en los mismos vuelos, fechas y horarios. Importe individual$5,407 MXN pagado; fecha de pago no informada. Horarios locales: BJX UTC−6 y SJD UTC−7. Números de vuelo y check-in pendientes. Antecedentes de incertidumbre conservados en el historial.",
+      "source": "Usuario ·02dic2026 · confirma mismos vuelos y horarios para ambos; pago confirmado previamente",
+      "flightLegs": [
+        {
+          "date": "2026-12-15",
+          "origin": "BJX",
+          "destination": "SJD",
+          "departureTime": "16:39",
+          "arrivalTime": "17:28",
+          "arrivalOffset": "-07:00",
+          "departureOffset": "-06:00"
+        },
+        {
+          "date": "2026-12-20",
+          "origin": "SJD",
+          "destination": "BJX",
+          "departureTime": "17:58",
+          "arrivalTime": "20:34",
+          "arrivalOffset": "-06:00",
+          "departureOffset": "-07:00"
+        }
+      ]
     },
     {
       "id": "plaza-doradas",
@@ -431,7 +451,7 @@
       "end": "2026-12-18",
       "time": null,
       "place": "Loreto",
-      "note": "Oasis17–18dic2026: habitación estándar vista al mar, dos adultos y una noche. Total$2,320MXN, ya pagado según el usuario; saldo$0. El correo inicial decía pendiente de confirmación y aún falta confirmación final del hotel. La noche18–19 por$2,001 pagados conserva su registro independiente. Solicitar vincular ambas noches, continuidad de habitación, estacionamientoSUV y guardaequipaje temprano. Antecedente de pago anterior conservado en el historial; no se publican captura ni identificadores personales.",
+      "note": "Oasis 17–18 dic 2026: habitación estándar vista al mar, dos adultos y una noche. Total$2,320 MXN, ya pagado según el usuario; saldo$0. El correo inicial decía pendiente de confirmación y aún falta confirmación final del hotel. La noche 18–19 por$2,001 pagados conserva su registro independiente. Solicitar vincular ambas noches, continuidad de habitación, estacionamientoSUV y guardaequipaje temprano. Antecedente de pago anterior conservado en el historial; no se publican captura ni identificadores personales.",
       "source": "Captura previa y actualización del usuario ·02dic2026 · importe $2,320 pagado; fecha de pago no informada",
       "confirmationPending": true,
       "amountPaid": 2320,
@@ -458,121 +478,279 @@
       "name": "La Paz",
       "lat": 24.1426,
       "lng": -110.3128,
-      "description": "Referencia de ciudad. One 16–17 reservado y auto autorizado; Zar 15–16 cancelado, reembolso pendiente de verificar."
+      "description": "One 16–17 pagado; estacionamiento autorizado. Muelle Fiscal: cita 10:45 el 16.",
+      "category": "Destino",
+      "statusLabel": "Referencia"
     },
     {
       "id": "balandra",
       "name": "Balandra",
       "lat": 24.3214,
       "lng": -110.325,
-      "description": "Referencia aproximada de playa. Visita en tour el 16 dic y acceso terrestre adquirido para el 19 dic; turno terrestre y conveniencia de ambas visitas por revisar."
+      "description": "Acceso terrestre 19 turno de tarde, opcional. Ya se visita en tour el 16. Confirmar comprobante y cupo; no se ha cancelado nada.",
+      "category": "Opcional",
+      "statusLabel": "Opcional · brazaletes pagados"
     },
     {
       "id": "espiritu",
       "name": "Isla Espíritu Santo",
       "lat": 24.476,
       "lng": -110.334,
-      "description": "Referencia aproximada de isla. Tour compartido con Balandra el 16 dic: cita 10:45 Muelle Fiscal de La Paz, salida 11:00; regreso habitual 17:30."
+      "description": "Referencia aproximada de isla. Tour compartido con Balandra el 16 dic: cita 10:45 Muelle Fiscal de La Paz, salida 11:00; regreso habitual 17:30.",
+      "category": "Naturaleza",
+      "statusLabel": "Tour confirmado"
     },
     {
       "id": "loreto",
       "name": "Loreto",
       "lat": 26.0128,
       "lng": -111.3433,
-      "description": "Oasis18–19 confirmado y pagado. Solicitud17–18 recibida, total$2,320 sin pagar y confirmación final pendiente. TourCoronado18 por reservar."
+      "description": "Oasis 17–19 pagado; confirmación final 17–18 pendiente. Coronado 18 por reservar.",
+      "category": "Destino",
+      "statusLabel": "Referencia"
     },
     {
       "id": "requeson",
       "name": "Playa El Requesón",
       "lat": 26.6374759,
       "lng": -111.8320651,
-      "description": "Referencia OSM de playa; propuesta condicionada para 17 dic. Acceso, tarifa y estacionamiento pendientes."
+      "description": "Referencia OSM de playa; propuesta condicionada para 17 dic. Acceso, tarifa y estacionamiento pendientes.",
+      "category": "Naturaleza",
+      "statusLabel": "Propuesta17"
+    },
+    {
+      "id": "plaza-doradas",
+      "name": "Hotel Boutique Plaza Doradas",
+      "lat": 23.06246986,
+      "lng": -109.7029563,
+      "category": "Hotel",
+      "statusLabel": "Confirmado · pago en hotel",
+      "description": "Noche 15–16. Dirección de referencia del sitio oficial; confirmar acceso.",
+      "sourceUrl": "https://www.openstreetmap.org/?mlat=23.06246986&mlon=-109.70295630"
+    },
+    {
+      "id": "one-lapaz",
+      "name": "One La Paz",
+      "lat": 24.15503,
+      "lng": -110.31343,
+      "category": "Hotel",
+      "statusLabel": "Confirmado y pagado",
+      "description": "Noche 16–17; auto autorizado. Acceso temprano, equipaje y vigilancia por corroborar.",
+      "sourceUrl": "https://www.fiestamericanatravelty.com/one-hoteles/hoteles/one-la-paz"
+    },
+    {
+      "id": "oasis-map",
+      "name": "Hotel Oasis Loreto",
+      "lat": 26.0061295,
+      "lng": -111.3391741,
+      "category": "Hotel",
+      "statusLabel": "Pagado17–19 · confirmación17–18 pendiente",
+      "description": "Dos registros para ambas noches; confirmar continuidad de habitación y equipaje.",
+      "sourceUrl": "https://hoteloasis.com/"
+    },
+    {
+      "id": "palmita-map",
+      "name": "Proyecto Palmita",
+      "lat": 23.368180035,
+      "lng": -110.183717226,
+      "category": "Hotel",
+      "statusLabel": "Reservado y pagado",
+      "description": "Noche 19–20. Referencia del mapa oficial, no portón o estacionamiento garantizado.",
+      "sourceUrl": "https://proyectopalmita.com/en/connect-with-us/"
+    },
+    {
+      "id": "muelle-fiscal",
+      "name": "Muelle Fiscal de La Paz",
+      "lat": 24.161194,
+      "lng": -110.318436,
+      "category": "Actividad",
+      "statusLabel": "Cita16dic10:45",
+      "description": "Acceso de referencia; confirmar punto exacto con Baja Vice.",
+      "sourceUrl": "https://www.openstreetmap.org/"
+    },
+    {
+      "id": "coyote-map",
+      "name": "Playa El Coyote",
+      "lat": 26.724532,
+      "lng": -111.908305,
+      "category": "Naturaleza",
+      "statusLabel": "Propuesta17",
+      "description": "Visita breve propuesta; acceso y estacionamiento pendientes.",
+      "sourceUrl": "https://www.openstreetmap.org/"
+    },
+    {
+      "id": "santispac-map",
+      "name": "Playa Santispac",
+      "lat": 26.7649923,
+      "lng": -111.8881726,
+      "category": "Naturaleza",
+      "statusLabel": "Propuesta17",
+      "description": "Punto norte del circuito propuesto, sin agregar Mulegé pueblo.",
+      "sourceUrl": "https://www.openstreetmap.org/"
+    },
+    {
+      "id": "todos-map",
+      "name": "Todos Santos · centro",
+      "lat": 23.450067,
+      "lng": -110.225374,
+      "category": "Destino",
+      "statusLabel": "Propuesta19",
+      "description": "Paseo corto condicionado al traslado, equipaje y llegada a El Mirador.",
+      "sourceUrl": "https://www.openstreetmap.org/"
+    },
+    {
+      "id": "mirador-map",
+      "name": "El Mirador · Todos Santos",
+      "lat": 23.4354314,
+      "lng": -110.2330918,
+      "category": "Comida",
+      "statusLabel": "Por reservar19",
+      "description": "Mesa 16:30 sugerida para atardecer 17:38. Confirmar estacionamiento y precio.",
+      "sourceUrl": "https://www.guaycura.com/restaurantes/el-mirador-restaurante"
+    },
+    {
+      "id": "coronado-map",
+      "name": "Isla Coronado",
+      "lat": 26.117915,
+      "lng": -111.2735184,
+      "category": "Actividad",
+      "statusLabel": "Tour18 por reservar",
+      "description": "Referencia OSM de isla. Sea and Land Tours elegido; cita y muelle por confirmar. No es una ruta de carretera.",
+      "sourceUrl": "https://www.openstreetmap.org/"
     }
   ],
   "checklist": [
     {
       "id": "flights",
-      "title": "Ambos vuelos pagados: verificar fechas/horarios de persona2 y números de vuelo; preparar check-in"
+      "title": "Recuperar números de vuelo y preparar check-in de ambas personas",
+      "active": true,
+      "category": "Documentos y equipaje"
     },
     {
       "id": "palmitas",
-      "title": "Recuperar horarios de entrada/salida y condiciones de Proyecto Palmita"
+      "title": "Confirmar entrada, salida y acceso nocturno de Palmita",
+      "active": true,
+      "category": "Traslados y hoteles"
     },
     {
       "id": "nights",
-      "title": "Obtener confirmación final de Oasis17–18; solicitud recibida, no falta iniciar reserva"
+      "title": "Obtener confirmación final de Oasis 17–18; solicitud recibida, no falta iniciar reserva",
+      "active": false,
+      "category": "Archivo"
     },
     {
       "id": "island",
-      "title": "Preparar el tour del 16: Muelle Fiscal 10:45, equipo personal y saldo de $2,200"
+      "title": "Llevar equipo personal y preparar saldo$2,200 de Baja Vice",
+      "active": true,
+      "category": "Reservas y pagos"
     },
     {
       "id": "loreto",
-      "title": "Recuperar detalles del tour de Loreto"
+      "title": "Recuperar detalles del tour de Loreto",
+      "active": false,
+      "category": "Archivo"
     },
     {
       "id": "balandra",
-      "title": "Decidir Balandra19 opcional turno tarde frente a Todos Santos; no cancelar ni asumir reembolso de brazaletes"
+      "title": "Elegir si visitar Balandra 19 o priorizar Todos Santos y El Mirador",
+      "active": true,
+      "category": "Elegir juntos"
     },
     {
       "id": "car",
-      "title": "Completar pre check-in Álamo y confirmar tolerancia de recogida, garantía, combustible y traslado"
+      "title": "Completar pre check-in Álamo; confirmar garantía, tolerancia y traslado al mostrador",
+      "active": true,
+      "category": "Traslados y hoteles"
     },
     {
       "id": "mirador",
-      "title": "Reservar El Mirador para19: mesa sugerida16:30, vista al mar, precio y estacionamiento"
+      "title": "Reservar El Mirador 19: solicitar mesa 16:30, vista al mar y precio",
+      "active": true,
+      "category": "Reservas y pagos"
     },
     {
       "id": "jorobada",
-      "title": "Decidir el tour de ballena jorobada del 20 y cotejarlo con el vuelo"
+      "title": "Decidir el tour de ballena jorobada del 20 y cotejarlo con el vuelo",
+      "active": false,
+      "category": "Archivo"
     },
     {
       "id": "balandra-doble",
-      "title": "Revisar visita a Balandra del tour del 16 y acceso terrestre del 19 sin cancelar reservas"
+      "title": "Revisar visita a Balandra del tour del 16 y acceso terrestre del 19 sin cancelar reservas",
+      "active": false,
+      "category": "Archivo"
     },
     {
       "id": "car-documents",
-      "title": "Preparar licencia, identificación y tarjeta de crédito vigentes a nombre de la persona conductora"
+      "title": "Llevar licencia, identificación y tarjeta de crédito vigentes de la persona conductora",
+      "active": true,
+      "category": "Documentos y equipaje"
     },
     {
       "id": "zar-refund",
-      "title": "Verificar reembolso Zar$1,443: plazo7días hábiles desde02dic; seguimiento11dic"
+      "title": "Verificar reembolso Zar$1,443; seguimiento 11 dic",
+      "active": true,
+      "category": "Reservas y pagos"
     },
     {
       "id": "plaza-doradas-payment",
-      "title": "Pagar $1,500 en Plaza Doradas y planear salida diurna del 16 hacia La Paz"
+      "title": "Preparar pago$1,500 de Plaza Doradas y salida temprana del 16",
+      "active": true,
+      "category": "Reservas y pagos"
     },
     {
       "id": "birthday-17",
-      "title": "Planear cumpleaños del 17 y hospedaje 17–18, con traslados de día"
+      "title": "Elegir playas favoritas del 17 y acordar el circuito con margen de regreso",
+      "active": true,
+      "category": "Elegir juntos"
     },
     {
       "id": "mangle-parking",
-      "title": "MANGLE solo como respaldo: verificar tarifa, horario, cupo SUV y vigilancia si falla el acceso autorizado a One"
+      "title": "MANGLE solo como respaldo: verificar tarifa, horario, cupo SUV y vigilancia si falla el acceso autorizado a One",
+      "active": false,
+      "category": "Archivo"
     },
     {
       "id": "uber-lapaz",
-      "title": "Comprobar tarifa, disponibilidad y punto de recogida Uber en La Paz; mantener taxi alternativo"
+      "title": "Comprobar tarifa, disponibilidad y punto de recogida Uber en La Paz; mantener taxi alternativo",
+      "active": false,
+      "category": "Archivo"
     },
     {
       "id": "fuel-pickup",
-      "title": "Álamo 15: comprobar nivel real y combustible; preparar carga en SanJosé si falta, sin asumir tanque lleno."
+      "title": "Revisar nivel y tipo de combustible al recoger Álamo; cargar si hace falta",
+      "active": true,
+      "category": "Traslados y hoteles"
     },
     {
       "id": "fuel-road17",
-      "title": "Antes del 17: confirmar estación abierta en LaPaz; cargar en salida, revisar en CiudadConstitución y completar en Loreto antes de las playas."
+      "title": "Confirmar gasolineras y descargar rutas de los días 17 y 19",
+      "active": true,
+      "category": "Traslados y hoteles"
     },
     {
       "id": "oasis-extra",
-      "title": "Oasis17–18 pagado: obtener confirmación final y vincular18–19; misma habitación, equipaje y estacionamiento"
+      "title": "Obtener confirmación final de Oasis 17–18 y vincular ambas noches; pago ya resuelto",
+      "active": true,
+      "category": "Reservas y pagos"
     },
     {
       "id": "one-breakfast",
-      "title": "One reservado: confirmar desayuno a las 06:00 el 17 y horario de acceso temprano al estacionamiento el 16"
+      "title": "Confirmar desayuno temprano en One y hora de acceso al estacionamiento",
+      "active": true,
+      "category": "Traslados y hoteles"
     },
     {
       "id": "loreto-tour18",
-      "title": "Reservar Coronado con Loreto Sea and Land Tours (previsto 03 dic); confirmar cita/muelle, regreso, comida, neopreno, parque y precio final"
+      "title": "Reservar Coronado 18 y confirmar cita, muelle, precio total e inclusiones",
+      "active": true,
+      "category": "Reservas y pagos"
+    },
+    {
+      "id": "pack-offline",
+      "title": "Descargar información offline, llevar cargadores, agua, toalla y ropa de cambio",
+      "category": "Documentos y equipaje",
+      "active": true
     }
   ],
   "decisions": [
@@ -710,6 +888,11 @@
       "date": "2026-12-02",
       "title": "Pagos de Oasis y vuelos2; plan del sábado19",
       "detail": "Usuario confirma Oasis17–18 pagado2320 y vuelospersona2 pagados5407. Pago no sustituye confirmación finalOasis ni permite copiar horarios del otro billete. Vuelos2 pasan a reservado como compra real, fechas/horarios pendientes. Presupuesto vigente30199.18,pagado26499.18,saldo3700. Usuario propone Todos Santos y El Mirador19, reserva prevista03dic; mesa16:30 sugerida y puesta17:38. Balandra comprado130 sigue opcional turno tarde, sin cancelar ni borrar. Plan principalLoreto–TodosSantos–Palmita–Mirador, nocturno20–30min haciaPalmita; alternativas de descanso o Balandra breve sinpaseo."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Vuelos conjuntos y limpieza de vistas actuales",
+      "detail": "Usuario confirma mismos vuelos y horarios para ambas personas. Se incorporan flightLegs iguales con evidencia explícita; pagos individuales5407 conservados sin duplicar gasto. Se resuelve pendiente de horarios persona2. Preparativos agrupa solo acciones vigentes y archiva duplicados; resumen usa datos actuales y decisiones principales separadas de bitácora completa. Mapa añade hoteles/destinos verificados y10trazadosOSRM; se elimina línea recta. Balandra opcional identificada. No se borran antecedentes."
     }
   ],
   "timeNotice": {
@@ -2000,19 +2183,19 @@
       "periodDays": 7,
       "dueOn": "2026-12-11",
       "calculationNote": "Fecha calculada desde el día siguiente, excluyendo sábados y domingos; confirmar cómputo del hotel.",
-      "note": "Cancelado15–16dic. Comprobar abono; si no aparece, contactar al hotel. No se descuenta ni se da por recibido. Alerta en la app prevista11dic09:00, hora del centro.",
+      "note": "Cancelado 15–16 dic. Comprobar abono; si no aparece, contactar al hotel. No se descuenta ni se da por recibido. Alerta en la app prevista 11 dic 09:00, hora del centro.",
       "source": "Usuario ·02dic2026 · plazo desde hoy y días hábiles"
     },
     {
       "id": "oasis-confirmation",
-      "title": "Confirmación de Oasis17–18",
+      "title": "Confirmación de Oasis 17–18",
       "status": "pendiente",
       "amount": null,
       "startedOn": null,
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Oasis17–18 por $2,320 ya pagado según el usuario. Falta confirmación final del hotel y vincular ambas noches, misma habitación, equipaje y estacionamiento.",
+      "note": "Oasis 17–18 por $2,320 ya pagado según el usuario. Falta confirmación final del hotel y vincular ambas noches, misma habitación, equipaje y estacionamiento.",
       "source": "Captura del usuario ·02dic2026"
     },
     {
@@ -2024,19 +2207,19 @@
       "periodDays": null,
       "dueOn": "2026-12-03",
       "calculationNote": null,
-      "note": "Sea and Land Tours para18dic. Confirmar hora, muelle, precio total, comida y parque; aún no reservado.",
+      "note": "Sea and Land Tours para 18 dic. Confirmar hora, muelle, precio total, comida y parque; aún no reservado.",
       "source": "Usuario ·02dic2026"
     },
     {
       "id": "flight-other",
-      "title": "Verificar horarios de vuelos de persona2",
-      "status": "pendiente",
+      "title": "Vuelos compartidos verificados",
+      "status": "resuelto",
       "amount": null,
       "startedOn": null,
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Compra y pago $5,407 confirmados; ya incluidos en presupuesto real. Solo faltan fechas exactas, horarios y números de vuelo para no duplicar sin evidencia el itinerario de persona1.",
+      "note": "Ambas personas viajan juntas en los mismos vuelos y horarios; ambos importes individuales$5,407 pagados. Solo falta preparar check-in y recuperar números de vuelo en Preparativos.",
       "source": "Historial del usuario ·02dic2026"
     },
     {
@@ -2048,7 +2231,7 @@
       "periodDays": null,
       "dueOn": "2026-12-03",
       "calculationNote": null,
-      "note": "Para sábado19; solicitar mesa16:30 y vista al mar. Confirmar precio, carta, estacionamientoSUV y acceso. Aún sin reserva.",
+      "note": "Para sábado 19; solicitar mesa 16:30 y vista al mar. Confirmar precio, carta, estacionamientoSUV y acceso. Aún sin reserva.",
       "source": "Usuario ·02dic2026 · lo hará mañana"
     }
   ],
@@ -2106,6 +2289,70 @@
           "detail": "Turno vespertino publicado13–17, usuario indica tarde. Solo visita corta si llegan para entrar pronto y salir14:00 como objetivo; luego Palmita y El Mirador. Añade aproximadamente1h de conducción respecto al corredor directo, más entrada, visita y equipaje. No quedarse hasta17:00: impediría llegar al atardecer. Acceso/cupo/comprobante y tiempos reales por confirmar; no prometer compatibilidad."
         }
       ]
+    }
+  ],
+  "currentDecisions": [
+    {
+      "title": "Vuelos compartidos y pagados",
+      "detail": "Ambas personas viajan juntas:15 dic BJX 16:39 → SJD 17:28;20 dic SJD 17:58 → BJX 20:34. Horas locales por aeropuerto; BCS tiene una hora menos."
+    },
+    {
+      "title": "Cinco noches previstas",
+      "detail": "Plaza Doradas 15–16, One 16–17, Oasis 17–19 y Palmita 19–20. Oasis 17–18 ya está pagado y queda pendiente la confirmación final del hotel; no falta iniciar esa reserva."
+    },
+    {
+      "title": "Las reservas que faltan",
+      "detail": "Coronado 18 con Sea and Land Tours y El Mirador 19 al atardecer siguen por reservar. El Mirador: solicitar mesa 16:30. Fechas previstas de gestión 03 dic."
+    },
+    {
+      "title": "Playas del cumpleaños por elegir",
+      "detail": "El 17: desayuno en One y carretera como máximo 07:15. Propuesta Santispac, Coyote y Requesón; favoritas de la galería sirven para acordar el circuito, respetando el regreso de día."
+    },
+    {
+      "title": "Sábado 19 con Balandra opcional",
+      "detail": "Plan principal: Loreto → Todos Santos → Palmita → El Mirador. Balandra conserva brazaletes pagados y queda opcional; incluirla exige recortar el paseo y salir temprano de la playa."
+    },
+    {
+      "title": "Conducción y pendientes de dinero",
+      "detail": "Máximo 60 min de conducción nocturna, preferir menos 30. Presupuesto vigente$30,199.18; pagado$26,499.18; saldo$3,700 de Baja Vice y Plaza Doradas. Zar cancelado se sigue aparte: verificar reembolso$1,443 el 11 dic."
+    }
+  ],
+  "summaryDays": [
+    {
+      "date": "2026-12-15",
+      "title": "Llegada a Los Cabos",
+      "detail": "Ambos: SJD 17:28 · Álamo 18:00 · Plaza Doradas",
+      "badge": "Reservado"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Espíritu Santo y Balandra",
+      "detail": "Salir 06:25 · cita 10:45 · One pagado y auto autorizado",
+      "badge": "Tour confirmado"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Cumpleaños y playas",
+      "detail": "Desayuno · carretera máximo 07:15 · playas por elegir · Oasis pagado",
+      "badge": "Confirmación Oasis pendiente"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Coronado y Loreto",
+      "detail": "Tour con Sea and Land por reservar · tarde en Loreto · Oasis pagado",
+      "badge": "Reservar tour"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Todos Santos y el atardecer",
+      "detail": "Salida propuesta 07:15 · Palmita pagado · El Mirador por reservar · Balandra opcional",
+      "badge": "Reservar cena"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Regreso juntos",
+      "detail": "Álamo 15:00 · ambos SJD 17:58 → BJX 20:34 · horas locales",
+      "badge": "Vuelos pagados"
     }
   ]
 }

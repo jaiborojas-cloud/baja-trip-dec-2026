@@ -33,7 +33,7 @@ Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendie
 
 Resumen con importes conocidos, itinerario seleccionable por día, registros sin fecha, mapa con puntos aproximados y enlace a OpenStreetMap, filtros de reservas, presupuesto parcial, checklist local y exportación del JSON público. Las alertas proceden de contradicciones reportadas; no son un motor de navegación o tiempos de carretera. La ilustración de portada es decorativa; la galería fotográfica queda pendiente.
 
-Presupuesto vigente de reservas reales: **$30,199.18 MXN**. Pagado: **$26,499.18 MXN**. Saldo explícito: **$3,700 MXN** (Baja Vice $2,200 y Plaza Doradas $1,500). Oasis17–18 está pagado y pendiente de confirmación final del hotel. Zar cancelado conserva $1,443 pagados en historial y su reembolso se sigue en Pendientes, sin asumir abono. Los vuelos de persona2 por $5,407 ya están pagados e incluidos; fechas/horarios aún pendientes. Las propuestas no forman parte del presupuesto vigente. No existe un presupuesto objetivo total informado.
+Presupuesto vigente de reservas reales: **$30,199.18 MXN**. Pagado: **$26,499.18 MXN**. Saldo explícito: **$3,700 MXN** (Baja Vice $2,200 y Plaza Doradas $1,500). Oasis17–18 está pagado y pendiente de confirmación final del hotel. Zar cancelado conserva $1,443 pagados en historial y su reembolso se sigue en Pendientes, sin asumir abono. Los vuelos de ambas personas por $5,407 cada una están pagados e incluidos; viajan juntas con los mismos horarios. Solo faltan números de vuelo y check-in. Las propuestas no forman parte del presupuesto vigente. No existe un presupuesto objetivo total informado.
 
 ## Offline y privacidad
 
@@ -112,3 +112,7 @@ Presupuesto vigente: $24,792.18, pagado$18,772.18, pendiente explícito$6,020. Z
 ## Actualización de pagos y sábado19
 
 Oasis17–18 ya pagado2320; confirmación final del hotel pendiente de aportar. Vuelos2 pagados5407, incluidos como compra real, sin copiar fechas/horarios no aportados. Presupuesto vigente30199.18, pagado26499.18, saldo3700. El19: Loreto–TodosSantos–Palmita–ElMirador, mesa sugerida16:30 para puesta17:38; restaurante por reservar03dic. Balandra pasa a visita opcional con brazaletes pagados intactos. LocalPlans conserva tres alternativas y traslados calculados, con regreso nocturno corto y estacionamiento/equipaje pendientes de verificar.
+
+## Limpieza de vistas ·02dic
+
+Ambas personas comparten vuelos y horarios15/20 y pagos5407cadauna. Solo números de vuelo y check-in pendientes. Resumen usa summaryDays, Decisiones currentDecisions y antecedentes plegados. Preparativos agrupa accionesactive!==false sin borrar duplicados históricos. Mapa porcategorías con10trazadosOSRM de carretera, hoteles y lugares del plan, Balandraopcional. Fondo necesita internet; datos ytrazados se empaquetanoffline. No se presentan como navegación en vivo ni rutas de lancha.

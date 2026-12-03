@@ -758,6 +758,30 @@
       "title": "Preparar ruta a BJX, gasolina Virtus, estacionamiento y regreso sin manejo nocturno largo",
       "active": true,
       "category": "Traslados y hoteles"
+    },
+    {
+      "id": "sunday-choice",
+      "title": "Elegir domingo: Todos Santos, descanso o tour$4,600 según gasto y horarios",
+      "active": true,
+      "category": "Elegir juntos"
+    },
+    {
+      "id": "bjx-night",
+      "title": "Resolver pernocta o alternativa al llegar aBJX20:34; evitar casi2h de manejo nocturno",
+      "active": true,
+      "category": "Traslados y hoteles"
+    },
+    {
+      "id": "oasis-luggage",
+      "title": "Acordar con Oasis continuidad de habitación, equipaje temprano y auto durante Coronados",
+      "active": true,
+      "category": "Traslados y hoteles"
+    },
+    {
+      "id": "budget-gaps",
+      "title": "Asignar presupuesto aZopilote, otras comidas, imprevistos y posible pernoctaBJX",
+      "active": true,
+      "category": "Reservas y pagos"
     }
   ],
   "decisions": [
@@ -950,6 +974,11 @@
       "date": "2026-12-02",
       "title": "Todos Santos como alternativa dominical",
       "detail": "Usuario propone paseo20antesSJD. Tresopciones:TodosSantos09:30–11, descansoPalmita o tour4600 sujeto presupuesto/horarios. MuseoHistoriaRegional SIC publica sáb/dom08–15; apertura20dic/tarifa pendientes. Plazamisiónteatroexterior ygalerías/café alternativas cercanas. Equipaje solo bajo custodiaautorizadahotel; regresohotel11:30/salida12 mantieneplanbase. RutaTodos–SJD110908.8m/5579.4s, endpointaproximado noÁlamoexacto. No se combinan paseo+tour."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Totales visibles y pendientes reconciliados",
+      "detail": "Se muestran encabezados comunes con principal44213.18 yconopcional48813.18 enResumen/Presupuesto/Decisiones/domingo. Cálculo compartido desde reservas+estimaciones evita divergencias. Pendientes reales reconciliados:Zar,Coronados,Mirador,regresoBJX,pagos3700,condicioneshoteles,logísticaauto yeleccióndomingo. Oasisconfirmado yvuelosresueltos no reabiertos. Presupuesto parcial, gastos sinimportes siguen listados."
     }
   ],
   "timeNotice": {
@@ -2287,7 +2316,7 @@
       "periodDays": null,
       "dueOn": "2026-12-03",
       "calculationNote": null,
-      "note": "Sea and Land Tours para 18 dic. Confirmar hora, muelle, precio total, comida y parque; aún no reservado.",
+      "note": "18 dic con Sea and Land Tours. Referencia$3,200 por dos más$220parque por verificar. Sin reserva/pago; confirmar cita, muelle e inclusiones.",
       "source": "Usuario ·02dic2026"
     },
     {
@@ -2311,7 +2340,7 @@
       "periodDays": null,
       "dueOn": "2026-12-03",
       "calculationNote": null,
-      "note": "Para sábado 19; solicitar mesa 16:30 y vista al mar. Confirmar precio, carta, estacionamientoSUV y acceso. Aún sin reserva.",
+      "note": "19 dic, solicitar mesa16:30 vista al mar. Presupuesto conjunto$2,500, no cotización ni pago; confirmar carta, estacionamiento y acceso.",
       "source": "Usuario ·02dic2026 · lo hará mañana"
     },
     {
@@ -2325,6 +2354,54 @@
       "calculationNote": null,
       "note": "Vuelo20dic llega20:34. Después de equipaje y auto, casi2h de manejo nocturno superarían el máximo60min. Definir pernocta cerca deBJX/León u otra alternativa compatible. Hotel y posible díaextra de estacionamiento no presupuestados.",
       "source": "Horarios del usuario y regla nocturna; ruta calculada02dic2026"
+    },
+    {
+      "id": "payments-open",
+      "title": "Preparar pagos pendientes · $3,700",
+      "status": "pendiente",
+      "amount": 3700,
+      "startedOn": "2026-12-02",
+      "periodDays": null,
+      "dueOn": null,
+      "calculationNote": null,
+      "note": "Baja Vice $2,200 y Plaza Doradas $1,500. Son saldos reales; las comidas, combustible y opcionales son previsiones aparte.",
+      "source": "Reconciliación del historial del usuario · 02 dic 2026"
+    },
+    {
+      "id": "hotel-logistics",
+      "title": "Confirmar equipaje, estacionamiento y accesos",
+      "status": "pendiente",
+      "amount": null,
+      "startedOn": "2026-12-02",
+      "periodDays": null,
+      "dueOn": null,
+      "calculationNote": null,
+      "note": "One: acceso temprano y equipaje; Oasis: continuidad de habitación, equipaje temprano y auto durante Coronados; Palmita: entrada, salida y acceso nocturno. Reservas y pagos no sustituyen estas condiciones.",
+      "source": "Reconciliación del historial del usuario · 02 dic 2026"
+    },
+    {
+      "id": "car-logistics",
+      "title": "Completar logística de Álamo y BJX",
+      "status": "pendiente",
+      "amount": null,
+      "startedOn": "2026-12-02",
+      "periodDays": null,
+      "dueOn": null,
+      "calculationNote": null,
+      "note": "Pre check-in, garantía, combustible, tolerancia de recogida15dic y traslado al mostrador/terminal. Revisar casetas y tarifas finales de estacionamiento.",
+      "source": "Reconciliación del historial del usuario · 02 dic 2026"
+    },
+    {
+      "id": "sunday-choice",
+      "title": "Elegir plan del domingo según el gasto",
+      "status": "pendiente",
+      "amount": null,
+      "startedOn": "2026-12-02",
+      "periodDays": null,
+      "dueOn": null,
+      "calculationNote": null,
+      "note": "Todos Santos, descanso o tour opcional para dos por $4,600. No combinar tour y paseo sin horarios validados. Museo/café y posibles traslados adicionales aún sin importe.",
+      "source": "Reconciliación del historial del usuario · 02 dic 2026"
     }
   ],
   "localPlans": [
@@ -2405,8 +2482,12 @@
       "detail": "Plan principal: Loreto → Todos Santos → Palmita → El Mirador. Balandra conserva brazaletes pagados y queda opcional; incluirla exige recortar el paseo y salir temprano de la playa."
     },
     {
-      "title": "Conducción y pendientes de dinero",
-      "detail": "Máximo 60 min de conducción nocturna, preferir menos 30. Presupuesto vigente$30,199.18; pagado$26,499.18; saldo$3,700 de Baja Vice y Plaza Doradas. Zar cancelado se sigue aparte: verificar reembolso$1,443 el 11 dic."
+      "title": "Presupuesto principal y opción del domingo",
+      "detail": "Proyección parcial principal $44,213.18; con tour opcional de Los Cabos $48,813.18. Pagado en reservas $26,499.18; saldo real $3,700. No incluyen todavía todos los gastos señalados en Presupuesto. Reembolso Zar$1,443 pendiente de seguimiento11dic; máximo60min de manejo nocturno, preferir menos30."
+    },
+    {
+      "title": "Domingo20 y regreso a Aguascalientes",
+      "detail": "Elegir Todos Santos, descanso o tour opcional$4,600 según gasto previo y horarios. DevoluciónÁlamo15:00, vuelo17:58–20:34 local por aeropuerto. Resolver pernocta/alternativa enBJX: manejar casi2h nocturnas excede60min."
     }
   ],
   "summaryDays": [
@@ -2442,9 +2523,9 @@
     },
     {
       "date": "2026-12-20",
-      "title": "Regreso juntos",
-      "detail": "Álamo 15:00 · ambos SJD 17:58 → BJX 20:34 · horas locales",
-      "badge": "Vuelos pagados"
+      "title": "Domingo: elegir plan y regresar",
+      "detail": "Todos Santos / descanso / tour opcional $4,600 · Álamo15:00 · vuelo17:58 · regreso terrestreBJX pendiente",
+      "badge": "Decidir mañana y regreso"
     }
   ],
   "day17Timeline": [

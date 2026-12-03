@@ -344,3 +344,7 @@ TourLosCabos20:4600ambos segúnusuario, propuesto/opcional no reservado. Revisar
 ## 2026-12-02 · Todos Santos domingo
 
 SIC museoHistoriaRegional sáb/dom08–15, tarifa/aperturaespecífica20porconfirmar. Tresideas: museo,plazamisiónteatroexterior,galerías/café. Alternativas excluyentes demañana TodosSantos09:30–11/conregresohotel11:30 bajo custodiaequipaje autorizada;descanso;o tour4600. SalidaPalmita12 planbase. DirectoTodos–SJD110908.8m/5579.4s porOSRM, endpointaeropuerto aproximado; margen1h50–2h10 másgasolina/Álamo. No prometercompatibilidadsincondiciones.
+
+## 2026-12-02 · Totales destacados y pendientes consistentes
+
+Usuario no ve48813.18. Se destacan ambos escenarios enResumen,Presupuesto,Decisiones ydomingo con funcióncompartida budgetProjection. Pendientes reconciliados sinreabrir Oasis/vuelos resueltos; checklist actualizado con domingo,regresoBJX,logísticaOasis ypresupuesto faltante. README agregaestadoactual diferenciandohistorias.

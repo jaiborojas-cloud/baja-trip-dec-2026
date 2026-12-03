@@ -1,4 +1,4 @@
-import type { RecordItem, FlightLeg } from './model';
+import type { RecordItem, FlightLeg, TripData } from './model';
 export function realReservations(records:RecordItem[]) {
   return records.filter(r=>r.status==='confirmado'||r.status==='reservado')
     .sort((a,b)=>(a.start??'9999').localeCompare(b.start??'9999')||(a.time??'99:99').localeCompare(b.time??'99:99')||a.title.localeCompare(b.title,'es'));
@@ -29,4 +29,11 @@ export function itineraryRecords(records:RecordItem[], day:string):RecordItem[] 
     flightLegs:first.flightLegs?.filter(leg=>leg.date===day),
     note:'Ambas personas viajan juntas. Importe conjunto de ida y vuelta: $10,814 MXN ($5,407 por persona), pagado. Horas locales de cada aeropuerto: Baja California Sur tiene una hora menos que Guanajuato. Números de vuelo por recuperar.'
   });
+}
+
+export function budgetProjection(trip:Pick<TripData,'records'|'budgetEstimates'>) {
+  const reservations=totals(realReservations(trip.records));
+  const planned=trip.budgetEstimates.filter(e=>!e.optional).reduce((sum,e)=>sum+e.amount,0);
+  const optional=trip.budgetEstimates.filter(e=>e.optional).reduce((sum,e)=>sum+e.amount,0);
+  return {paid:reservations.paid,confirmedBalance:reservations.pending,base:Math.round((reservations.known+planned)*100)/100,optional,withOptional:Math.round((reservations.known+planned+optional)*100)/100};
 }

@@ -116,3 +116,7 @@ Oasis17–18 ya pagado2320; confirmación final del hotel pendiente de aportar. 
 ## Limpieza de vistas ·02dic
 
 Ambas personas comparten vuelos y horarios15/20 y pagos5407cadauna. Solo números de vuelo y check-in pendientes. Resumen usa summaryDays, Decisiones currentDecisions y antecedentes plegados. Preparativos agrupa accionesactive!==false sin borrar duplicados históricos. Mapa porcategorías con10trazadosOSRM de carretera, hoteles y lugares del plan, Balandraopcional. Fondo necesita internet; datos ytrazados se empaquetanoffline. No se presentan como navegación en vivo ni rutas de lancha.
+
+## Estado vigente · 02 dic 2026
+
+Proyección parcial principal **$44,213.18 MXN**; con tour opcional domingo **$48,813.18 MXN**. Pagado en reservas **$26,499.18**; saldo real **$3,700**. Estimaciones separadas, no pagos. Fuente de pendientes actual: `pendingTasks`; Oasis confirmado y vuelos compartidos pagados no son pendientes. Siguen Coronados/Mirador, reembolsoZar, regreso nocturnoBJX, pagos y condicioneslogísticas. Vista común de totales con `budgetProjection` y `BudgetOverview`. Qué llevar ofrece31casillas locales. Las secciones anteriores narran evolución histórica; no usar sus cifras previas como estado actual.

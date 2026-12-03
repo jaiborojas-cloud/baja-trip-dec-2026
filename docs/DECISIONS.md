@@ -336,3 +336,11 @@ GAP149/día×6=894provisión. Virtus320km/15supuesto×25=533.33,reserva600. Cent
 ## 2026-12-02 · Equipaje y peajes
 
 Qué llevar separado dePreparativos, conchecks locales.31objetos prácticos, sin compras deequipo incluido ni medicación recomendada. Volaris restricciones yCoronados consultados. RCO noviembre:autosEncarnación182/León192;corredor374por sentido, depende accesos. CAPUFE30nov:52aeropuerto–SanJosé,95SanJosé–CSL,120aeropuerto–CSL. Reserva1100peajes, no pago ni cotizaciónexacta. Proyección44213.18. Revisar ruta antes desalida; no afirmar sincasetas.
+
+## 2026-12-02 · Domingo opcional
+
+TourLosCabos20:4600ambos segúnusuario, propuesto/opcional no reservado. Revisar gasto previo y horarios antes decomprar. Totalprincipal44213.18, escenario48813.18conopcional. Actividad exacta yoperador sinconfirmar; antecedentejorobada conservado. No se asume compatible con devolución15/vuelo17:58.
+
+## 2026-12-02 · Todos Santos domingo
+
+SIC museoHistoriaRegional sáb/dom08–15, tarifa/aperturaespecífica20porconfirmar. Tresideas: museo,plazamisiónteatroexterior,galerías/café. Alternativas excluyentes demañana TodosSantos09:30–11/conregresohotel11:30 bajo custodiaequipaje autorizada;descanso;o tour4600. SalidaPalmita12 planbase. DirectoTodos–SJD110908.8m/5579.4s porOSRM, endpointaeropuerto aproximado; margen1h50–2h10 másgasolina/Álamo. No prometercompatibilidadsincondiciones.

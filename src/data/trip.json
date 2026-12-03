@@ -330,17 +330,18 @@
     },
     {
       "id": "jorobada",
-      "title": "Avistamiento de ballena jorobada",
+      "title": "Tour en Los Cabos · opcional",
       "kind": "tour",
-      "status": "pendiente",
+      "status": "propuesto",
       "payment": "desconocido",
-      "amount": null,
+      "amount": 4600,
       "start": "2026-12-20",
       "end": null,
       "time": null,
-      "place": null,
-      "note": "Figuraba como pendiente en el resumen previo del asistente. Operador, lugar, horario y precio sin recuperar. Revisar compatibilidad con el vuelo antes de reservar.",
-      "source": "Historial Auditoría del viaje · revisado 02 dic 2026 · resumen previo del asistente"
+      "place": "Los Cabos",
+      "note": "Usuario indica $4,600 para ambos y desea evaluarlo al revisar el gasto de los días anteriores. No reservado ni pagado. Operador, actividad exacta, salida y regreso por confirmar; el antecedente era avistamiento de ballena jorobada. No se declara compatible con el vuelo sin horarios y traslados completos.",
+      "source": "Usuario · 02 dic 2026 · importe para dos y carácter opcional",
+      "itineraryRole": "opcional"
     },
     {
       "id": "volaris-persona-2",
@@ -939,6 +940,16 @@
       "date": "2026-12-02",
       "title": "Qué llevar y casetas",
       "detail": "Se añade secciónQué llevar con lista práctica porcategorías y checks locales independientes dePreparativos. FuentesVolaris/operadorCoronados consultadas02dic. RCO noviembreautos182Encarnación+192León=374corredor,748ida/vuelta; accesosBJX porvalidar. CAPUFE30novSJD–SanJosé52/SanJosé–CSL95/SJD–CSL120 segúnrecorrido. Provisiónpeajes1100sinpagos; proyección44213.18. No confundir enlaceElMangle conparkingMANGLE. No se afirman rutas libres con tiempos de cuota."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Tour dominical opcional sujeto al gasto",
+      "detail": "Usuario informa4600paraambos tourLosCabos20. Se registra propuesto/opcional, sin reserva/pago ni operador/actividad exacta inferida. Antecedente jorobada conservado en nota. Presupuesto principal44213.18 no suma opcional; escenario con tour48813.18. Revisar gasto15–19 ycompatibilidadhoraria antes dereservar."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Todos Santos como alternativa dominical",
+      "detail": "Usuario propone paseo20antesSJD. Tresopciones:TodosSantos09:30–11, descansoPalmita o tour4600 sujeto presupuesto/horarios. MuseoHistoriaRegional SIC publica sáb/dom08–15; apertura20dic/tarifa pendientes. Plazamisiónteatroexterior ygalerías/café alternativas cercanas. Equipaje solo bajo custodiaautorizadahotel; regresohotel11:30/salida12 mantieneplanbase. RutaTodos–SJD110908.8m/5579.4s, endpointaproximado noÁlamoexacto. No se combinan paseo+tour."
     }
   ],
   "timeNotice": {
@@ -2612,6 +2623,15 @@
       "note": "Aguascalientes–León ida/vuelta y posibles libramientos en LosCabos. Reserva provisional; ruta final, accesos y tarifas por confirmar. No pagado.",
       "sourceUrl": "https://redviacorta.mx/documents/d/red-v%C3%ADa-corta/tarifas-vigentes-farac",
       "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "cabos-optional",
+      "title": "Tour en Los Cabos · domingo20 · dos personas",
+      "amount": 4600,
+      "optional": true,
+      "note": "Opcional por decisión del usuario. Evaluar después de revisar gastos reales de los días15–19; no reservado ni pagado. Horario y compatibilidad con devolución15:00/vuelo17:58 por confirmar.",
+      "sourceUrl": null,
+      "checkedOn": "2026-12-02"
     }
   ],
   "fuelEstimate": {
@@ -2644,7 +2664,8 @@
     "Taxi/Uber si se necesitan y margen para imprevistos.",
     "Confirmar tarifa del parque de Coronados y precio final del tour.",
     "Garantía de Álamo: monto por confirmar; puede ser retención, no gasto.",
-    "Regreso BJX–Aguascalientes: posible hotel y día extra de estacionamiento por límite nocturno; tarifas finales de peajes del Virtus (provisión incluida)."
+    "Regreso BJX–Aguascalientes: posible hotel y día extra de estacionamiento por límite nocturno; tarifas finales de peajes del Virtus (provisión incluida).",
+    "Si eligen Todos Santos el domingo: entrada al museo, café y estacionamiento; importe aún no verificado."
   ],
   "closingDays": [
     {
@@ -2700,7 +2721,12 @@
         {
           "time": "Por la mañana · flexible",
           "title": "Desayuno y preparar maletas",
-          "detail": "Descansar en Palmita. Confirmar hora de salida del hotel y desayuno. No hay tour de ballenas reservado ni horario compatible validado; no se añade al plan principal."
+          "detail": "Descansar y preparar maletas. Tour en Los Cabos opcional por $4,600 para ambos; evaluar presupuesto antes de reservar. No hay horario confirmado ni compatibilidad validada."
+        },
+        {
+          "time": "Solo si presupuesto y horarios lo permiten",
+          "title": "Tour en Los Cabos · opcional · $4,600 para ambos",
+          "detail": "No incluido en el plan principal ni reservado. Confirmar operador, actividad, punto de salida, tiempo desde Palmita, estacionamiento/equipaje y regreso. Recalcular toda la mañana antes de aceptarlo; conservar devolución de auto15:00 y vuelo17:58."
         },
         {
           "time": "12:00 · salida propuesta",
@@ -2965,5 +2991,42 @@
         "url": "https://pot.capufe.mx/gobmx/transparencia/Doc/TransparenciaF/Tarifas/Vigentes/2026/Tarifas-vigentes-2026.pdf"
       }
     ]
-  }
+  },
+  "sundayOptions": [
+    {
+      "title": "1 · Recomendada: Todos Santos por la mañana",
+      "detail": "Salir de Palmita09:00; prever20–25min al centro. Pasear09:30–11:00; volver a Palmita11:00–11:30 si el hotel autorizó guardar equipaje. Resolver check-out y salir hacia SJD12:00. Confirmar estacionamiento y resguardo; si las maletas deben ir en el auto sin custodia adecuada, omitir el paseo. Alternativa directa TodosSantos–SJD:111km/1h33calculados, prever1h50–2h10 másgasolina y accesoÁlamo; no usar ese tiempo como cita garantizada. Este paseo sustituye al tour de4600, no se combina con él. Entradas/café/estacionamiento sin presupuesto asignado.",
+      "url": "https://www.google.com/maps/search/?api=1&query=Centro+Todos+Santos+Baja+California+Sur"
+    },
+    {
+      "title": "2 · Más descanso: Palmita y aeropuerto",
+      "detail": "Desayuno tranquilo, equipaje y salida12:00 como en la línea de tiempo principal. Menos desplazamientos; buena alternativa si ya pasearon por Todos Santos el sábado.",
+      "url": null
+    },
+    {
+      "title": "3 · Tour en Los Cabos · opcional $4,600",
+      "detail": "Evaluar gastos de15–19 antes de reservar. Operador, salida, regreso y traslados pendientes. No darlo por compatible con devolución15:00 y vuelo17:58 sin confirmar toda la logística.",
+      "url": null
+    }
+  ],
+  "todosSantosActivities": [
+    {
+      "title": "Museo de Historia Regional · Centro Cultural Néstor Agúndez",
+      "detail": "Primera opción cultural: fotografías, historia local, pinacoteca y jardín. Secretaría de Cultura publica sábado/domingo08:00–15:00. Reservar30–45min de visita como propuesta; confirmar apertura20dic y tarifa, aún desconocida. BenitoJuárez s/n, Centro.",
+      "url": "https://sic.cultura.gob.mx/ficha.php?estado_id=0&table=museo&table_id=560",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Historia+Regional+Todos+Santos+Nestor+Agundez"
+    },
+    {
+      "title": "Plaza Guadalupana, misión y teatro por fuera",
+      "detail": "Paseo breve alrededor de la plaza, NuestraSeñora delPilar y fachada delTeatroMárquezdeLeón. Prever20–30min de paseo, sin asumir acceso a interiores o funciones.",
+      "url": "https://turismo.lapaz.gob.mx/atractivos/plaza-guadalupana-116",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plaza+Guadalupana+Todos+Santos"
+    },
+    {
+      "title": "Artesanías, galerías y café en el centro",
+      "detail": "Elegir una galería o tienda que esté abierta y terminar con café. Prever20–30min; apertura dominical y gasto por confirmar. No esperar aperturas tardías si consumen el margen del aeropuerto.",
+      "url": "https://turismo.lapaz.gob.mx/delegacion/todos-santos/atractivos",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Galerias+Centro+Todos+Santos"
+    }
+  ]
 }

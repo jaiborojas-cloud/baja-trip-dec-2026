@@ -368,3 +368,7 @@ Usuario confirma reserva19dic16:30BCS. Estadoreservado, amountnull/paymentdescon
 ## 2026-12-03 · Hampton de respaldo y diseñoBCS
 
 HamptonInnSilao–AeropuertoBajío propuesto20–21 a peticiónusuario. No reserva/pago/precio. Hilton publica4km,shuttle/parking/desayunogratuitos; confirmar nocturnidad/custodia/tarifa; parking no figura vigilado. Margen15–20min provisional+espera. Misma opción en resumen/itinerario20/pendientes/presupuesto. Mirador sigue reservado19a16:30 yGoogleMaps. Diseño mar/turquesa/arena/coral, fotoRequesón propia galería conatribución completa, aviso huso plegable; navegaciónmóvil ysafeareas conservadas.
+
+## 2026-12-03 · Aqua Splash
+
+Usuario eligePANTONE14-4812AquaSplash. Referencia oficialhttps://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash anuncia01dic2026. #86CED1 se usa como aproximación visual web, no equivalenciaimpresa certificada. Tinta#173F46paracontraste,crema/coralpara calidez. Hero estilo postal con fotoexistente/atribución,tarjetas aqua/arena, barraPWA/icon consistentes. Se conservan datos,botones44px,safeareas ypreferenciamovimientoreducido.

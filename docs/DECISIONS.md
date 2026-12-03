@@ -328,3 +328,7 @@ TourCoronados3200 + parque220 referencia porconfirmar y gasolina3000 de provisi�
 ## 2026-12-02 · Comidas y días19/20
 
 Mirador2500, cenaLaPaz1000 y bolsaOasis1500 segúnusuario;2500k interpretado2500MXN. Proyección41619.18, no pagos nuevos. Días19/20 en línea temporal, sin actividadballenas inventada. Palmita–SJD cálculoOSRM101275.9m/5011s hacia referencia pública aeropuerto; confirmar sucursalÁlamo, margen105–120min más30–45gas/acceso. Salida12 propuesta/devolución15/vuelo17:58 locales. Sustituir jergaOSM por etiquetas legibles, conservar atribución del mapa.
+
+## 2026-12-02 · Aguascalientes a BJX
+
+GAP149/día×6=894provisión. Virtus320km/15supuesto×25=533.33,reserva600. CentroAGS–parkingGAP148051.8m/6501.8s,plan3h+30parking,salida11/terminal14:30. Origen no domiciliario. Regreso20tras20:34excede60nocturnos:pendientepernocta/alternativa, sin inventar gasto. Proyección43113.18. Alerta app15dic10:30America/Mexico_City.

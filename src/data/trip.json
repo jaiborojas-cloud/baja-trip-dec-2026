@@ -751,6 +751,12 @@
       "title": "Descargar información offline, llevar cargadores, agua, toalla y ropa de cambio",
       "category": "Documentos y equipaje",
       "active": true
+    },
+    {
+      "id": "bjx-logistics",
+      "title": "Preparar ruta a BJX, gasolina Virtus, estacionamiento y regreso sin manejo nocturno largo",
+      "active": true,
+      "category": "Traslados y hoteles"
     }
   ],
   "decisions": [
@@ -923,6 +929,11 @@
       "date": "2026-12-02",
       "title": "Comidas presupuestadas y cierre del viaje ordenado",
       "detail": "Usuario2500k interpretado2500MXN Mirador,1000 cenaLaPaz16 y1500 bolsa totalOasis, sin multiplicar por noches. Proyección41619.18. Días19/20 cronológicos; ballenas solo antecedente no confirmado. Palmita–SJD motor101.28km/83.52min, margen105–120 más30–45gas/acceso, salida12 propuesta ydevolución15confirmada. Endpoint aproximado aeropuerto no sucursal. Se simplifican textos técnicos OSM a Ver ruta/tiempo estimado sin tráfico."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Traslado Aguascalientes a BJX",
+      "detail": "GAP149/día×6=894. Virtus2026reserva600:320km/15kmLsupuesto×25=533.33. CentroAGS a parkingGAP148051.8m/6501.8s,plan3h+30minparking:salida11,terminal14:30,vuelo16:39. Regreso20tras20:34 supera60nocturnos: pendiente resolver sin inventar hotel. Proyección43113.18. Alerta15dic10:30."
     }
   ],
   "timeNotice": {
@@ -2286,6 +2297,18 @@
       "calculationNote": null,
       "note": "Para sábado 19; solicitar mesa 16:30 y vista al mar. Confirmar precio, carta, estacionamientoSUV y acceso. Aún sin reserva.",
       "source": "Usuario ·02dic2026 · lo hará mañana"
+    },
+    {
+      "id": "bjx-return-night",
+      "title": "Resolver regreso BJX a Aguascalientes",
+      "status": "pendiente",
+      "amount": null,
+      "startedOn": "2026-12-02",
+      "periodDays": null,
+      "dueOn": null,
+      "calculationNote": null,
+      "note": "Vuelo20dic llega20:34. Después de equipaje y auto, casi2h de manejo nocturno superarían el máximo60min. Definir pernocta cerca deBJX/León u otra alternativa compatible. Hotel y posible díaextra de estacionamiento no presupuestados.",
+      "source": "Horarios del usuario y regla nocturna; ruta calculada02dic2026"
     }
   ],
   "localPlans": [
@@ -2374,7 +2397,7 @@
     {
       "date": "2026-12-15",
       "title": "Llegada a Los Cabos",
-      "detail": "Ambos: SJD 17:28 · Álamo 18:00 · Plaza Doradas",
+      "detail": "Salir Aguascalientes11:00 · terminalBJX14:30 · vuelo16:39 · SJD17:28 · Álamo18:00",
       "badge": "Reservado"
     },
     {
@@ -2560,6 +2583,22 @@
       "note": "Bolsa total indicada por el usuario para comer en Oasis; no se multiplica por noche. Definir qué comidas cubre; sin pago registrado.",
       "sourceUrl": null,
       "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "bjx-parking",
+      "title": "Estacionamiento oficial BJX · seis días",
+      "amount": 894,
+      "note": "$149 diarios ×6. Provisión15–20, no pagado. Confirmar fracciones; recoger el21 puede costar más. Cupo y condiciones de custodia por confirmar.",
+      "sourceUrl": "https://www.aeropuertosgap.com.mx/es/guanajuato/estacionamiento.html",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "virtus-fuel",
+      "title": "Virtus 2026 · gasolina Aguascalientes–BJX ida y vuelta",
+      "amount": 600,
+      "note": "320km presupuestados/15km por litro supuesto ×$25 = $533; reserva$600. Aparte de la SUV en BCS. Versión y rendimiento real desconocidos; no incluye peajes.",
+      "sourceUrl": null,
+      "checkedOn": "2026-12-02"
     }
   ],
   "fuelEstimate": {
@@ -2591,7 +2630,8 @@
     "Propinas y bebidas si no caben en los presupuestos de comida.",
     "Taxi/Uber si se necesitan y margen para imprevistos.",
     "Confirmar tarifa del parque de Coronados y precio final del tour.",
-    "Garantía de Álamo: monto por confirmar; puede ser retención, no gasto."
+    "Garantía de Álamo: monto por confirmar; puede ser retención, no gasto.",
+    "Regreso BJX–Aguascalientes: posible hotel y día extra de estacionamiento por límite nocturno; peajes del Virtus."
   ],
   "closingDays": [
     {
@@ -2673,8 +2713,34 @@
           "time": "17:58 BCS → 20:34 Guanajuato",
           "title": "Volaris SJD → BJX · ambas personas",
           "detail": "Vuelos confirmados y pagados. SJD usa UTC−7 y BJX UTC−6: al llegar se adelanta el reloj una hora. Duración calculada: 1 h 36 min."
+        },
+        {
+          "time": "20:34 · llegada a BJX",
+          "title": "Equipaje y Virtus · regreso terrestre por resolver",
+          "detail": "No programar conducción directa a Aguascalientes: casi2h de noche superarían el máximo60min. Definir dónde dormir u otra alternativa antes del viaje; gasto aún sin presupuestar."
         }
       ]
     }
-  ]
+  ],
+  "bjxDeparture": {
+    "date": "2026-12-15",
+    "alertTime": "10:30",
+    "departureTime": "11:00",
+    "parkingArrivalTime": "14:00",
+    "terminalArrivalTime": "14:30",
+    "flightTime": "16:39",
+    "distanceMeters": 148051.8,
+    "calculatedMinutes": 108.36,
+    "planningMinutes": 180,
+    "parkingMinutes": 30,
+    "fuelDistanceKm": 320,
+    "fuelKmPerLiter": 15,
+    "fuelPricePerLiter": 25,
+    "note": "Origen aproximado centro de Aguascalientes, no domicilio. Ajustar salida al origen real y tráfico. Reservar3h de carretera más30min para estacionar y caminar. Meta terminal14:30,2h09 antes del vuelo. Estacionamiento abierto24h no garantiza cupo ni custodia. Guardar boleto, no dejar objetos visibles y revisar condiciones. Recordatorio app15dic10:30 hora del centro.",
+    "routeUrl": "https://router.project-osrm.org/route/v1/driving/-102.296,21.8818;-101.479064,20.985547?overview=false",
+    "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Aguascalientes+Centro&destination=Aeropuerto+Internacional+del+Bajio&travelmode=driving",
+    "parkingSourceUrl": "https://www.aeropuertosgap.com.mx/es/guanajuato/estacionamiento.html",
+    "airlineSourceUrl": "https://cms.volaris.com/es/informacion-util/en-el-aeropuerto/",
+    "checkedOn": "2026-12-02"
+  }
 }

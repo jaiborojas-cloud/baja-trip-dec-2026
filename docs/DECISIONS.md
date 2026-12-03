@@ -273,3 +273,12 @@
 - Propuesta ligera de misión/plaza/malecón, sinSanJavier ni conducciónextra. INAH publica museo martes-sábado09–15: no garantizar visita posttour. Tarifas, ingresoiglesia y condicionespeatonales pendientes.
 
 - Validación final:23 pruebas aprobadas y build correcto con12 entradasPWA. Se corrigió formato de fechasISO detectado por prueba de márgenesÁlamo; valores originales de recogida/devolución conservados. Vista móvil/offline no repetida en esta actualización.
+
+## 2026-12-02 · Limpieza de reservas y presupuesto; Oasis adicional y reembolso
+
+- Captura del usuario: Oasis17–18,1noche/2adultos/estándar vista al mar,total2320,pagado0,saldo2320. El correo dice recibida y pendiente de confirmación. Se registra reservado+confirmationPending:true; nunca confirmado por inferencia. No se copia imagen ni identificadores/contactos personales.
+- Usuario pide solo reservas reales y presupuesto sin ruido. realReservations filtra confirmado/reservado y ordena inicio/hora conocida/título; totals genérico se conserva para auditoría. Vistas usan9registros reales: total24792.18,pagado18772.18,saldo6020. No significa reembolso deZar; su1443pagado histórico sigue en archivo. Referencia vuelo persona2 de5407 y propuestas no se suman. Historial completo en Decisiones, no se borra nada.
+- Pendientes en rail derecho de escritorio y flujo móvil: Zar, confirmaciónOasis, Coronado y vuelo2. Oasis recibido cubre solicitud para las5noches, con1confirmación final pendiente.
+- Usuario indica Zar7días hábiles desdehoy02dic. Se calcula seguimiento11dic (desde día siguiente,lunes-viernes), no fecha de abono garantizado. Automatizaciones app creadas activas: prueba-de-alerta-del-viaje (02dic22:00 interpretado como22por hora actual20:43) y verificar-reembolso-de-hotel-zar (11dic09:00), horaAmerica/Mexico_City, una ejecución cada una. No se modifican reservas ni se contacta a nadie.
+
+- Validación:25 pruebas aprobadas, TypeScript/build correctos, totales históricos y vigentes verificados separadamente. La UI se revisará sobre el despliegue; no se afirma prueba offline real.

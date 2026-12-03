@@ -1,4 +1,8 @@
 import type { RecordItem, FlightLeg } from './model';
+export function realReservations(records:RecordItem[]) {
+  return records.filter(r=>r.status==='confirmado'||r.status==='reservado')
+    .sort((a,b)=>(a.start??'9999').localeCompare(b.start??'9999')||(a.time??'99:99').localeCompare(b.time??'99:99')||a.title.localeCompare(b.title,'es'));
+}
 export function flightMinutes(leg:FlightLeg) {
   return (Date.parse(`${leg.date}T${leg.arrivalTime}:00${leg.arrivalOffset}`)-Date.parse(`${leg.date}T${leg.departureTime}:00${leg.departureOffset}`))/60000;
 }

@@ -131,7 +131,7 @@
       "end": "2026-12-16",
       "time": null,
       "place": "La Paz",
-      "note": "El usuario informa cancelación de la estancia 15–16 dic el 2 dic 2026. Pago previo $1,443 MXN conservado; reembolso, penalidad y plazo sin confirmar. No se considera hospedaje vigente. La propuesta independiente del 16–17 no se cancela ni confirma con este mensaje.",
+      "note": "El usuario informa cancelación de la estancia 15–16 dic el 2 dic 2026. Pago previo $1,443 MXN conservado; reembolso, penalidad y plazo sin confirmar. No se considera hospedaje vigente. La propuesta independiente del 16–17 no se cancela ni confirma con este mensaje. Seguimiento de reembolso: usuario indica plazo7días hábiles desde02dic2026. Fecha de seguimiento11dic contando desde el día siguiente y excluyendo sábados/domingo; no se afirma abono recibido.",
       "source": "Mensajes del usuario · 02 dic 2026 · pago previo y cancelación reportada"
     },
     {
@@ -421,17 +421,20 @@
     },
     {
       "id": "oasis-extra-17",
-      "title": "Hotel Oasis · noche adicional 17–18 (propuesta)",
+      "title": "Hotel Oasis Loreto · 17–18",
       "kind": "hotel",
-      "status": "propuesto",
-      "payment": "desconocido",
-      "amount": null,
+      "status": "reservado",
+      "payment": "pendiente",
+      "amount": 2320,
       "start": "2026-12-17",
       "end": "2026-12-18",
       "time": null,
       "place": "Loreto",
-      "note": "El usuario evalúa añadir el 17–18 para unirlo al 18–19 ya confirmado y pagado por $2,001. Precio y disponibilidad de la noche adicional desconocidos: no copiar la tarifa anterior. Oasis anuncia estacionamiento; confirmar vigilancia, cupo SUV, guardaequipaje temprano y continuidad de habitación. Política web general: entrada 15:00/salida 11:00; prevalecen condiciones de la reserva. La mañana del 18 podrían dejar auto y equipaje como huéspedes de estancia continua solo tras confirmación del hotel.",
-      "source": "Mensaje del usuario y https://hoteloasis.com/en/reservation-policies/ · consultado 02 dic 2026; propuesta sin reserva"
+      "note": "Solicitud de reserva recibida por Oasis para17–18dic2026, habitación estándar vista al mar,2adultos,1noche. El correo indica expresamente pendiente de confirmación: no marcar confirmado. Total$2,320MXN, importe pagado$0 y saldo$2,320 según captura. La noche18–19 por$2,001 pagados conserva su registro independiente. Solicitar vincular ambas reservas, continuidad de habitación, estacionamientoSUV y guardaequipaje temprano. No se publican captura, localizador ni datos de viajeros.",
+      "source": "Captura y mensaje del usuario ·02dic2026 · solicitud recibida, confirmación pendiente, total y saldo explícitos",
+      "confirmationPending": true,
+      "amountPaid": 0,
+      "balanceDue": 2320
     },
     {
       "id": "oasis-dinner17",
@@ -475,7 +478,7 @@
       "name": "Loreto",
       "lat": 26.0128,
       "lng": -111.3433,
-      "description": "Referencia de ciudad. Oasis 18–19 confirmado; noche 17–18 y tour matutino 18 propuestos, sin reserva adicional."
+      "description": "Oasis18–19 confirmado y pagado. Solicitud17–18 recibida, total$2,320 sin pagar y confirmación final pendiente. TourCoronado18 por reservar."
     },
     {
       "id": "requeson",
@@ -496,7 +499,7 @@
     },
     {
       "id": "nights",
-      "title": "Reservar hospedaje del 17–18 de diciembre; One 16–17 ya confirmado"
+      "title": "Obtener confirmación final de Oasis17–18; solicitud recibida, no falta iniciar reserva"
     },
     {
       "id": "island",
@@ -532,7 +535,7 @@
     },
     {
       "id": "zar-refund",
-      "title": "Confirmar reembolso o penalidad de Zar cancelado del 15 al 16"
+      "title": "Verificar reembolso Zar$1,443: plazo7días hábiles desde02dic; seguimiento11dic"
     },
     {
       "id": "plaza-doradas-payment",
@@ -560,7 +563,7 @@
     },
     {
       "id": "oasis-extra",
-      "title": "Confirmar Oasis 17–18, continuidad 18–19, estacionamientoSUV y vigilancia y guardaequipaje temprano; precio nuevo pendiente."
+      "title": "Confirmar Oasis17–18, pagar saldo$2,320 y vincular con18–19: habitación, equipaje y estacionamiento"
     },
     {
       "id": "one-breakfast",
@@ -696,6 +699,11 @@
       "date": "2026-12-02",
       "title": "Cena en Oasis 17, Coronado 18 y paseo por Loreto",
       "detail": "Oasis anuncia restaurante/servicio habitación hasta 22:00; cena 17 propuesta sin importe ni inclusión asumida. Usuario planea reservar 03 dic con Sea and Land Tours, Coronado 18 aún propuesto. Oferta pública 9:00/regreso 13:30–14:30 y alimentos, sin asignar como horarios confirmados. Oasis 18–19 ya pagado;17–18 adicional aún pendiente. Terna 18: Mi Loreto recomendado, Zopilote y Oasis; paseo misión/plaza/malecón después de descanso, sin añadir carretera. Museo solo si tiempo antes de cierre 15:00 publicado porINAH."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Oasis17–18 recibido; vistas limpias y seguimientoZar",
+      "detail": "Captura: Oasis17–18,2adultos,1noche estándar vista al mar,$2,320 total,$0pagado,$2,320saldo; correo dice pendiente de confirmación. Se registra reservado con confirmationPending, sin convertirlo en confirmado. Reservaciones/Presupuesto muestran solo confirmados o reservados, por fecha; propuestas, cancelados y pendientes no acreditados siguen en historial. Presupuesto real$24,792.18: pagado$18,772.18 y saldo$6,020; excluye Zar$1,443 cancelado y referencia de vuelo persona2$5,407. ReembolsoZar se sigue aparte:7días hábiles desde02dic, seguimiento11dic bajo cómputo lunes-viernes desde día siguiente. Alertas app: prueba02dic22 y seguimiento11dic09, America/Mexico_City; no modifican reservas."
     }
   ],
   "timeNotice": {
@@ -1594,7 +1602,7 @@
       "departureTime": "07:00",
       "sunsetTime": "17:37",
       "sunsetSourceUrl": "https://sunrise-sunset.org/mx/loreto-baja-california-sur",
-      "note": "Horas locales BCS UTC−7. Objetivo salir a carretera a las 07:00; máximo 07:15, con check-out y combustible de La Paz resueltos antes. Usuario propone 4 h 30 de conducción a Loreto más 20 min exclusivamente de gasolina en Ciudad Constitución: llegada base 12:05 si salen 07:15, sin otras demoras. Es una hipótesis de planificación, no tiempo garantizado. OSRM directo One–Oasis da 4 h 20; cualquier descanso adicional se toma cuando haga falta y se recortan playas. Oasis 17–18 sigue propuesto: permiso de equipaje temprano y continuidad de estancia pendientes. No dejar equipaje en el auto durante las visitas como sustituto del resguardo.",
+      "note": "Horas locales BCS UTC−7. Objetivo salir a carretera a las 07:00; máximo 07:15, con check-out y combustible de La Paz resueltos antes. Usuario propone 4 h 30 de conducción a Loreto más 20 min exclusivamente de gasolina en Ciudad Constitución: llegada base 12:05 si salen 07:15, sin otras demoras. Es una hipótesis de planificación, no tiempo garantizado. OSRM directo One–Oasis da 4 h 20; cualquier descanso adicional se toma cuando haga falta y se recortan playas. Oasis17–18 solicitado, pendiente de confirmación: permiso de equipaje temprano y continuidad de estancia pendientes. No dejar equipaje en el auto durante las visitas como sustituto del resguardo.",
       "breakfastSourceUrl": "https://www.fiestamericanatravelty.com/one-hoteles/hoteles/one-la-paz/desayuno",
       "steps": [
         {
@@ -1689,7 +1697,7 @@
           "checkedOn": "2026-12-02"
         }
       ],
-      "parkingNote": "Oasis anuncia estacionamiento amplio, sin vigilancia confirmada. Reservar 17–18 además del 18–19 permite proponer estancia continua; confirmar misma habitación, cupoSUV, control de acceso, responsabilidad y guardaequipaje antes de las 15:00. No dejar maletas en playas como sustituto del resguardo. Para tour del 18 falta muelle y hora: traslado final pendiente; no asignar salida desde hotel sin esos datos.",
+      "parkingNote": "Oasis17–18 solicitado por$2,320, pago pendiente y confirmación final pendiente del hotel;18–19 ya confirmado y pagado. Confirmar vinculación y misma habitación, acceso temprano a equipaje, cupoSUV, vigilancia y responsabilidad del estacionamiento. Para el tour18 aún falta cita/muelle definitivo.",
       "latestDepartureTime": "07:15",
       "beachOptions": [
         {
@@ -1830,6 +1838,56 @@
       "priority": "5 · candidata a omitir",
       "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a 173 m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada.",
       "photo": null
+    }
+  ],
+  "pendingTasks": [
+    {
+      "id": "zar-refund",
+      "title": "Verificar reembolso de Zar",
+      "status": "pendiente",
+      "amount": 1443,
+      "startedOn": "2026-12-02",
+      "periodDays": 7,
+      "dueOn": "2026-12-11",
+      "calculationNote": "Fecha calculada desde el día siguiente, excluyendo sábados y domingos; confirmar cómputo del hotel.",
+      "note": "Cancelado15–16dic. Comprobar abono; si no aparece, contactar al hotel. No se descuenta ni se da por recibido. Alerta en la app prevista11dic09:00, hora del centro.",
+      "source": "Usuario ·02dic2026 · plazo desde hoy y días hábiles"
+    },
+    {
+      "id": "oasis-confirmation",
+      "title": "Confirmación de Oasis17–18",
+      "status": "pendiente",
+      "amount": 2320,
+      "startedOn": null,
+      "periodDays": null,
+      "dueOn": null,
+      "calculationNote": null,
+      "note": "El hotel recibió la reserva y el correo dice pendiente de confirmación. Pagado$0; saldo$2,320. Vincular con18–19 y confirmar continuidad, equipaje y estacionamiento.",
+      "source": "Captura del usuario ·02dic2026"
+    },
+    {
+      "id": "coronado-booking",
+      "title": "Reservar Coronado",
+      "status": "pendiente",
+      "amount": null,
+      "startedOn": null,
+      "periodDays": null,
+      "dueOn": "2026-12-03",
+      "calculationNote": null,
+      "note": "Sea and Land Tours para18dic. Confirmar hora, muelle, precio total, comida y parque; aún no reservado.",
+      "source": "Usuario ·02dic2026"
+    },
+    {
+      "id": "flight-other",
+      "title": "Verificar vuelos de persona2",
+      "status": "pendiente",
+      "amount": null,
+      "startedOn": null,
+      "periodDays": null,
+      "dueOn": null,
+      "calculationNote": null,
+      "note": "Importe de referencia conservado en historial; falta verificar reserva, horarios y pago. No se incluye en el presupuesto real hasta confirmarlo.",
+      "source": "Historial del usuario ·02dic2026"
     }
   ]
 }

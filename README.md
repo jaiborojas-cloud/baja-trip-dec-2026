@@ -33,7 +33,7 @@ Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendie
 
 Resumen con importes conocidos, itinerario seleccionable por día, registros sin fecha, mapa con puntos aproximados y enlace a OpenStreetMap, filtros de reservas, presupuesto parcial, checklist local y exportación del JSON público. Las alertas proceden de contradicciones reportadas; no son un motor de navegación o tiempos de carretera. La ilustración de portada es decorativa; la galería fotográfica queda pendiente.
 
-Importes conocidos: **$29,322.18 MXN**. Pagos explícitos: **$20,215.18 MXN**. Saldo explícito pendiente: **$3,700 MXN** (Baja Vice $2,200 tras anticipo de $400 sobre total de $2,600; Plaza Doradas $1,500 por pagar en hotel). Oasis $2,001 está pagado. Zar 15–16 fue cancelado por el usuario; se conservan $1,443 pagados sin asumir reembolso. Los totales son históricos/brutos e incluyen esa reserva cancelada. El pago de los vuelos de persona 2 por $5,407 está sin verificar; no es automáticamente un saldo pendiente. No existe un presupuesto total informado.
+Presupuesto vigente de reservas reales: **$24,792.18 MXN**. Pagado: **$18,772.18 MXN**. Saldo explícito: **$6,020 MXN** (Baja Vice $2,200, Plaza Doradas $1,500 y Oasis17–18 $2,320). Oasis17–18 está recibido y pendiente de confirmación final, sin pago. Zar cancelado conserva $1,443 pagados en historial y su reembolso se sigue en Pendientes, sin asumir abono. La referencia de vuelos de persona2 por $5,407 y las propuestas no forman parte del presupuesto vigente hasta verificar reserva. No existe un presupuesto objetivo total informado.
 
 ## Offline y privacidad
 
@@ -102,3 +102,9 @@ Cada persona puede marcar favoritas, quizá o pasar, y copiar sus preferencias. 
 ## Loreto17–19 · comidas y tour
 
 Cena17 propuesta en restauranteDelCarmen deOasis (web hasta22:00), sin cena incluida por inferencia. Coronado18 con Sea and Land Tours elegido por usuario, previsto reservar03dic; oferta pública de referencia separada de reserva/precio/horario confirmado. Oasis18–19 ya pagado;17–18adicional pendiente. Después deltour: descanso y centro/misión/malecón, con tresopcionesdecena: MiLoreto,Zopilote,Oasis. Museo cierra15:00 segúnINAH, visita no garantizada. Rutas peatonales calculadas con márgenes; verificar acceso delhotel y punto deltour.
+
+## Reservas vigentes y pendientes · actualización02dic
+
+Oasis17–18: solicitud recibida, confirmación final pendiente, total$2,320, pagado$0, saldo$2,320. Se conserva separado del18–19 pagado. Reservaciones y Presupuesto solo incluyen confirmado/reservado y se ordenan por fecha. realReservations centraliza el filtro; totals conserva cálculo genérico para auditoría. Propuestas/cancelaciones y referencias se conservan en Decisiones, sin ruido en vistas principales.
+
+Presupuesto vigente: $24,792.18, pagado$18,772.18, pendiente explícito$6,020. Zar cancelado$1,443 y vuelo persona2$5,407 no verificado quedan fuera de esta vista. No se supone reembolso recibido. Pendientes en columna derecha en escritorio y debajo en móvil. PlazoZar7días hábiles desde02dic; seguimiento11dic contando desde día siguiente y excluyendo finesdesemana, a corroborar con hotel. Alertas de app independientes: prueba02dic22:00 y seguimiento11dic09:00, America/Mexico_City.

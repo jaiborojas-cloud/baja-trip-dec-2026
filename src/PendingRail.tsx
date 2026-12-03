@@ -1,0 +1,5 @@
+import type { PendingTask } from './model';
+const day=(s:string)=>new Date(s+'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'});
+export function PendingRail({tasks}:{tasks:PendingTask[]}) {
+  return <aside className="pending-rail" aria-label="Pendientes del viaje"><section className="panel"><h2>Pendientes</h2><p className="muted">Seguimiento del viaje</p>{tasks.filter(task=>task.status==='pendiente').map(task=><article className="pending-task" key={task.id}><h3>{task.title}</h3>{task.amount!==null&&<strong>{new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN'}).format(task.amount)}</strong>}{task.dueOn&&<p className="pending-date">{task.id==='zar-refund'?'Seguimiento':'Previsto'}: {day(task.dueOn)}</p>}<p>{task.note}</p>{task.periodDays&&<small>{task.periodDays} días hábiles desde {task.startedOn?day(task.startedOn):'fecha por confirmar'}. {task.calculationNote}</small>}</article>)}<p className="pending-caption">Un pendiente solo se cierra con confirmación. Las alertas de la app y el checklist local son independientes.</p></section></aside>;
+}

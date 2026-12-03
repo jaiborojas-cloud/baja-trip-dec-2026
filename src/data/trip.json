@@ -50,7 +50,7 @@
       "end": "2026-12-20",
       "time": "18:00",
       "place": "Los Cabos · Aeropuerto Check In, CP 23420",
-      "note": "Reserva y pago confirmados según correo compartido. Recogida el 15 dic a las 18:00 y devolución el 20 dic a las 15:00 en la misma sucursal, hora local de Los Cabos (UTC−7). SUV intermedia Hyundai Creta o similar; modelo específico no garantizado. Total pagado $6,560.18 MXN, sin cambio respecto al importe previo. Fecha de pago no informada. No se almacena clave, enlace de consulta ni datos de la conductora.",
+      "note": "Reserva y pago confirmados según correo compartido. Recogida el 15 dic a las 18:00 y devolución el 20 dic a las 15:00 en la misma sucursal, hora local de Los Cabos (UTC−7). SUV intermedia Hyundai Creta o similar; modelo específico no garantizado. Total pagado $6,560.18 MXN, sin cambio respecto al importe previo. Fecha de pago no informada. No se almacena clave, enlace de consulta ni datos de la conductora. No consta nivel de combustible entregado ni política específica elegida: no asumir tanque lleno. Revisar y fotografiar indicador al recoger; confirmar combustible requerido y condiciones de devolución. Preparar combustible el 15 si hace falta para salir el 16 sin añadir una parada tardía antes del tour.",
       "source": "Correo de confirmación Álamo compartido por el usuario · 02 dic 2026 · datos personales y clave excluidos",
       "rentalDetails": {
         "category": "Intermediate SUV (Similar)",
@@ -240,12 +240,12 @@
       "status": "propuesto",
       "payment": "desconocido",
       "amount": null,
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": null,
       "time": null,
       "place": "Loreto",
-      "note": "El usuario planteó dedicar el 17 a un tour en Loreto. Isla Coronado fue la propuesta principal del asistente; sin operador, disponibilidad ni horario confirmado. La salida 12:00–12:30 fue solo una sugerencia, no una reserva.",
-      "source": "Historial Auditoría del viaje · usuario y propuesta del asistente · revisado 02 dic 2026"
+      "note": "El usuario solicita mover el tour a la mañana del 18. Fecha anterior propuesta: 17 dic, conservada en el historial. Isla Coronado sigue como sugerencia del asistente; operador, salida, duración, muelle y precio pendientes. No hay nueva reserva confirmada. Calcular el último tramo desde Oasis al punto real de encuentro cuando se conozca.",
+      "source": "Mensaje del usuario · 02 dic 2026 · cambio solicitado al 18 por la mañana; destino Coronado propuesto previamente por el asistente"
     },
     {
       "id": "zar-alternativa",
@@ -296,12 +296,12 @@
       "status": "propuesto",
       "payment": "desconocido",
       "amount": null,
-      "start": "2026-12-18",
+      "start": "2026-12-17",
       "end": null,
       "time": null,
       "place": "Bahía Concepción y Mulegé",
-      "note": "Recorrido terrestre propuesto por el asistente en el historial. No implica tour contratado ni decisión confirmada; validar trayectos antes de adoptarlo.",
-      "source": "Historial Auditoría del viaje · revisado 02 dic 2026 · resumen previo del asistente"
+      "note": "El usuario solicita mover del 18 al 17 El Requesón y playas cercanas, con Mulegé si cabe. Plan condicionado tras La Paz–Loreto: se recomienda solo El Requesón y volver a Loreto antes de anochecer. El Coyote queda alternativa breve si van adelantados; no se considera viable asegurar tres playas y Mulegé con descansos. La fecha anterior propuesta del 18 se conserva en decisiones. Revisión del usuario: salida máxima a carretera07:15,20min de gasolina en Constitución y visitas10min por playa/30en una. Se recomienda terna Santispac–Coyote–Requesón con cortes de luz; seis playas y mirador se conservan como deseo no validado por accesos/horario. Véase roadPlans.",
+      "source": "Mensaje del usuario · 02 dic 2026 · cambio solicitado del 18 al 17; viabilidad revisada con rutas OSM"
     },
     {
       "id": "mirador",
@@ -375,17 +375,25 @@
     },
     {
       "id": "one-lapaz",
-      "title": "One La Paz · intención de reserva",
+      "title": "One La Paz",
       "kind": "hotel",
-      "status": "propuesto",
-      "payment": "desconocido",
-      "amount": null,
+      "status": "confirmado",
+      "payment": "pagado",
+      "amount": 2100,
       "start": "2026-12-16",
       "end": "2026-12-17",
       "time": null,
       "place": "La Paz",
-      "note": "El usuario planea reservar del 16 al 17 por su cercanía al muelle. No consta reserva realizada, importe, pago, horarios ni ubicación exacta verificada. Confirmar si permiten dejar auto y equipaje antes del check-in para asistir al tour del 16. La cercanía es el motivo indicado por el usuario, no una distancia verificada.",
-      "source": "Mensaje del usuario · 02 dic 2026 · intención de reservar"
+      "note": "El usuario confirma reserva del 16 al 17 y autorización del hotel para dejar el auto, en el contexto del tour del 16. Importe total informado por el usuario: $2,100 MXN; pagado según confirmación del usuario; fecha de pago no informada. Confirmar hora de acceso temprano, tarifa si aplica y condiciones de vigilancia/custodia; autorización para estacionar no implica guardaequipaje confirmado. Desayuno one Start incluido anunciado oficialmente; horario06:00–10:00 en Trip.com pendiente de corroborar con recepción. Estado anterior: intención de reserva, conservado en historial.",
+      "source": "Mensajes del usuario · 02 dic 2026 · reserva, auto autorizado e importe $2,100 MXN pagado",
+      "parkingDetails": {
+        "authorized": true,
+        "source": "Confirmación del usuario · 02 dic 2026",
+        "earlyAccessTime": null,
+        "fee": null,
+        "luggageStorageConfirmed": null,
+        "securityConfirmed": null
+      }
     },
     {
       "id": "mangle-parking",
@@ -400,6 +408,20 @@
       "place": "Héroes de Independencia, Zona Central, 23000 La Paz, BCS",
       "note": "Dirección aportada por el usuario y corroborada en directorios; sin número exterior. Monitor ubica la calle entre 5 de Febrero y Antonio Navarro. El Centinela publica ubicación 24.145823,-110.317607 y 5/5 sin muestra de opiniones verificable; anuncia 24 h, no confirmado directamente. Tres reseñas positivas de hace un año en la captura, sin evidencia suficiente para garantizar seguridad. Confirmar acceso controlado, personal presente, cámaras, custodia/condiciones, cupo SUV, precio y retiro después de 18:00 (regreso habitual del tour 17:30 más traslado). No dejar equipaje visible; priorizar guardaequipaje autorizado del hotel. MANGLE y 4 Molinos son establecimientos distintos. Ruta al muelle: 2.36 km/31.4 min a pie calculados, planear 40–45; en taxi 2.50 km, planear 10–15 min de recorrido más 10–15 de espera, sin tráfico en vivo. Los puntos del directorio y acceso al muelle requieren validar la entrada y encuentro exactos. Plan B no reservado ni pagado. Uber opera en La Paz según fuente oficial consultada el 02 dic 2026; alternativa de traslado registrada sin confirmar tarifa ni vehículo disponible.",
       "source": "Usuario, Monitor y El Centinela; cálculo OSRM/OpenStreetMap · 02 dic 2026"
+    },
+    {
+      "id": "oasis-extra-17",
+      "title": "Hotel Oasis · noche adicional 17–18 (propuesta)",
+      "kind": "hotel",
+      "status": "propuesto",
+      "payment": "desconocido",
+      "amount": null,
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "time": null,
+      "place": "Loreto",
+      "note": "El usuario evalúa añadir el 17–18 para unirlo al 18–19 ya confirmado y pagado por $2,001. Precio y disponibilidad de la noche adicional desconocidos: no copiar la tarifa anterior. Oasis anuncia estacionamiento; confirmar vigilancia, cupo SUV, guardaequipaje temprano y continuidad de habitación. Política web general: entrada 15:00/salida 11:00; prevalecen condiciones de la reserva. La mañana del 18 podrían dejar auto y equipaje como huéspedes de estancia continua solo tras confirmación del hotel.",
+      "source": "Mensaje del usuario y https://hoteloasis.com/en/reservation-policies/ · consultado 02 dic 2026; propuesta sin reserva"
     }
   ],
   "places": [
@@ -408,7 +430,7 @@
       "name": "La Paz",
       "lat": 24.1426,
       "lng": -110.3128,
-      "description": "Referencia de ciudad. Zar 15–16 cancelado por el usuario; reembolso sin confirmar. Hospedaje del 16–17 pendiente."
+      "description": "Referencia de ciudad. One16–17 reservado y auto autorizado; Zar15–16 cancelado, reembolso pendiente de verificar."
     },
     {
       "id": "balandra",
@@ -429,7 +451,14 @@
       "name": "Loreto",
       "lat": 26.0128,
       "lng": -111.3433,
-      "description": "Referencia de ciudad. Oasis confirmado 18–19 dic; tour propuesto el 17."
+      "description": "Referencia de ciudad. Oasis18–19 confirmado; noche17–18 y tour matutino18 propuestos, sin reserva adicional."
+    },
+    {
+      "id": "requeson",
+      "name": "Playa El Requesón",
+      "lat": 26.6374759,
+      "lng": -111.8320651,
+      "description": "Referencia OSM de playa; propuesta condicionada para17 dic. Acceso, tarifa y estacionamiento pendientes."
     }
   ],
   "checklist": [
@@ -443,7 +472,7 @@
     },
     {
       "id": "nights",
-      "title": "Reservar hospedaje del 16–17 y 17–18 de diciembre"
+      "title": "Reservar hospedaje del 17–18 de diciembre; One16–17 ya confirmado"
     },
     {
       "id": "island",
@@ -491,11 +520,31 @@
     },
     {
       "id": "mangle-parking",
-      "title": "Confirmar MANGLE: tarifa, horario de retiro, cupo SUV, control/vigilancia, equipaje y taxi"
+      "title": "MANGLE solo como respaldo: verificar tarifa, horario, cupo SUV y vigilancia si falla el acceso autorizado a One"
     },
     {
       "id": "uber-lapaz",
       "title": "Comprobar tarifa, disponibilidad y punto de recogida Uber en La Paz; mantener taxi alternativo"
+    },
+    {
+      "id": "fuel-pickup",
+      "title": "Álamo15: comprobar nivel real y combustible; preparar carga en SanJosé si falta, sin asumir tanque lleno."
+    },
+    {
+      "id": "fuel-road17",
+      "title": "Antes del17: confirmar estación abierta en LaPaz; cargar en salida, revisar en CiudadConstitución y completar en Loreto antes de las playas."
+    },
+    {
+      "id": "oasis-extra",
+      "title": "Confirmar Oasis 17–18, continuidad18–19, estacionamientoSUV y vigilancia y guardaequipaje temprano; precio nuevo pendiente."
+    },
+    {
+      "id": "one-breakfast",
+      "title": "One reservado: confirmar desayuno a las06:00 el17 y horario de acceso temprano al estacionamiento el16"
+    },
+    {
+      "id": "loreto-tour18",
+      "title": "Obtener operador, muelle, hora de cita, duración y precio del tour del 18 antes de calcular salida de Oasis."
     }
   ],
   "decisions": [
@@ -582,12 +631,42 @@
     {
       "date": "2026-12-02",
       "title": "Regla nocturna y salida propuesta del 16 a las 06:25",
-      "detail": "El usuario aclara que máximo 1 hora y preferencia menos de 30 min se refieren a conducción nocturna, no a todo el traslado. Regla añadida a AGENTS y datos. Sol 06:52 San José el 16 según timeanddate. Salida 06:25 implica 27 min previos como referencia, sin prometer luz o visibilidad en todo el recorrido. OSM desde Plaza Doradas: One 187.36 km/152.49 min, MANGLE 185.99 km/150.42 min por MEX 1D/MEX 19. Plan de conducción 165–180 min más estacionar/equipaje y acceso final; One a muelle 1.04 km/13.83 min peatonales, planear 20 más5. One permite margen mayor si autoriza entrega de auto y equipaje antes de check-in. MANGLE más espera Uber30 y recorrido15 deja solo10 min antes de cita10:45. Condiciones por confirmar, no promesa de puntualidad. No se modifican reservas."
+      "detail": "El usuario aclara que máximo 1 hora y preferencia menos de 30 min se refieren a conducción nocturna, no a todo el traslado. Regla añadida a AGENTS y datos. Sol 06:52 San José el 16 según timeanddate. Salida 06:25 implica 27 min previos como referencia, sin prometer luz o visibilidad en todo el recorrido. OSM desde Plaza Doradas: One 187.36 km/152.49 min, MANGLE 185.99 km/150.42 min por MEX 1D/MEX 19. Plan de conducción 165–180 min más estacionar/equipaje y acceso final; One a muelle 1.04 km/13.83 min peatonales, planear 20 más5. One permite margen mayor si autoriza entrega de auto y equipaje antes de check-in. MANGLE más espera Uber30 y recorrido15 deja solo10 min antes de cita 10:45. Condiciones por confirmar, no promesa de puntualidad. No se modifican reservas."
     },
     {
       "date": "2026-12-02",
       "title": "Tres opciones de cena después del tour del 16",
       "detail": "Claros recomendada para cenar temprano, Asadero Rancho Viejo (Márquez de León 228) como respaldo de horario y Bismarkcito frente al malecón. Son propuestas, sin reserva ni gasto comprometido. Rutas peatonales OSM consultadas el 2 de diciembre; precios actuales de Claros y Rancho Viejo pendientes. Bismarkcito usa carta 2025, sin asumir vigencia. Dejar auto solo con estacionamiento autorizado; no se garantiza vigilancia."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Reordenación propuesta del17–18 y combustible",
+      "detail": "A petición del usuario: BahíaConcepción pasa de propuesta18 a17; tourLoreto de17 a mañana18, aún sin operador/hora. Se conserva historial de fechas anteriores. Oasis 17–18 adicional solo propuesto;18–19 pagado se mantiene. SalirOne 07:00 tras desayuno sujeto a horario; ElRequesón solo si partenLoreto antes de las 13:30, regresar desdeplaya 15:30 y hotelantes de las 17:00. Mulegé con todaslasplayas no recomendado por tiempo. Nivel inicial del tanque desconocido; se añaden verificaciones y tres puntos candidatos de combustible con límites explícitos."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "One reservado y auto autorizado; Oasis adicional recomendado",
+      "detail": "Usuario confirma One16–17 y permiso del hotel para dejar auto. Se actualiza confirmado, pago e importe desconocidos; no se asume vigilancia, tarifa ni custodia de equipaje. Queda solo la noche17–18 sin reserva vigente. Se recomienda agregar esa noche en Oasis para enlazar la pagada18–19 y conservar habitación durante el tour18, sujeto a disponibilidad y continuidad confirmada. No se contrata nada."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Importe de One La Paz: $2,100 MXN",
+      "detail": "Usuario informa $2,100 para la estancia16–17. Se incorpora una sola vez; pago permanece desconocido, sin inferir deuda ni pago. Conocidos históricos pasan de $27,222.18 a $29,322.18; pagos y saldo explícito sin cambios."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "One pagado y terna de cena elegida para comparar",
+      "detail": "Usuario confirma One $2,100 pagado, sin fecha de pago informada. Pagado histórico bruto pasa de $18,115.18 a $20,215.18; conocidos $29,322.18 y saldo explícito $3,700 intactos. A petición del usuario se comparan Claros, Piccolo Pomodoro y Dulce Romero. Rancho Viejo y Bismarkcito se conservan como alternativas anteriores, sin borrarlas. Nuevas cenas propuestas, sin reserva ni gasto contratado."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Salida máxima07:15 y circuito panorámico de playas del17",
+      "detail": "Usuario endurece salida a carretera07:15,4h30 base a Loreto y20min de combustible en Constitución; llegada base12:05 sin demoras. Solicita Santispac, Escondida, Burro, Coyote, Requesón, Armenta y mirador de captura. Se preserva propuesta anterior en historial; nueva recomendación3playas con Requesón30min yotras10, salidaLoreto12:30/Requesón16:00. Seis requieren80min de visita más accesos; Escondida no tiene acceso completo verificado por motor. Regreso estimado18:15–18:45 puede superar máximo60 nocturnos: no se valida circuito completo. No se modifica ninguna reserva."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Sitio compartido para elegir y celebrar",
+      "detail": "El usuario explica que el viaje es un regalo de cumpleaños y solicita visibilidad y oportunidad de elección para su acompañante. Regla permanente: fotos reales identificadas, tres alternativas comparables y elecciones explícitas; no tratar recomendaciones como decisiones tomadas. Se añaden cinco fotos con licencia CC BY-SA2.0 y créditos; Armenta sin foto verificada queda pendiente. Preferencias de galería solo locales y copiables, sin cambiar reservas ni itinerario oficial. Sin nombres de viajeros en sitio público."
     }
   ],
   "timeNotice": {
@@ -700,6 +779,310 @@
       "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31343,24.15503;-110.318436,24.161194?overview=false",
       "checkedOn": "2026-12-02",
       "note": "Ruta peatonal de referencia 1.04 km. Añadir 20 min para dejar auto/equipaje previamente y 5 min para ubicar al operador. No confirma accesibilidad de banquetas ni autorización del hotel."
+    },
+    {
+      "id": "road17-one-oasis",
+      "date": "2026-12-17",
+      "origin": "One La Paz",
+      "destination": "Oasis Loreto · directo",
+      "mode": "auto",
+      "distanceMeters": 358148.1,
+      "calculatedMinutes": 260.29,
+      "planningMinutesMin": 285,
+      "planningMinutesMax": 315,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.31343,24.15503;-111.3391741,26.0061295?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-one-ati",
+      "date": "2026-12-17",
+      "origin": "One La Paz",
+      "destination": "Servicio ATI · combustible",
+      "mode": "auto",
+      "distanceMeters": 951,
+      "calculatedMinutes": 2.37,
+      "planningMinutesMin": 5,
+      "planningMinutesMax": 10,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.31343,24.15503;-110.3108677,24.1500184?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-ati-troje",
+      "date": "2026-12-17",
+      "origin": "Servicio ATI · La Paz",
+      "destination": "La Troje · Ciudad Constitución",
+      "mode": "auto",
+      "distanceMeters": 212318.8,
+      "calculatedMinutes": 155.5,
+      "planningMinutesMin": 165,
+      "planningMinutesMax": 180,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.3108677,24.1500184;-111.6860512,25.0607765?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-troje-oasis",
+      "date": "2026-12-17",
+      "origin": "La Troje · Ciudad Constitución",
+      "destination": "Oasis Loreto",
+      "mode": "auto",
+      "distanceMeters": 144871.1,
+      "calculatedMinutes": 103.64,
+      "planningMinutesMin": 110,
+      "planningMinutesMax": 120,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.6860512,25.0607765;-111.3391741,26.0061295?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-oasis-requeson",
+      "date": "2026-12-17",
+      "origin": "Oasis Loreto",
+      "destination": "Playa El Requesón",
+      "mode": "auto",
+      "distanceMeters": 93089.2,
+      "calculatedMinutes": 67.47,
+      "planningMinutesMin": 75,
+      "planningMinutesMax": 85,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-111.8320651,26.6374759?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-requeson-oasis",
+      "date": "2026-12-17",
+      "origin": "Playa El Requesón",
+      "destination": "Oasis Loreto",
+      "mode": "auto",
+      "distanceMeters": 93097.1,
+      "calculatedMinutes": 67.54,
+      "planningMinutesMin": 75,
+      "planningMinutesMax": 85,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8320651,26.6374759;-111.3391741,26.0061295?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-requeson-coyote",
+      "date": "2026-12-17",
+      "origin": "Playa El Requesón",
+      "destination": "Playa El Coyote",
+      "mode": "auto",
+      "distanceMeters": 15684.5,
+      "calculatedMinutes": 11.99,
+      "planningMinutesMin": 20,
+      "planningMinutesMax": 25,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8320651,26.6374759;-111.9083050,26.7245320?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-coyote-oasis",
+      "date": "2026-12-17",
+      "origin": "Playa El Coyote",
+      "destination": "Oasis Loreto",
+      "mode": "auto",
+      "distanceMeters": 108559.4,
+      "calculatedMinutes": 78.5,
+      "planningMinutesMin": 90,
+      "planningMinutesMax": 100,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.9083050,26.7245320;-111.3391741,26.0061295?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-coyote-santispac",
+      "date": "2026-12-17",
+      "origin": "Playa El Coyote",
+      "destination": "Playa Santispac",
+      "mode": "auto",
+      "distanceMeters": 6326.1,
+      "calculatedMinutes": 4.88,
+      "planningMinutesMin": 10,
+      "planningMinutesMax": 15,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.9083050,26.7245320;-111.8881726,26.7649923?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-santispac-mulege",
+      "date": "2026-12-17",
+      "origin": "Playa Santispac",
+      "destination": "Heroica Mulegé",
+      "mode": "auto",
+      "distanceMeters": 21411.3,
+      "calculatedMinutes": 16.81,
+      "planningMinutesMin": 25,
+      "planningMinutesMax": 30,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8881726,26.7649923;-111.9826410,26.8913290?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "road17-mulege-oasis",
+      "date": "2026-12-17",
+      "origin": "Heroica Mulegé",
+      "destination": "Oasis Loreto",
+      "mode": "auto",
+      "distanceMeters": 135955.5,
+      "calculatedMinutes": 98.64,
+      "planningMinutesMin": 110,
+      "planningMinutesMax": 125,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.9826410,26.8913290;-111.3391741,26.0061295?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia OSM sin tráfico en vivo ni garantía del estado de carretera. Margen propuesto; paradas, combustible, equipaje y visitas se suman aparte. Coordenadas de referencia OSM/directorio, no acceso exacto garantizado. Los tramos alternativos no son actividades confirmadas y no se suman todos al plan recomendado."
+    },
+    {
+      "id": "beach17-oasis-mirador",
+      "date": "2026-12-17",
+      "origin": "Oasis Loreto",
+      "destination": "Mirador límite Loreto–Mulegé · referencia de captura",
+      "mode": "auto",
+      "distanceMeters": 82694.2,
+      "calculatedMinutes": 59.7,
+      "planningMinutesMin": 65,
+      "planningMinutesMax": 75,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-111.7815625,26.5669375?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+    },
+    {
+      "id": "beach17-mirador-santispac",
+      "date": "2026-12-17",
+      "origin": "Mirador límite Loreto–Mulegé · referencia de captura",
+      "destination": "Santispac",
+      "mode": "auto",
+      "distanceMeters": 31839,
+      "calculatedMinutes": 22.48,
+      "planningMinutesMin": 25,
+      "planningMinutesMax": 30,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.7815625,26.5669375;-111.8881726,26.7649923?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+    },
+    {
+      "id": "beach17-santispac-escondida",
+      "date": "2026-12-17",
+      "origin": "Santispac",
+      "destination": "La Escondida · referencia, acceso pendiente",
+      "mode": "auto",
+      "distanceMeters": 2998.5,
+      "calculatedMinutes": 2.12,
+      "planningMinutesMin": 5,
+      "planningMinutesMax": 10,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8881726,26.7649923;-111.896174,26.745447?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+    },
+    {
+      "id": "beach17-escondida-burro",
+      "date": "2026-12-17",
+      "origin": "La Escondida · referencia, acceso pendiente",
+      "destination": "El Burro",
+      "mode": "auto",
+      "distanceMeters": 1828.3,
+      "calculatedMinutes": 1.3,
+      "planningMinutesMin": 5,
+      "planningMinutesMax": 10,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.896174,26.745447;-111.907,26.73278?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+    },
+    {
+      "id": "beach17-burro-coyote",
+      "date": "2026-12-17",
+      "origin": "El Burro",
+      "destination": "El Coyote",
+      "mode": "auto",
+      "distanceMeters": 1499.3,
+      "calculatedMinutes": 1.52,
+      "planningMinutesMin": 5,
+      "planningMinutesMax": 10,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.907,26.73278;-111.9083050,26.7245320?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+    },
+    {
+      "id": "beach17-coyote-requeson",
+      "date": "2026-12-17",
+      "origin": "El Coyote",
+      "destination": "El Requesón",
+      "mode": "auto",
+      "distanceMeters": 15684.5,
+      "calculatedMinutes": 12.05,
+      "planningMinutesMin": 15,
+      "planningMinutesMax": 20,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.9083050,26.7245320;-111.8320651,26.6374759?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+    },
+    {
+      "id": "beach17-requeson-armenta",
+      "date": "2026-12-17",
+      "origin": "El Requesón",
+      "destination": "Armenta",
+      "mode": "auto",
+      "distanceMeters": 2765.9,
+      "calculatedMinutes": 2.39,
+      "planningMinutesMin": 5,
+      "planningMinutesMax": 10,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8320651,26.6374759;-111.8094098,26.6244620?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
+    },
+    {
+      "id": "beach17-armenta-oasis",
+      "date": "2026-12-17",
+      "origin": "Armenta",
+      "destination": "Oasis Loreto",
+      "mode": "auto",
+      "distanceMeters": 90331.3,
+      "calculatedMinutes": 65.15,
+      "planningMinutesMin": 75,
+      "planningMinutesMax": 85,
+      "waitingMinutesMin": 0,
+      "waitingMinutesMax": 0,
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.8094098,26.6244620;-111.3391741,26.0061295?overview=false",
+      "checkedOn": "2026-12-02",
+      "note": "Referencia de carretera OSRM; no verifica entrada, vigilancia ni aparcamiento. Escondida ajustada a camino a564m, Santispac196m, Requesón259m, Armenta173m; tiempos no incluyen caminar/accesos fuera del camino reconocido. Sumar visita, estacionar, pagos y descansos. Mirador inferido del pluscode de captura, no comprobado in situ. Alternativas no equivalen a todas las paradas confirmadas."
     }
   ],
   "drivingRules": {
@@ -741,7 +1124,7 @@
               "description": "Cita confirmada con Baja Vice; salida del tour a las 11:00."
             }
           ],
-          "conditions": "One todavía no está reservado. Obtener autorización de estacionamiento y guardaequipaje de mañana; no intentar check-in completo. Margen propuesto de 35 min ante cita si llegada al hotel es 09:25. Si el hotel no autoriza, decidir MANGLE antes de salir de San José."
+          "conditions": "Reserva One16–17 y permiso de dejar auto confirmados por el usuario. Confirmar hora de acceso temprano, tarifa y cupoSUV; guardaequipaje y vigilancia todavía no confirmados. No se presupone habitación disponible antes del check-in. Mantener MANGLE solo como respaldo."
         },
         {
           "title": "Plan B · MANGLE + Uber o taxi",
@@ -783,7 +1166,7 @@
       "name": "Claros Fish Jr.",
       "status": "propuesto",
       "amount": null,
-      "reason": "Recomendada · tacos de pescado y camarón",
+      "reason": "Alternativa · tacos de pescado y camarón; confirmar cierre para cena temprana",
       "address": "Nicolás Bravo 33, esquina Mutualismo",
       "suggestedTime": "19:00–19:15",
       "hours": "Directorio: 09:00–21:00; otras fichas indican cierre a las 20:00. Confirmar cocina antes de salir.",
@@ -810,7 +1193,8 @@
           "planningMinutesMax": 10,
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.318832,24.1584;-110.318436,24.161194?overview=false"
         }
-      ]
+      ],
+      "active": true
     },
     {
       "id": "rancho",
@@ -818,7 +1202,7 @@
       "name": "Asadero Rancho Viejo",
       "status": "propuesto",
       "amount": null,
-      "reason": "Alternativa · carne asada y tacos; más margen si el tour se retrasa",
+      "reason": "Alternativa · carne asada y tacos; más margen si el tour se retrasa · alternativa anterior conservada en historial",
       "address": "General Manuel Márquez de León 228",
       "suggestedTime": "19:00–20:00",
       "hours": "Directorio: miércoles 07:00–03:00 del día siguiente; confirmar cocina. Esta es la sucursal Márquez de León, no Rancho Viejo Malecón.",
@@ -845,7 +1229,8 @@
           "planningMinutesMax": 22,
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.322697,24.154256;-110.318436,24.161194?overview=false"
         }
-      ]
+      ],
+      "active": false
     },
     {
       "id": "bismark",
@@ -853,7 +1238,7 @@
       "name": "Bismarkcito",
       "status": "propuesto",
       "amount": null,
-      "reason": "Alternativa · mariscos frente al malecón; cuidar el presupuesto",
+      "reason": "Alternativa · mariscos frente al malecón; cuidar el presupuesto · alternativa anterior conservada en historial",
       "address": "Paseo Álvaro Obregón, entre Constitución e Hidalgo",
       "suggestedTime": "19:00–20:00",
       "hours": "OpenTable indica 08:00–23:00; confirmar cocina. El menú oficial 2025 limita tacos y sopes a las 18:00: no contar con ellos para esta cena.",
@@ -880,7 +1265,325 @@
           "planningMinutesMax": 15,
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.313697,24.164922;-110.318436,24.161194?overview=false"
         }
+      ],
+      "active": false
+    },
+    {
+      "id": "piccolo",
+      "date": "2026-12-16",
+      "name": "Piccolo Pomodoro",
+      "status": "propuesto",
+      "active": true,
+      "amount": null,
+      "reason": "Recomendada para cena italiana y paseo corto al malecón",
+      "address": "Mutualismo310, esquina Melchor Ocampo",
+      "suggestedTime": "19:00–19:30",
+      "hours": "Miércoles08:00–22:00 según perfil administrado por el negocio en Tripadvisor y Restaurant Guru; confirmar última orden.",
+      "priceNote": "Restaurant Guru publica $200–400 por persona: referencia de terceros, $400–800 por dos, sin cotización vigente ni desglose de bebidas/propina. Carta actual por confirmar.",
+      "sourceUrl": "https://www.tripadvisor.com.mx/Restaurant_Review-g150771-d33762270-Reviews-Piccolo_Pomodoro-La_Paz_Baja_California.html",
+      "menuUrl": null,
+      "checkedOn": "2026-12-02",
+      "routes": [
+        {
+          "origin": "One La Paz",
+          "destination": "Piccolo Pomodoro",
+          "distanceMeters": 759.8,
+          "calculatedMinutes": 10.13,
+          "planningMinutesMin": 12,
+          "planningMinutesMax": 15,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31343,24.15503;-110.318224,24.159291?overview=false"
+        },
+        {
+          "origin": "Piccolo Pomodoro",
+          "destination": "Muelle Fiscal · referencia del paseo por malecón",
+          "distanceMeters": 277.7,
+          "calculatedMinutes": 3.7,
+          "planningMinutesMin": 5,
+          "planningMinutesMax": 8,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.318224,24.159291;-110.318436,24.161194?overview=false"
+        }
       ]
+    },
+    {
+      "id": "dulce",
+      "date": "2026-12-16",
+      "name": "Dulce Romero",
+      "status": "propuesto",
+      "active": true,
+      "amount": null,
+      "reason": "Alternativa con carta oficial: pastas, pizza y panadería; buen control del gasto eligiendo platos sencillos",
+      "address": "Ignacio Allende167, Centro",
+      "suggestedTime": "19:00–19:30",
+      "hours": "Sitio oficial: lunes a sábado08:00–22:00. Carta de cenas15:00–22:00; el16 es miércoles. Confirmar última orden.",
+      "priceNote": "Carta oficial consultada02dic: pasta de tomate cremosa$160, pesto$202, hamburguesa de pollo$180; pizza pepperoni$238 y caprese$290. Ejemplo: dos pastas de tomate y dos cafés americanos regulares de$40 = $400 por dos, antes de propina; confirmar vigencia. No usar precios de desayuno para presupuestar cena.",
+      "sourceUrl": "https://www.dulceromero.mx/",
+      "menuUrl": "https://www.dulceromero.mx/wp-content/uploads/desayunos.pdf",
+      "checkedOn": "2026-12-02",
+      "routes": [
+        {
+          "origin": "One La Paz",
+          "destination": "Dulce Romero",
+          "distanceMeters": 764.5,
+          "calculatedMinutes": 10.2,
+          "planningMinutesMin": 12,
+          "planningMinutesMax": 15,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31343,24.15503;-110.31908,24.155848?overview=false"
+        },
+        {
+          "origin": "Dulce Romero",
+          "destination": "Muelle Fiscal · referencia del paseo por malecón",
+          "distanceMeters": 778,
+          "calculatedMinutes": 10.37,
+          "planningMinutesMin": 12,
+          "planningMinutesMax": 15,
+          "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31908,24.155848;-110.318436,24.161194?overview=false"
+        }
+      ]
+    }
+  ],
+  "roadPlans": [
+    {
+      "date": "2026-12-17",
+      "title": "Salida estricta y circuito panorámico de playas · propuesta del17",
+      "departureTime": "07:00",
+      "sunsetTime": "17:37",
+      "sunsetSourceUrl": "https://sunrise-sunset.org/mx/loreto-baja-california-sur",
+      "note": "Horas locales BCS UTC−7. Objetivo salir a carretera a las07:00; máximo07:15, con check-out y combustible de La Paz resueltos antes. Usuario propone4h30 de conducción a Loreto más20min exclusivamente de gasolina en Ciudad Constitución: llegada base12:05 si salen07:15, sin otras demoras. Es una hipótesis de planificación, no tiempo garantizado. OSRM directo One–Oasis da4h20; cualquier descanso adicional se toma cuando haga falta y se recortan playas. Oasis17–18 sigue propuesto: permiso de equipaje temprano y continuidad de estancia pendientes. No dejar equipaje en el auto durante las visitas como sustituto del resguardo.",
+      "breakfastSourceUrl": "https://www.fiestamericanatravelty.com/one-hoteles/hoteles/one-la-paz/desayuno",
+      "steps": [
+        {
+          "time": "06:00–06:35",
+          "description": "Desayunar en One; horario temprano por confirmar con recepción. Maletas listas desde la noche anterior."
+        },
+        {
+          "time": "06:35–07:00",
+          "description": "Check-out y gasolina de La Paz resueltos para poder salir a carretera. La carga puede adelantarse al16 si encaja; no asumir tanque lleno ni reducir el descanso para cumplir."
+        },
+        {
+          "time": "07:15 · máximo en carretera",
+          "description": "Objetivo07:00. El límite07:15 es salida hacia Loreto, no comenzar check-out o buscar gasolina."
+        },
+        {
+          "time": "Ciudad Constitución ·20min",
+          "description": "Parada de combustible propuesta por el usuario, sin comida programada. Horario de llegada depende de la salida y tráfico. Si hacen falta baño o descanso que excedan20min, tomarlo y reducir el circuito."
+        },
+        {
+          "time": "12:05 · llegada base a Loreto",
+          "description": "Resultado de07:15 +4h30 de conducción +20min de gasolina. No incluye tráfico, incidentes, paradas extra, búsqueda de estacionamiento ni accesos. Llegada a Oasis para resguardar equipaje solo si lo autorizan."
+        },
+        {
+          "time": "12:30 · corte para tres playas",
+          "description": "Salir hacia Santispac solo si equipaje y combustible ya están resueltos. Llevar comida preparada para no añadir restaurante; comer requiere su propio tiempo. Si no están listos, reducir a dos o una playa."
+        },
+        {
+          "time": "En ruta · mirador de la captura,5min",
+          "description": "Límite de los Municipios de Loreto y Mulegé. Referencia aproximada del pluscode H689+Q9, Concepción; coordenadas inferidas26.56694,-111.78156. Acceso/estacionamiento no verificados: parar únicamente si hay apartadero permitido y espacio fuera de los carriles; si no, omitirlo."
+        },
+        {
+          "time": "14:15 aprox. · Santispac",
+          "description": "Primera playa del circuito al volver hacia el sur. Reservar10min de visita y5–10 adicionales para estacionar/acceso. Meta, no hora garantizada."
+        },
+        {
+          "time": "14:45 aprox. · El Coyote",
+          "description": "10min para fotos y pies en el agua, más5–10 de acceso/estacionamiento. Es una parada corta, sin actividad contratada."
+        },
+        {
+          "time": "15:15 aprox. · El Requesón",
+          "description": "Prioridad principal:30min en la playa más5–10 de acceso/estacionamiento. No se promete cruzar al islote: depende de marea y condiciones, no se añade esa actividad."
+        },
+        {
+          "time": "16:00 · salida límite de El Requesón",
+          "description": "Regresar directo a Loreto:75–85min planeados, llegada17:15–17:25. Puesta solar de referencia17:37. Si las demoras consumen el margen, quitar una parada antes; no mantener todas contando con conducir de noche."
+        },
+        {
+          "time": "17:15–17:25 · objetivo Oasis",
+          "description": "Check-in si faltaba, descanso y cumpleaños en Loreto. El18 se conserva el tour matutino propuesto, sin hora ni operador confirmados."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "1 · Recomendada: Santispac, El Coyote y El Requesón",
+          "detail": "10+10+30min de visita; mirador5min solo con parada permitida. Unos588km y7h05 calculados en el día antes de desvíos, accesos, combustible y márgenes. Salir de Loreto como máximo12:30, Requesón16:00, objetivo Oasis17:15–17:25. Acceso y estacionamiento de cada playa sin verificar; costos pendientes."
+        },
+        {
+          "title": "2 · Más margen: El Coyote y El Requesón",
+          "detail": "10min Coyote y30min Requesón; mirador opcional. Unos575km y7h de conducción calculada en el día. Si Loreto se retrasa, eliminar Santispac, sin intentar recuperar tiempo acelerando. Si no están listos antes13:00, reducir a solo Requesón, con corte15:30 desde esa playa. No perder el margen solar para completar la lista."
+        },
+        {
+          "title": "3 · Las seis playas + mirador: recorrido deseado, sin viabilidad asegurada",
+          "detail": "Santispac10, Escondida10, El Burro10, El Coyote10, El Requesón30 y Armenta10 =80min de visitas, más5de mirador. Accesos, maniobras, pagos y caminar requieren tiempo adicional. Estimación prudente de regreso18:15–18:45 si salen Loreto12:30, unos38–68min tras la puesta solar17:37: supera la preferencia de menos30 y puede superar el máximo60. No se adopta como plan viable. Escondida/Armenta quedan candidatas a recortar; no se añade Mulegé pueblo."
+        }
+      ],
+      "fuelStops": [
+        {
+          "name": "Servicio ATI · E08646",
+          "place": "Ignacio Allende 1015, esquina Primo de Verdad · La Paz",
+          "when": "Antes de las07:15 de salida a carretera; resolver horario y estación el16. Carga urbana15–20min más traslado5–10, no después del límite.",
+          "note": "Candidata cercana, no carga confirmada: el directorio presenta horario contradictorio (cerrado entre semana y abierto ahora). Verificar apertura al llegar a La Paz el 16; si no se confirma, seleccionar otra estación urbana y recalcular antes de salir. No esperar a estar en reserva.",
+          "sourceUrl": "https://www.zonacomercial.com.mx/la-paz/servicio-ati-sa-de-cv-e08646/",
+          "amount": null,
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "name": "Combustibles La Troje · ES13791",
+          "place": "Agustín Olachea Avilés / carretera Ciudad Constitución–Loreto, Cecilia Madrid",
+          "when": "Parada20min para combustible según preferencia del usuario; descansos necesarios adicionales reducen playas.",
+          "note": "Referencia de estación sobre el corredor. Horario real, combustible y precio por confirmar. Una valoración aislada negativa en el directorio no permite validar calidad: candidata logística, sin aval. Si no convence, elegir otra estación de Ciudad Constitución antes del tramo a Loreto y recalcular desvío.",
+          "sourceUrl": "https://gasolinerasmx.mx/baja-california-sur/ciudad-constitucion/combustibles-la-troje-s-a-de-c-v/",
+          "amount": null,
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "name": "Grupo ECO Nopolo · E01698",
+          "place": "Salvatierra s/n, Centro, Loreto",
+          "when": "Loreto antes de salir a playas: carga y desvío deben caber antes del corte12:30 para tres playas; si no, reducir circuito.",
+          "note": "Directorio de red Edenred 2024–25 corrobora dirección; no garantiza operación del 17 dic. Confirmar punto de acceso, horario y disponibilidad. Ruta local y desvío pendientes: quedan incluidos en bloque flexible de Loreto, sin distancia inventada.",
+          "sourceUrl": "https://491231.fs1.hubspotusercontent-na1.net/hubfs/491231/site_edenred_mx/2024%20-%202025/Mobility/Seccci%C3%B3n%20Ticket%20Car/Directorio-Estaciones-Servicio-TC-102024.pdf",
+          "amount": null,
+          "checkedOn": "2026-12-02"
+        }
+      ],
+      "parkingNote": "Oasis anuncia estacionamiento amplio, sin vigilancia confirmada. Reservar17–18 además del18–19 permite proponer estancia continua; confirmar misma habitación, cupoSUV, control de acceso, responsabilidad y guardaequipaje antes de las 15:00. No dejar maletas en playas como sustituto del resguardo. Para tour del 18 falta muelle y hora: traslado final pendiente; no asignar salida desde hotel sin esos datos.",
+      "latestDepartureTime": "07:15",
+      "beachOptions": [
+        {
+          "name": "El Requesón",
+          "priority": "1 · imprescindible",
+          "visitMinutes": 30,
+          "note": "La parada larga recomendada por su paisaje de barra de arena. Marea y condiciones por comprobar; no incluir cruce al islote en estos30min."
+        },
+        {
+          "name": "El Coyote",
+          "priority": "2 · recomendada",
+          "visitMinutes": 10,
+          "note": "Complementa Requesón con otra cala; acceso y estacionamiento reales por verificar."
+        },
+        {
+          "name": "Santispac",
+          "priority": "3 · recomendada si salen Loreto antes12:30",
+          "visitMinutes": 10,
+          "note": "Punto más al norte del circuito propuesto, sin entrar a Mulegé. Turismo municipal lista restaurantes en la playa, pero no se programa comida sentados."
+        },
+        {
+          "name": "El Burro",
+          "priority": "4 · alternativa breve",
+          "visitMinutes": 10,
+          "note": "Cerca del Coyote. Puede sustituir a Coyote si acceso más conveniente ese día; no contar ambas automáticamente."
+        },
+        {
+          "name": "Armenta",
+          "priority": "5 · candidata a omitir",
+          "visitMinutes": 10,
+          "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a173m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada."
+        },
+        {
+          "name": "La Escondida",
+          "priority": "6 · candidata a omitir primero",
+          "visitMinutes": 10,
+          "note": "Motor OSRM ajusta la referencia de localidad a un camino a564m: no demuestra ausencia de acceso, pero el cálculo no llega a la playa. Acceso de terracería reportado por prensa; no venderla como parada total10min. Reservar provisionalmente25–35min adicionales de acceso/estacionar/caminar, pendientes de verificación."
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "requeson",
+      "name": "El Requesón",
+      "date": "2026-12-17",
+      "visitMinutes": 30,
+      "priority": "1 · imprescindible",
+      "note": "La parada larga recomendada por su paisaje de barra de arena. Marea y condiciones por comprobar; no incluir cruce al islote en estos30min.",
+      "photo": {
+        "src": "/destinations/requeson.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_el_Requeson_(%5E161_explore_05-24-2022)_-_Flickr_-_Kirt_Edblom.jpg",
+        "author": "Kirt Edblom from Corvallis, Oregon, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "year": "2022",
+        "alt": "Fotografía de El Requesón en Bahía Concepción",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "coyote",
+      "name": "El Coyote",
+      "date": "2026-12-17",
+      "visitMinutes": 10,
+      "priority": "2 · recomendada",
+      "note": "Complementa Requesón con otra cala; acceso y estacionamiento reales por verificar.",
+      "photo": {
+        "src": "/destinations/coyote.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baja_California_Sur_(21658060785).jpg",
+        "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "year": "2007",
+        "alt": "Fotografía de El Coyote en Bahía Concepción",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "santispac",
+      "name": "Santispac",
+      "date": "2026-12-17",
+      "visitMinutes": 10,
+      "priority": "3 · recomendada si salen Loreto antes12:30",
+      "note": "Punto más al norte del circuito propuesto, sin entrar a Mulegé. Turismo municipal lista restaurantes en la playa, pero no se programa comida sentados.",
+      "photo": {
+        "src": "/destinations/santispac.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baja_California_Sur_(21654657405).jpg",
+        "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "year": "2007",
+        "alt": "Fotografía de Santispac en Bahía Concepción",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "burro",
+      "name": "El Burro",
+      "date": "2026-12-17",
+      "visitMinutes": 10,
+      "priority": "4 · alternativa breve",
+      "note": "Cerca del Coyote. Puede sustituir a Coyote si acceso más conveniente ese día; no contar ambas automáticamente.",
+      "photo": {
+        "src": "/destinations/burro.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Burro,_Mulege,_Playa,_Baja_California_Sur_(16086745664).jpg",
+        "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "year": "2007",
+        "alt": "Fotografía de El Burro en Bahía Concepción",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "escondida",
+      "name": "La Escondida",
+      "date": "2026-12-17",
+      "visitMinutes": 10,
+      "priority": "6 · candidata a omitir primero",
+      "note": "Motor OSRM ajusta la referencia de localidad a un camino a564m: no demuestra ausencia de acceso, pero el cálculo no llega a la playa. Acceso de terracería reportado por prensa; no venderla como parada total10min. Reservar provisionalmente25–35min adicionales de acceso/estacionar/caminar, pendientes de verificación.",
+      "photo": {
+        "src": "/destinations/escondida.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_La_Escondida_(52132028821).jpg",
+        "author": "Kirt Edblom from Albany, Oregon, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "year": "2022",
+        "alt": "Fotografía de La Escondida en Bahía Concepción",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "armenta",
+      "name": "Armenta",
+      "date": "2026-12-17",
+      "visitMinutes": 10,
+      "priority": "5 · candidata a omitir",
+      "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a173m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada.",
+      "photo": null
     }
   ]
 }

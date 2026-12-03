@@ -33,7 +33,7 @@ Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendie
 
 Resumen con importes conocidos, itinerario seleccionable por día, registros sin fecha, mapa con puntos aproximados y enlace a OpenStreetMap, filtros de reservas, presupuesto parcial, checklist local y exportación del JSON público. Las alertas proceden de contradicciones reportadas; no son un motor de navegación o tiempos de carretera. La ilustración de portada es decorativa; la galería fotográfica queda pendiente.
 
-Importes conocidos: **$27,222.18 MXN**. Pagos explícitos: **$18,115.18 MXN**. Saldo explícito pendiente: **$3,700 MXN** (Baja Vice $2,200 tras anticipo de $400 sobre total de $2,600; Plaza Doradas $1,500 por pagar en hotel). Oasis $2,001 está pagado. Zar 15–16 fue cancelado por el usuario; se conservan $1,443 pagados sin asumir reembolso. Los totales son históricos/brutos e incluyen esa reserva cancelada. El pago de los vuelos de persona 2 por $5,407 está sin verificar; no es automáticamente un saldo pendiente. No existe un presupuesto total informado.
+Importes conocidos: **$29,322.18 MXN**. Pagos explícitos: **$20,215.18 MXN**. Saldo explícito pendiente: **$3,700 MXN** (Baja Vice $2,200 tras anticipo de $400 sobre total de $2,600; Plaza Doradas $1,500 por pagar en hotel). Oasis $2,001 está pagado. Zar 15–16 fue cancelado por el usuario; se conservan $1,443 pagados sin asumir reembolso. Los totales son históricos/brutos e incluyen esa reserva cancelada. El pago de los vuelos de persona 2 por $5,407 está sin verificar; no es automáticamente un saldo pendiente. No existe un presupuesto total informado.
 
 ## Offline y privacidad
 
@@ -50,11 +50,11 @@ El flujo `.github/workflows/pages.yml` ejecuta pruebas y build y publica `dist` 
 - Confirmar duración y regreso de Espíritu Santo + Balandra del 16: cita 10:45, salida 11:00, regreso habitual 17:30. El operador anuncia 6 horas, pero esa franja abarca 6 h 30 min. Saldo explícito $2,200.
 - Pago, confirmación y horarios de persona 2 y números de vuelo de Volaris; tolerancia de recogida, garantía, combustible y traslado de Álamo.
 - Horarios de entrada/salida y condiciones de Proyecto Palmita (antes Hotel Palmitas); estancia 19–20 dic y pago ya recuperados.
-- Hospedaje 16–17 (One previsto por el usuario, aún propuesto) y 17–18. Zar adicional se conserva como alternativa histórica. Plaza Doradas 15–16 confirmado, $1,500 por pagar en hotel.
+- Hospedaje 17–18 pendiente. One16–17 confirmado y permiso para dejar auto confirmado por el usuario; importe $2,100 MXN pagado. Zar adicional se conserva como alternativa histórica. Plaza Doradas 15–16 confirmado, $1,500 por pagar en hotel.
 - Cumpleaños el 17: priorizar celebración y traslados de día; actividad, hospedaje y tour de Loreto por resolver.
 - Compatibilidad entre salida de Oasis en Loreto y turno de Balandra el 19.
 
-No hay coordenadas exactas verificadas de hoteles, rutas viales calculadas ni tiempos de traslado confirmados.
+Hay referencias de hoteles y rutas viales/peatonales calculadas con OSM; no son tráfico en vivo ni tiempos de traslado garantizados.
 
 ## Datos recuperados del historial
 
@@ -79,4 +79,22 @@ Regla nocturna explícita: máximo 60 minutos por traslado, preferiblemente meno
 
 ## Cena propuesta del 16
 
-El itinerario compara tres opciones: Claros Fish Jr., Asadero Rancho Viejo (Márquez de León 228) y Bismarkcito. `dinnerOptions` conserva fuentes, consulta, precios pendientes o referencia histórica y rutas peatonales calculadas desde One y hasta el muelle. Son propuestas sin reserva ni gasto comprometido. Confirmar cocina y precios antes de salir; el estacionamiento del hotel sigue pendiente de autorización.
+El itinerario compara tres opciones: Claros Fish Jr., Piccolo Pomodoro y Dulce Romero. `dinnerOptions` conserva fuentes, consulta, precios pendientes o referencia histórica y rutas peatonales calculadas desde One y hasta el muelle. Son propuestas sin reserva ni gasto comprometido. Confirmar cocina y precios antes de salir; el permiso de dejar auto en One ya fue confirmado por el usuario; horario temprano, tarifa, equipaje y vigilancia pendientes.
+
+## Propuesta terrestre del 17 y tour del 18
+
+A petición del usuario, Bahía Concepción pasa del 18 al 17 y el tour de Loreto del 17 a la mañana del 18, aún sin operador ni cita. Se conservan las fechas anteriores en el historial. Noche adicional Oasis 17–18 propuesta, sin importe ni reserva; 18–19 pagado sigue intacto. `roadPlans` compara tres alternativas y conserva cronograma, combustible, regreso de día y fuentes. Salir One a las 07:00 tras desayuno sujeto a horario; El Requesón solo si pueden salir de Loreto antes de 13:30 y regresar desde la playa antes de 15:30. Todas las playas más Mulegé no se recomiendan ese día. Nivel inicial del tanque desconocido; estación urbana, Ciudad Constitución y Loreto son puntos de revisión/carga, no servicios confirmados.
+
+One16–17: reserva y permiso de dejar auto confirmados por el usuario el02dic; importe $2,100 MXN pagado. Solo falta reservar la noche17–18. Oasis17–18 sigue como propuesta para unir con18–19 pagado; confirmar continuidad de habitación y estacionamiento.
+
+Cena del16: terna activa Claros, Piccolo Pomodoro y Dulce Romero. Opciones anteriores conservadas con active:false, disponibles en JSON/historial. Menú oficial de Dulce Romero y horarios de cena verificados02dic; rangos de Piccolo son referencias de terceros. Ninguna cena reservada.
+
+## Revisión del circuito panorámico del17
+
+Salida a carretera máxima07:15, después de desayuno, check-out y combustible urbano. Hipótesis del usuario4h30 más20min en Constitución da llegada baseLoreto12:05 sin demoras. Terna recomendada Santispac10min, Coyote10 y Requesón30, condicionada a dejar equipaje y salir de Loreto antes12:30; regreso desde Requesón antes16:00. Seis playas y mirador se conservan como deseo, sin viabilidad validada: accesos y estacionar consumen tiempo y la proyección de regreso puede superar60min nocturnos. Cada propuesta anterior se conserva en decisiones.
+
+## Elegir juntos · galería
+
+Galería con cinco fotografías identificadas y licenciadas de Bahía Concepción, créditos en docs/IMAGE_CREDITS.md y metadatos en trip.json. Armenta queda sin foto verificada. Las fotos son históricas y no acreditan condiciones actuales. Se empaquetan localmente y se incluyen en la precaché PWA; necesitan una primera carga completa con conexión.
+
+Cada persona puede marcar favoritas, quizá o pasar, y copiar sus preferencias. Se guardan solo en el navegador; no se sincronizan entre dispositivos ni modifican reservas o itinerario. El proyecto prioriza la participación de ambas personas en el regalo de cumpleaños, sin publicar identidades.

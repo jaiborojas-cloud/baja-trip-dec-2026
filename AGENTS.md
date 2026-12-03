@@ -22,3 +22,10 @@ Este repositorio es la fuente oficial del viaje del 15 al 20 de diciembre de 202
 ## Siguiente sesión
 
 Revisar docs/DECISIONS.md para estado de validación. Obtener acceso al remoto, instalar dependencias si faltan, completar comprobación visual y confirmar cobertura de noches y traslados antes de editar el itinerario.
+
+## Sitio para compartir y decidir juntos
+
+- El viaje es un regalo de cumpleaños. El sitio debe dar visibilidad y oportunidad de elección a ambas personas, con lenguaje cálido y sin revelar nombres u otros datos personales en el bundle público.
+- En decisiones de destinos, hoteles, comidas y actividades, mantener tres opciones comparables cuando existan; incluir fotos reales identificadas si se encuentran, motivo, costo con fuente o pendiente, tiempo, accesos y restricciones. No imponer la recomendación como elección acordada.
+- Registrar autor, licencia, procedencia, fecha de consulta y antigüedad de cada fotografía; respetar créditos y licencias. No presentar fotos antiguas como estado actual ni usar imágenes de otra playa para completar una tarjeta. Si falta foto, indicar pendiente.
+- Facilitar marcar preferencias y compartirlas explícitamente. Las selecciones del navegador son locales, no sincronizadas y no modifican JSON, reservas ni decisiones oficiales. Incorporar al estado oficial solo lo que el usuario confirme.

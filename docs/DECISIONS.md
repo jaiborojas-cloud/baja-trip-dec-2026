@@ -214,3 +214,51 @@
 - Seis rutas OSM peatonales consultadas el 02 dic: One–Claros 696.4m/9.28min, Claros–muelle390.4m/5.21min; One–Rancho1271.4m/16.95min, Rancho–muelle1052.3m/14.03min; One–Bismark1579.5m/21.06min, Bismark–muelle673.5m/8.98min. Coordenadas de restaurantes del directorio son referencias, no seguridad verificada. UI muestra márgenes prudentes y fuentes.
 - Comparación visible en itinerario del 16 y datos separados en dinnerOptions con contrato TypeScript. Se aclara estacionamiento por autorizar, custodia, regreso a One o MANGLE y alternativa ante cansancio. Se corrige encabezado genérico de traslados que decía al muelle incluso para otros destinos.
 - Validación local: 18 pruebas aprobadas, TypeScript y build de producción correctos; precaché PWA generado. No se realizó nueva comprobación visual móvil ni navegación offline.
+
+## 2026-12-02 · Propuesta del17–18, desayuno y combustible
+
+- Usuario solicita BahíaConcepción del18 al17 y tourLoreto del17 a mañana18; fechas anteriores conservadas en notas e historial. No hay reserva real de tour modificada. NocheOasis17–18 añadida solo como propuesta; importe nuevo desconocido y18–19 pagado intacto.
+- Rutas OSRM consultadas02dic con referencias OSM: One–Oasis358148.1m/260.29min; Oasis–Requesón93089.2m/67.47min; regreso93097.1m/67.54min; Requesón–Coyote15684.5m/11.99min; Coyote–Oasis108559.4m/78.5min; Coyote–Santispac6326.1m/4.88min; Santispac–Mulegé21411.3m/16.81min; Mulegé–Oasis135955.5m/98.64min. No representan tráfico ni estado real de carretera.
+- Tres alternativas, recomendada soloRequesón con corteLoreto13:30/playa15:30; dosplayas solo adelantados yLoreto antes12:45; tranquila soloLoreto. Todas condicionadas a descansos/estacionamiento/comida/combustible. Ruta completa conMulegé unos631 km/7h40 teóricas, no recomendar todaslasparadas el17.
+- Desayuno incluido segúnOne oficial, horario06–10 soloTrip.com: confirmar06 eljueves17. One siguepropuesto. Salida hotel07:00 con combustible y acceso urbano hasta07:30; llegadaOasis12:15–13:00 segúnparadas.
+- Puesta solarLoreto17dic17:37 UTC−7 según sunrise-sunset.org/mx/loreto-baja-california-sur (calendario2026). La referencia Timeanddate @3998294 correspondía a otro punto: no usar como Loreto. Se usa solo referenciaLaPaz amanecer06:56 para salida; no asumirvisibilidad garantizada.
+- Combustible inicial desconocido, no afirmar tanque lleno. ÁlamoMéxico publica recargo al devolver menosgasolina. Revisarcontrato/tipo/nivel y preparar el15 lo necesario para no demorar tour16. Candidatas: ATIAllende1015 (horario contradictorio, verificarantes), LaTrojeES13791CiudadConstitución (referencia logística, sinaval, valoraciónúnica negativa), ECONopoloSalvatierraLoreto (directorioEdenred2024–25). Precio y disponibilidad desconocidos; desvíoLoreto porcalcular. No fingir autonomía ni costo del auto similar.
+- Oasisoficial anunciaestacionamiento y entrada15/salida11; no implica vigilancia ni permisoantesdeentrada. Confirmar estancia continua, custodia y muelle/hora deltour18 para calcular últimotramo.
+- Cambios preparados localmente. Validación: 20 pruebas aprobadas y build de producción correcto con precaché PWA. Revisión visual móvil/offline no realizada en esta actualización.
+
+## 2026-12-02 · One reservado y auto autorizado
+
+- Usuario confirma reservaOne16–17 y permiso para dejarauto. Estado pasa de propuesto a confirmado; importe y pago siguen desconocidos. Campo parkingDetails separa permiso de tarifa, hora temprana, vigilancia y equipaje no confirmados.
+- Queda solo17–18 sin reserva. Oasis17–18 recomendado para estancia continua con18–19, sin confirmar contratación ni costo adicional. Tres estrategias: estancia continua enOasis; otrohotel17–18 con custodia y transferencia18 acordadas; soloOasis18–19 con depósito temprano autorizado como respaldo. No se garantiza ninguna disponibilidad.
+- Se actualizan resumen, checklist y condiciones del plan16; MANGLE queda respaldo histórico. Totalesmonetarios intactos; registros con datos de importe/pago sin verificar pasan de3 a4 por incorporaciónOne.
+
+## 2026-12-02 · Importe de One
+
+- Usuario informa $2,100 MXN para One16–17; se registra una sola vez. Pago desconocido: no se suma a pagado ni a saldo explícito. Conocidos históricos $29,322.18; pagado $18,115.18; saldo explícito $3,700 sin cambios.
+
+## 2026-12-02 · Pago de One y comparación de cena solicitada
+
+- Usuario confirma One $2,100 pagado; no fecha de pago. Total bruto pagado $20,215.18, conocidos $29,322.18, saldo explícito $3,700.
+- Terna activa a petición del usuario: Claros, Piccolo Pomodoro, Dulce Romero. Se conservan Rancho Viejo y Bismarkcito con active:false; contrato opcional active en DinnerOption y filtro de presentación sin borrar registros.
+- Dulce Romero: sitio y PDF oficiales publican horario restaurante lunes-sábado08–22 y cena15–22, dirección Allende167, pasta160/202, hamburguesa pollo180 y pizzas238/290. Ejemplo2pastas160+2cafés40=$400, sin propina, sujeto a vigencia. Piccolo: perfil administrado en Tripadvisor publica Mutualismo310/Ocampo y miércoles08–22; RestaurantGuru rango200–400 por persona, referencia sin carta vigente. Fuentes en JSON.
+- Coordenadas de referencia ElCentinela: Piccolo24.159291,-110.318224; Dulce24.155848,-110.31908. Rutas peatonales consultadas02dic: One–Piccolo759.8m/10.13min; Piccolo–muelle277.7m/3.7min; One–Dulce764.5m/10.2min; Dulce–muelle778m/10.37min. Márgenes publicados; no certificación de iluminación o seguridad. Auto autorizado en One, custodia/vigilancia todavía pendientes.
+- Actualización local validada: 21 pruebas aprobadas y build correcto con precaché PWA. No se realizó nueva revisión visual móvil/offline.
+
+## 2026-12-02 · Circuito panorámico y límite07:15
+
+- Usuario propone máximo07:15 ya en carretera,4h30 conducción y20min de gasolina en Constitución. Se registra cálculo base12:05 llegadaLoreto, no garantía ni renuncia a descansos. Desayuno/check-out/cargaLaPaz antes del corte.
+- Se registran seis playas con prioridades y visitas10min salvoRequesón30:80min en playa, más maniobras, accesos, pagos y caminar. Recomendación3: Santispac,Coyote,Requesón, salidaLoreto12:30/Requesón16:00. Dosplayas como respaldo; seis+mirador proyectan18:15–18:45 y38–68min después de puesta17:37: no se acepta como plan viable por posible exceso delmáximo60. Mulegé pueblo no se añade.
+- Fuentes primarias: turismo.mulege.gob.mx/mulege.html enumera playas y servicios; referenciasEscondida26.745447,-111.896174 de documento públicoCRT, Burro26.73278,-111.907 de suplemento científicoCopernicus; Armenta26.624462,-111.8094098 deNominatimOSM. AccesoEscondida de terracería reportado porPOSTA, no verificado en fechas delviaje.
+- OSRM02dic: Oasis–mirador82694.2m/59.7min, mirador–Santispac31839m/22.48, Santispac–Escondida2998.5m/2.12, Escondida–Burro1828.3m/1.3, Burro–Coyote1499.3m/1.52, Coyote–Requesón15684.5m/12.05, Requesón–Armenta2765.9m/2.39, Armenta–Oasis90331.3m/65.15. Motor ajustaEscondida a camino564m lejos, no demuestra acceso completo ni distancia caminable exacta; reservar margen provisional y recortar si no se verifica.
+- Mirador de captura identificado por título y pluscodeH689+Q9Concepción. Coordenada aproximada26.56694,-111.78156 inferida al completar código cercaLoreto; no punto de aparcamiento verificado. Solo parar con espacio permitido fuera de carriles, si no omitir. No se publica imagen.
+- Tarifas y vigilancia de playas desconocidas, incluso para visitas10min; no asumir gratuidad ni custodia. Oasisextra17–18 y permiso temprano siguen pendientes. Alternativas previas conservadas en historial, sin reservas modificadas.
+
+## 2026-12-02 · Fotos y participación en el regalo
+
+- Usuario solicita fotos para facilitar elección compartida; finalidad del sitio como regalo de cumpleaños registrada en AGENTS sin nombres públicos.
+- Cinco miniaturas Commons verificadas visualmente: Requesón, Santispac, Coyote, Burro y Escondida. CC BY-SA2.0 con fuente/autor/licencia/año por tarjeta y docs/IMAGE_CREDITS.md. Se conserva marca de agua de originales. Armenta sin foto identificada permanece explícitamente pendiente. No usar imágenes de búsqueda sin licencia verificada.
+- Fotografías2007/2022 son referencia histórica, no estado actual. Archivos públicos propios de galería incluidos en precaché Workbox con patrónjpg.
+- Galería propone favoritas/quizá/pasar guardadas en localStorage y copia de resumen para compartir. Sin nombres, backend, sincronización ni modificación del itinerario oficial por pulsar.
+- Guía visual de Sites consultada, con destino GitHubPages establecido por usuario; no se crea Site ni otro proveedor.
+
+- Validación:22 pruebas aprobadas, TypeScript/build correctos; precaché12 entradas,1.66MiB incluyendo5fotos. Miniaturas inspeccionadas visualmente. Vista previaIAB hacia127.0.0.1:5173 volvió a fallar por timeout; interacción móvil y offline real no comprobadas. El servidor local sí inició.

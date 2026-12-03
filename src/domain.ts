@@ -16,3 +16,17 @@ export function totals(records:RecordItem[]) {
   };
 }
 export function onDay(r:RecordItem,day:string) { return r.status!=='cancelado' && (r.start===day || (r.end===day && (r.kind==='vuelo'||r.kind==='auto')) || (r.kind==='hotel' && r.start!==null && r.end!==null && day>=r.start && day<r.end)); }
+
+// Agrupación de presentación: los registros contables originales se conservan.
+export function itineraryRecords(records:RecordItem[], day:string):RecordItem[] {
+  const visible=records.filter(r=>onDay(r,day)&&r.status!=='descartado'&&!['zar-alternativa','mangle-parking'].includes(r.id));
+  const first=visible.find(r=>r.id==='volaris');
+  const second=visible.find(r=>r.id==='volaris-persona-2');
+  if (!first || !second || !first.flightLegs || JSON.stringify(first.flightLegs)!==JSON.stringify(second.flightLegs) || first.payment!==second.payment || first.status!==second.status) return visible;
+  return visible.filter(r=>r.id!==second.id).map(r=>r.id!==first.id?r:{...first,
+    title:'Vuelos Volaris · ambas personas',
+    amount:first.amount!==null&&second.amount!==null?first.amount+second.amount:null,
+    flightLegs:first.flightLegs?.filter(leg=>leg.date===day),
+    note:'Ambas personas viajan juntas. Importe conjunto de ida y vuelta: $10,814 MXN ($5,407 por persona), pagado. Horas locales de cada aeropuerto: Baja California Sur tiene una hora menos que Guanajuato. Números de vuelo por recuperar.'
+  });
+}

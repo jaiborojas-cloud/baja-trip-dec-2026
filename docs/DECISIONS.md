@@ -304,3 +304,15 @@
 - Se añade aviso de actualización PWA cuando haya serviceworker nuevo, para que futuras versiones puedan recargarse desde el sitio sin cerrar todas las pestañas. No altera preferencias locales. La primera actualización desde versiones anteriores puede requerir reabrir. Se limpian espacios de textos visibles sin tocar fechasISO ni URLs.
 
 - Validación:29pruebas aprobadas, TypeScript/build correctos y12entradas deprecachéPWA. Presupuesto sin cambio30199.18,pagado26499.18,saldo3700. Pruebas verifican vuelos iguales, archivo conservado, accionesactivas ygeometrías de10rutas. Revisión visual deldespliegue pendiente.
+
+## 2026-12-02 · Oasis confirmado y vuelos agrupados
+
+Usuario confirma hotel Oasis17–18: confirmado y pagado, pendiente resuelto y preparativo archivado. No se infiere misma habitación ni custodia. Itinerario agrupa ambos billetes y muestra solo el trayecto del día; contabilidad conserva dos pagos. Se oculta el bloque sin fecha cuando está vacío. Usuario solicita mantener estos cambios locales sin publicar.
+
+## 2026-12-02 · Orden del itinerario16
+
+Ruta principal por One; MANGLE solo referencia breve de respaldo. Zar adicional y sección sin fecha retirados de esta vista, sin borrar datos. Tour antes del regreso habitual17:30 en tarjeta propia; cena al final con prioridad Piccolo, Dulce, Claros y enlaces de búsqueda GoogleMaps (no carta verificada). Cambios locales sin publicación.
+
+## 2026-12-02 · Día17 cronológico y publicación autorizada
+
+Vista única del17 con once pasos breves, estanciaOasis17–19 en una tarjeta confirmada/pagada4321. Los dos registros contables siguen separados; cena propuesta no pagada. Rutas y alternativas plegadas. Eliminadas contradicciones antiguas de confirmación en notas vigentes. Usuario autoriza publicar correcciones acumuladas15–17.

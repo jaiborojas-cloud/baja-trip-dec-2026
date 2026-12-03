@@ -444,16 +444,16 @@
       "id": "oasis-extra-17",
       "title": "Hotel Oasis Loreto · 17–18",
       "kind": "hotel",
-      "status": "reservado",
+      "status": "confirmado",
       "payment": "pagado",
       "amount": 2320,
       "start": "2026-12-17",
       "end": "2026-12-18",
       "time": null,
       "place": "Loreto",
-      "note": "Oasis 17–18 dic 2026: habitación estándar vista al mar, dos adultos y una noche. Total$2,320 MXN, ya pagado según el usuario; saldo$0. El correo inicial decía pendiente de confirmación y aún falta confirmación final del hotel. La noche 18–19 por$2,001 pagados conserva su registro independiente. Solicitar vincular ambas noches, continuidad de habitación, estacionamientoSUV y guardaequipaje temprano. Antecedente de pago anterior conservado en el historial; no se publican captura ni identificadores personales.",
-      "source": "Captura previa y actualización del usuario ·02dic2026 · importe $2,320 pagado; fecha de pago no informada",
-      "confirmationPending": true,
+      "note": "Oasis 17–18 dic 2026: habitación estándar vista al mar, dos adultos y una noche. Confirmado por el hotel según el usuario; $2,320 MXN pagados, saldo $0. La noche 18–19 por $2,001 pagados conserva su registro independiente. La confirmación no acredita misma habitación, acceso temprano a equipaje ni condiciones del estacionamiento; consultar esos detalles logísticos. Antecedentes conservados en el historial.",
+      "source": "Usuario · 02 dic 2026 · confirmación del hotel y pago de $2,320",
+      "confirmationPending": false,
       "amountPaid": 2320,
       "balanceDue": 0
     },
@@ -468,7 +468,7 @@
       "end": null,
       "time": null,
       "place": "Restaurante del Carmen · Hotel Oasis, Loreto",
-      "note": "Oasis confirma restaurante y servicio a habitación; web publica atención hasta 22:00 y franja de comida/cena 13:00–22:00. Propuesta para regresar de las playas, cenar y descansar en hotel sin traslado en auto. Confirmar última orden y mesa para la noche 17; cena no incluida ni pagada por inferencia. Noche 17–18 de hotel sigue pendiente de reserva. No aplicar noche italiana de miércoles al jueves 17.",
+      "note": "Oasis confirma restaurante y servicio a habitación; web publica atención hasta 22:00 y franja de comida/cena 13:00–22:00. Propuesta para regresar de las playas, cenar y descansar en hotel sin traslado en auto. Confirmar última orden y mesa para la noche 17; cena no incluida ni pagada por inferencia. Hospedaje 17–18 confirmado y pagado; cena independiente. No aplicar noche italiana de miércoles al jueves 17.",
       "source": "https://hoteloasis.com/restaurante/ y carta oficial2026 · consulta02dic2026"
     }
   ],
@@ -731,7 +731,7 @@
     {
       "id": "oasis-extra",
       "title": "Obtener confirmación final de Oasis 17–18 y vincular ambas noches; pago ya resuelto",
-      "active": true,
+      "active": false,
       "category": "Reservas y pagos"
     },
     {
@@ -893,6 +893,21 @@
       "date": "2026-12-02",
       "title": "Vuelos conjuntos y limpieza de vistas actuales",
       "detail": "Usuario confirma mismos vuelos y horarios para ambas personas. Se incorporan flightLegs iguales con evidencia explícita; pagos individuales5407 conservados sin duplicar gasto. Se resuelve pendiente de horarios persona2. Preparativos agrupa solo acciones vigentes y archiva duplicados; resumen usa datos actuales y decisiones principales separadas de bitácora completa. Mapa añade hoteles/destinos verificados y10trazadosOSRM; se elimina línea recta. Balandra opcional identificada. No se borran antecedentes."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Oasis confirmado y vuelos unificados en itinerario",
+      "detail": "Usuario confirma recepción de confirmación hotelera Oasis17–18. Se actualiza a confirmado/pagado, se resuelve pendiente y archiva preparativo de confirmación. Se unifican visualmente vuelos compartidos sin alterar los dos registros contables. Se oculta sección vacía de registros sin fecha. Cambios locales: usuario pide no publicar todavía."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Día 16 en orden cronológico",
+      "detail": "Salida y One como ruta principal, después tour Baja Vice, regreso habitual17:30 en tarjeta propia y cena al final. MANGLE queda como referencia de respaldo sin desplegables ni tarjeta de reserva. Zar adicional y bloque sin fecha retirados del itinerario, conservados en historial. Prioridad cena: Piccolo Pomodoro, Dulce Romero, Claros Fish; enlaces Google Maps de búsqueda por nombre/dirección para consultar ficha y menús. Sin publicar por instrucción del usuario."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Itinerario del 17 simplificado",
+      "detail": "Línea de tiempo única: desayuno, salida máxima07:15, gasolina, Oasis, playas, regreso16 y cena. EstanciaOasis17–19 en una tarjeta confirmada/pagada por4321, sin unir registros contables ni dar cena por pagada. Horas propuestas identificadas; check-in exacto desconocido no equivale a fecha sin confirmar. Rutas, alternativas y combustible bajo consulta plegada. Usuario autoriza publicar todos los cambios acumulados."
     }
   ],
   "timeNotice": {
@@ -904,7 +919,7 @@
     {
       "date": "2026-12-17",
       "title": "Cumpleaños",
-      "note": "Prioridad para planear la celebración y el hospedaje del 17–18. Evitar traslados largos de noche y reservar tiempo para disfrutar el día. Lugar, cena, actividad y horario aún por decidir.",
+      "note": "Celebrar el cumpleaños con playas y descanso en Oasis, sin traslados largos de noche. Hospedaje confirmado y pagado; cena propuesta en el hotel.",
       "source": "Mensaje del usuario · 02 dic 2026 · sin nombres en datos públicos"
     }
   ],
@@ -1692,7 +1707,9 @@
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.318832,24.1584;-110.318436,24.161194?overview=false"
         }
       ],
-      "active": true
+      "active": true,
+      "priority": 3,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Claros%20Fish%20Jr.%20Nicol%C3%A1s%20Bravo%2033%2C%20esquina%20Mutualismo%20La%20Paz%20Baja%20California%20Sur"
     },
     {
       "id": "rancho",
@@ -1800,7 +1817,9 @@
           "planningMinutesMax": 8,
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.318224,24.159291;-110.318436,24.161194?overview=false"
         }
-      ]
+      ],
+      "priority": 1,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Piccolo%20Pomodoro%20Mutualismo%20310%2C%20esquina%20Melchor%20Ocampo%20La%20Paz%20Baja%20California%20Sur"
     },
     {
       "id": "dulce",
@@ -1836,7 +1855,9 @@
           "planningMinutesMax": 15,
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.31908,24.155848;-110.318436,24.161194?overview=false"
         }
-      ]
+      ],
+      "priority": 2,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dulce%20Romero%20Ignacio%20Allende%20167%2C%20Centro%20La%20Paz%20Baja%20California%20Sur"
     },
     {
       "id": "mi-loreto18",
@@ -1935,7 +1956,7 @@
       "departureTime": "07:00",
       "sunsetTime": "17:37",
       "sunsetSourceUrl": "https://sunrise-sunset.org/mx/loreto-baja-california-sur",
-      "note": "Horas locales BCS UTC−7. Objetivo salir a carretera a las 07:00; máximo 07:15, con check-out y combustible de La Paz resueltos antes. Usuario propone 4 h 30 de conducción a Loreto más 20 min exclusivamente de gasolina en Ciudad Constitución: llegada base 12:05 si salen 07:15, sin otras demoras. Es una hipótesis de planificación, no tiempo garantizado. OSRM directo One–Oasis da 4 h 20; cualquier descanso adicional se toma cuando haga falta y se recortan playas. Oasis17–18 solicitado, pendiente de confirmación: permiso de equipaje temprano y continuidad de estancia pendientes. No dejar equipaje en el auto durante las visitas como sustituto del resguardo.",
+      "note": "Horas locales BCS UTC−7. Objetivo salir a carretera a las 07:00; máximo 07:15, con check-out y combustible de La Paz resueltos antes. Usuario propone 4 h 30 de conducción a Loreto más 20 min exclusivamente de gasolina en Ciudad Constitución: llegada base 12:05 si salen 07:15, sin otras demoras. Es una hipótesis de planificación, no tiempo garantizado. OSRM directo One–Oasis da 4 h 20; cualquier descanso adicional se toma cuando haga falta y se recortan playas. Oasis17–18 confirmado y pagado: permiso de equipaje temprano y continuidad de habitación pendientes de consulta. No dejar equipaje en el auto durante las visitas como sustituto del resguardo.",
       "breakfastSourceUrl": "https://www.fiestamericanatravelty.com/one-hoteles/hoteles/one-la-paz/desayuno",
       "steps": [
         {
@@ -1984,7 +2005,7 @@
         },
         {
           "time": "17:15–17:25 · objetivo Oasis",
-          "description": "Check-in si faltaba, descanso y cumpleaños en Loreto. El 18 se conserva el tour matutino propuesto, sin hora ni operador confirmados."
+          "description": "Check-in si faltaba, descanso y cumpleaños en Loreto. Coronado18 previsto con Sea and Land Tours, todavía sin reserva ni cita confirmada."
         }
       ],
       "alternatives": [
@@ -2030,7 +2051,7 @@
           "checkedOn": "2026-12-02"
         }
       ],
-      "parkingNote": "Oasis17–18 solicitado por$2,320, pago pendiente y confirmación final pendiente del hotel;18–19 ya confirmado y pagado. Confirmar vinculación y misma habitación, acceso temprano a equipaje, cupoSUV, vigilancia y responsabilidad del estacionamiento. Para el tour18 aún falta cita/muelle definitivo.",
+      "parkingNote": "Oasis 17–18 confirmado por el hotel y pagado por $2,320; 18–19 también confirmado y pagado. Confirmar vinculación y misma habitación, acceso temprano a equipaje, cupoSUV, vigilancia y responsabilidad del estacionamiento. Para el tour18 aún falta cita/muelle definitivo.",
       "latestDepartureTime": "07:15",
       "beachOptions": [
         {
@@ -2189,14 +2210,14 @@
     {
       "id": "oasis-confirmation",
       "title": "Confirmación de Oasis 17–18",
-      "status": "pendiente",
+      "status": "resuelto",
       "amount": null,
       "startedOn": null,
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Oasis 17–18 por $2,320 ya pagado según el usuario. Falta confirmación final del hotel y vincular ambas noches, misma habitación, equipaje y estacionamiento.",
-      "source": "Captura del usuario ·02dic2026"
+      "note": "Confirmación del hotel recibida según el usuario; estancia 17–18 pagada por $2,320.",
+      "source": "Usuario · 02 dic 2026 · confirmación del hotel"
     },
     {
       "id": "coronado-booking",
@@ -2298,7 +2319,7 @@
     },
     {
       "title": "Cinco noches previstas",
-      "detail": "Plaza Doradas 15–16, One 16–17, Oasis 17–19 y Palmita 19–20. Oasis 17–18 ya está pagado y queda pendiente la confirmación final del hotel; no falta iniciar esa reserva."
+      "detail": "Plaza Doradas 15–16, One 16–17, Oasis 17–19 y Palmita 19–20. Oasis 17–18 está confirmado por el hotel y pagado."
     },
     {
       "title": "Las reservas que faltan",
@@ -2334,7 +2355,7 @@
       "date": "2026-12-17",
       "title": "Cumpleaños y playas",
       "detail": "Desayuno · carretera máximo 07:15 · playas por elegir · Oasis pagado",
-      "badge": "Confirmación Oasis pendiente"
+      "badge": "Oasis confirmado y pagado"
     },
     {
       "date": "2026-12-18",
@@ -2353,6 +2374,63 @@
       "title": "Regreso juntos",
       "detail": "Álamo 15:00 · ambos SJD 17:58 → BJX 20:34 · horas locales",
       "badge": "Vuelos pagados"
+    }
+  ],
+  "day17Timeline": [
+    {
+      "time": "06:00–06:35 · propuesto",
+      "title": "Desayuno en One",
+      "detail": "Aprovechar el desayuno y salir con maletas listas. Confirmar con recepción que el servicio esté disponible a esa hora."
+    },
+    {
+      "time": "06:35–07:00 · propuesto",
+      "title": "Check-out y combustible",
+      "detail": "Resolver equipaje y gasolina en La Paz antes de salir a carretera; puede adelantarse la carga al 16."
+    },
+    {
+      "time": "07:15 · salida máxima",
+      "title": "La Paz → Loreto",
+      "detail": "Objetivo salir 07:00. Plan base: 4 h 30 de conducción más 20 min de combustible en Ciudad Constitución. Tráfico y descansos adicionales pueden reducir las playas."
+    },
+    {
+      "time": "En ruta · 20 min previstos",
+      "title": "Gasolina en Ciudad Constitución",
+      "detail": "Parada de combustible; La Troje es candidata, con horario y suministro por comprobar. Tomar descansos adicionales cuando hagan falta."
+    },
+    {
+      "time": "12:05 · llegada estimada",
+      "title": "Hotel Oasis · estancia 17–19",
+      "detail": "Confirmado y pagado: 17–18 $2,320 + 18–19 $2,001 = $4,321 MXN. Dejar equipaje antes de las playas solo con autorización; confirmar misma habitación y estacionamiento. Esta hora es llegada prevista, no check-in confirmado."
+    },
+    {
+      "time": "12:30 · corte para tres playas",
+      "title": "Salir hacia Bahía Concepción",
+      "detail": "Solo si equipaje y combustible están resueltos. Llevar comida preparada y reservar tiempo para comer. Si hay retraso, reducir el circuito; Mulegé pueblo queda fuera del plan principal."
+    },
+    {
+      "time": "14:15 aprox.",
+      "title": "Santispac · 10 min",
+      "detail": "Primera parada propuesta. Sumar 5–10 min para acceso y estacionar. Mirador en ruta solo si hay un apartadero permitido y margen."
+    },
+    {
+      "time": "14:45 aprox.",
+      "title": "El Coyote · 10 min",
+      "detail": "Fotos y pies en el agua; sumar 5–10 min para acceso y estacionar."
+    },
+    {
+      "time": "15:15 aprox.",
+      "title": "El Requesón · 30 min",
+      "detail": "Parada principal para disfrutar la playa. Sumar 5–10 min de acceso. No se programa cruzar al islote; depende de marea y condiciones."
+    },
+    {
+      "time": "16:00 · salida límite",
+      "title": "Regreso directo a Oasis",
+      "detail": "Planear 75–85 min de traslado; llegada objetivo 17:15–17:25, antes de la puesta solar de referencia 17:37. Recortar paradas si se pierde margen."
+    },
+    {
+      "time": "Después del regreso · sin hora reservada",
+      "title": "Cumpleaños, cena y descanso",
+      "detail": "Propuesta: cenar en el restaurante del Carmen de Oasis, sin otro traslado en auto. Horario publicado de cena hasta 22:00; confirmar última orden y mesa. La cena no está incluida ni pagada con el hospedaje."
     }
   ]
 }

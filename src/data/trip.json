@@ -979,6 +979,11 @@
       "date": "2026-12-02",
       "title": "Totales visibles y pendientes reconciliados",
       "detail": "Se muestran encabezados comunes con principal44213.18 yconopcional48813.18 enResumen/Presupuesto/Decisiones/domingo. Cálculo compartido desde reservas+estimaciones evita divergencias. Pendientes reales reconciliados:Zar,Coronados,Mirador,regresoBJX,pagos3700,condicioneshoteles,logísticaauto yeleccióndomingo. Oasisconfirmado yvuelosresueltos no reabiertos. Presupuesto parcial, gastos sinimportes siguen listados."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Cuánto falta desembolsar",
+      "detail": "Presupuesto destaca17714sinopcional y22314contourdomingo. Diferencia desglosada:3700reservasporpagar +14014gastosprevistos +4600opcional. Grupos14014:Coronadosparque3420,gasolina3600,comidas5000,parking894,casetas1100. Cálculosderivadosderegis­tro­syestimaciones, sinpagosnuevos. Se reemplaza etiquetaambigua saldo real por Reservas por pagar."
     }
   ],
   "timeNotice": {
@@ -3108,6 +3113,42 @@
       "detail": "Elegir una galería o tienda que esté abierta y terminar con café. Prever20–30min; apertura dominical y gasto por confirmar. No esperar aperturas tardías si consumen el margen del aeropuerto.",
       "url": "https://turismo.lapaz.gob.mx/delegacion/todos-santos/atractivos",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Galerias+Centro+Todos+Santos"
+    }
+  ],
+  "budgetGroups": [
+    {
+      "title": "Coronados para dos + parque",
+      "estimateIds": [
+        "coronado-estimate",
+        "coronado-park-estimate"
+      ]
+    },
+    {
+      "title": "Gasolina de ambos autos",
+      "estimateIds": [
+        "fuel-estimate",
+        "virtus-fuel"
+      ]
+    },
+    {
+      "title": "El Mirador + cena La Paz + comidas Oasis",
+      "estimateIds": [
+        "mirador-meal",
+        "lapaz-meal",
+        "oasis-meal"
+      ]
+    },
+    {
+      "title": "Estacionamiento BJX",
+      "estimateIds": [
+        "bjx-parking"
+      ]
+    },
+    {
+      "title": "Casetas",
+      "estimateIds": [
+        "tolls-estimate"
+      ]
     }
   ]
 }

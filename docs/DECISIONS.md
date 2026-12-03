@@ -348,3 +348,7 @@ SIC museoHistoriaRegional sáb/dom08–15, tarifa/aperturaespecífica20porconfir
 ## 2026-12-02 · Totales destacados y pendientes consistentes
 
 Usuario no ve48813.18. Se destacan ambos escenarios enResumen,Presupuesto,Decisiones ydomingo con funcióncompartida budgetProjection. Pendientes reconciliados sinreabrir Oasis/vuelos resueltos; checklist actualizado con domingo,regresoBJX,logísticaOasis ypresupuesto faltante. README agregaestadoactual diferenciandohistorias.
+
+## 2026-12-02 · Desembolso restante claro
+
+EncabezadoPresupuesto:17714faltantesbase/22314conopcional. Tabla3700reservas pendientes +14014previsiones y4600opcional. Desglosegrupo14014derivadodesdeIDsdeestimaciones (sin importesduplicados). EtiquetaReservas porpagar sustituyeSaldo real. Pagado26499.18yproyecciones sin cambios; otrosgastosdesconocidos siguen explícitos.

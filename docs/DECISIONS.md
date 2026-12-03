@@ -320,3 +320,7 @@ Vista única del17 con once pasos breves, estanciaOasis17–19 en una tarjeta co
 ## 2026-12-02 · Día18 y oferta oficial Coronados
 
 Página oficial revisada: cronograma09–14:30 orientativo,1600porpersona y parque110 publicado aparte; tarifa final por confirmar. Incluye picnic/bebidas/equipo/neopreno en invierno. Reserva/pago siguen desconocidos. Vista cronológica breve, traslado peatonal con margen, regreso y descanso; solo Zopilote activo para cena por instrucción explícita (excepción a terna). Enlaces oficial y GoogleMaps. Otras cenas archivadas.
+
+## 2026-12-02 · Estimaciones presupuestarias
+
+TourCoronados3200 + parque220 referencia porconfirmar y gasolina3000 de provisión, separados de pagos/saldos reales. Gasolina1400km (tramos medidos más provisión de tramos locales/aeropuerto no medidos),25/L usuario,13km/Lbase y12–15 supuesto. Consumo no homologado ni garantizado: Hyundai advierte diferencia entre laboratorio y uso real; vehículo Creta o similar aún no entregado. No se asume tanque lleno ni tipo de combustible real. Proyección parcial36619.18, sin comidas/peajes.

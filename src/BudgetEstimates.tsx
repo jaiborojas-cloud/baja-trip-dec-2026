@@ -1,0 +1,7 @@
+import type { TripData } from './model';
+const money=(n:number)=>new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN'}).format(n);
+export function BudgetEstimates({trip,reservedTotal}:{trip:TripData;reservedTotal:number}) {
+  const estimated=trip.budgetEstimates.reduce((sum,item)=>sum+item.amount,0);
+  const fuel=trip.fuelEstimate;
+  return <section className="panel"><h2>Proyección parcial del viaje</h2><p><strong>{money(reservedTotal+estimated)}</strong> · reservas vigentes + gastos estimados.</p><p>No es un saldo por pagar. Aún faltan comidas, peajes, propinas y otros consumos.</p><h3>Por reservar o consumir · {money(estimated)}</h3>{trip.budgetEstimates.map(item=><article className="expense-row" key={item.id}><div><h3>{item.title}</h3><p>{item.note}</p><a href={item.sourceUrl} target="_blank" rel="noreferrer">Fuente de referencia · 02 dic 2026</a></div><strong>{money(item.amount)}</strong></article>)}<details className="tour-details"><summary>Cómo se calculó la gasolina</summary><p>{fuel.note}</p><p>{fuel.distanceKm.toLocaleString('es-MX')} km ÷ {fuel.baseKmPerLiter} km/L = {(fuel.distanceKm/fuel.baseKmPerLiter).toFixed(1)} L × {money(fuel.pricePerLiter)} = {money(fuel.distanceKm/fuel.baseKmPerLiter*fuel.pricePerLiter)}. Reserva redondeada: {money(fuel.reserveAmount)}.</p><p>Hyundai publica rendimientos de laboratorio que pueden variar en uso real; los 12–15 km/L aquí utilizados son un supuesto propio para presupuestar.</p></details></section>;
+}

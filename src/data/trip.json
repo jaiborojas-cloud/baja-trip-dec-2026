@@ -913,6 +913,11 @@
       "date": "2026-12-02",
       "title": "Coronados18 y cena Zopilote",
       "detail": "Página oficial consultada02dic:1600porpersona, alimentos/bebidas/equipo y neopreno invierno; salida09/regreso13:30–14:30 orientativos. Parque110 publicado porpersona separado, vigencia por confirmar. No se confirma reserva/pago. Día18 en secuencia cronológica, Oasis pagado, regreso propio y paseo flexible. Usuario pide conservar solo Zopilote como opción de cena; MiLoreto/Oasis archivados active:false. Se añade GoogleMaps y enlace oficial restaurante."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Presupuesto estimado de tour y gasolina",
+      "detail": "Se agregan estimaciones separadas de reservas: Coronados3200 para2, parque220 publicado porconfirmar y gasolinareserva3000. Gasolina:1400km de planificación (base calculada1244.05km más provisión no medida), Magna25/L aportado porusuario, base13km/L/rango12–15 supuestos, costo base2692.31/rango2333.33–2916.67. No cambia pagado26499.18 ni saldo confirmado3700. Proyección parcial36619.18, sin comidas/peajes/otros gastos."
     }
   ],
   "timeNotice": {
@@ -2485,5 +2490,54 @@
       "title": "Cena en Zopilote Brewing",
       "detail": "Única alternativa de cena mostrada. Desde Oasis: 1.34 km, reservar 22–27 min a pie por trayecto. Consultar carta y apertura; elegir taxi si el cansancio o las condiciones del regreso lo aconsejan."
     }
-  ]
+  ],
+  "budgetEstimates": [
+    {
+      "id": "coronado-estimate",
+      "title": "Coronados · dos personas",
+      "amount": 3200,
+      "note": "Oferta pública $1,600 por persona. Por reservar; no es pago ni saldo confirmado.",
+      "sourceUrl": "https://www.toursloreto.com/es/isla-coronados/",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "coronado-park-estimate",
+      "title": "Acceso al parque · dos personas",
+      "amount": 220,
+      "note": "Referencia publicada de $110 por persona, separada del tour. Vigencia y cobro para diciembre por confirmar; no sumarlo otra vez si la cotización final lo incluye.",
+      "sourceUrl": "https://www.toursloreto.com/es/isla-coronados/",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "fuel-estimate",
+      "title": "Gasolina · reserva de planificación",
+      "amount": 3000,
+      "note": "Reserva redondeada, sin pago registrado. Escenario de 1,400 km a $25/L: aproximadamente $2,692 con 13 km/L; rango $2,333–$2,917 usando 15–12 km/L. No se suma el cálculo base además de esta reserva.",
+      "sourceUrl": "https://www.hyundai.com.mx/modelos/creta-2026/especificaciones",
+      "checkedOn": "2026-12-02"
+    }
+  ],
+  "fuelEstimate": {
+    "distanceKm": 1400,
+    "mappedDistanceKm": 1244.05,
+    "routeIds": [
+      "plaza-one-drive",
+      "road17-one-oasis",
+      "beach17-oasis-mirador",
+      "beach17-mirador-santispac",
+      "road17-coyote-santispac",
+      "beach17-coyote-requeson",
+      "road17-requeson-oasis",
+      "sat19-oasis-todos",
+      "sat19-todos-palmita",
+      "sat19-palmita-mirador",
+      "sat19-mirador-palmita"
+    ],
+    "pricePerLiter": 25,
+    "baseKmPerLiter": 13,
+    "minKmPerLiter": 12,
+    "maxKmPerLiter": 15,
+    "reserveAmount": 3000,
+    "note": "Kilometraje presupuestado, no ruta completa medida: el recorrido principal calculado suma aproximadamente 1244 km; se completa hasta 1,400 km como provisión para aeropuerto–hotel del15, Palmita–SJD del20, accesos y movimientos locales todavía sin medir. Balandra opcional y cambios de circuito requieren recalcular. Consumo 12–15 km/L y base13 son supuestos prudentes de planificación para Creta o similar, no rendimiento homologado ni garantizado. Precio Magna$25/L indicado por el usuario, no cotización en estaciones. Revisar combustible requerido por el vehículo entregado. Se presupuesta reponer lo consumido, sin asumir tanque inicial lleno, garantía ni cargos de abastecimiento."
+  }
 }

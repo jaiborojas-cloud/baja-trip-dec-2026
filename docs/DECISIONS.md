@@ -352,3 +352,7 @@ Usuario no ve48813.18. Se destacan ambos escenarios enResumen,Presupuesto,Decisi
 ## 2026-12-02 · Desembolso restante claro
 
 EncabezadoPresupuesto:17714faltantesbase/22314conopcional. Tabla3700reservas pendientes +14014previsiones y4600opcional. Desglosegrupo14014derivadodesdeIDsdeestimaciones (sin importesduplicados). EtiquetaReservas porpagar sustituyeSaldo real. Pagado26499.18yproyecciones sin cambios; otrosgastosdesconocidos siguen explícitos.
+
+## 2026-12-03 · Navegación móvil y lenguaje
+
+Resumen: tarjetas accionables yPreparativos nombrados igual al menú, diferentes dePendientesdelviaje. GrupoÁlamoBJXarchivado por duplicado; acciones concretas conservadas. Botónarriba ybarra inferior móvil, safeareaSafari,menúscroll yobjetivos44px. GoogleMaps como búsqueda de nombre/lugar público en hoteles/restaurantes, sinIDs inventados. Sin cambios financieros. VerificaciónSafari física sujeta a disponibilidad de dispositivo.

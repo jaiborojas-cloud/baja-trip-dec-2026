@@ -132,7 +132,8 @@
       "time": null,
       "place": "La Paz",
       "note": "El usuario informa cancelación de la estancia 15–16 dic el 2 dic 2026. Pago previo $1,443 MXN conservado; reembolso, penalidad y plazo sin confirmar. No se considera hospedaje vigente. La propuesta independiente del 16–17 no se cancela ni confirma con este mensaje. Seguimiento de reembolso: usuario indica plazo 7 días hábiles desde 02 dic 2026. Fecha de seguimiento 11 dic contando desde el día siguiente y excluyendo sábados/domingo; no se afirma abono recibido.",
-      "source": "Mensajes del usuario · 02 dic 2026 · pago previo y cancelación reportada"
+      "source": "Mensajes del usuario · 02 dic 2026 · pago previo y cancelación reportada",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Zar%20La%20Paz%20Baja%20California%20Sur"
     },
     {
       "id": "oasis",
@@ -146,7 +147,8 @@
       "time": null,
       "place": "Loreto",
       "note": "Importe actualizado por el usuario a $2,001 MXN y pago confirmado. Importe previo reportado: $1,860 MXN, conservado en el historial. Fechas 18–19 dic sin cambios; horarios de entrada/salida y fecha de pago no informados.",
-      "source": "Mensaje del usuario · 02 dic 2026 · corrección de importe y confirmación de pago"
+      "source": "Mensaje del usuario · 02 dic 2026 · corrección de importe y confirmación de pago",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur"
     },
     {
       "id": "palmitas",
@@ -161,7 +163,8 @@
       "place": "El Pescadero, BCS",
       "note": "Antes registrado como Hotel Palmitas. Dirección visible en la captura: km 62 Las Huertas, El Pescadero, BCS, 23300 México. Total pagado el 1 dic 2026. Fechas 19–20 dic: año contextualizado en el viaje de diciembre de 2026. Horarios de entrada/salida y condiciones aún sin recuperar. Sin coordenadas exactas verificadas.",
       "source": "Captura de la reserva compartida por el usuario · 02 dic 2026 · imagen no publicada",
-      "paidOn": "2026-12-01"
+      "paidOn": "2026-12-01",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Proyecto%20Palmita%20El%20Pescadero%20Baja%20California%20Sur"
     },
     {
       "id": "balandra",
@@ -270,7 +273,8 @@
       "time": null,
       "place": "La Paz",
       "note": "Alternativa en evaluación; no es una reservación confirmada. Actualización 02 dic: el usuario ahora prevé One para esa noche. Se conserva esta alternativa histórica sin interpretarla como reserva.",
-      "source": "Brief del usuario · 02 dic 2026"
+      "source": "Brief del usuario · 02 dic 2026",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Zar%20La%20Paz%20Baja%20California%20Sur"
     },
     {
       "id": "guerrero",
@@ -326,7 +330,8 @@
       "time": null,
       "place": "El Mirador Ocean View Restaurant · Todos Santos",
       "note": "Usuario desea atardecer el sábado 19 y planea reservar el 03 dic 2026. No hay reserva, hora ni precio contratados. Sugerencia pedir mesa 16:30 con vista al mar; puesta solar 17:38 en Todos Santos el 19 dic. OficialGuaycura abre 13:00–21:00; OpenTable anuncia estacionamiento 40 autos, sin vigilancia confirmada. Precio de referencia más$500 por persona, no cotización final; confirmar carta, mesa normal frente a experiencias especiales, cupoSUV y acceso. Regreso aPalmita 20–30 min planeados con referencia del mapa oficial del hotel; prever ruta y estacionamiento de noche, sin exceder 60 min nocturnos.",
-      "source": "Usuario ·02dic2026 · intención de reservar; https://www.guaycura.com/restaurantes/el-mirador-restaurante y calendario solarTodosSantos"
+      "source": "Usuario ·02dic2026 · intención de reservar; https://www.guaycura.com/restaurantes/el-mirador-restaurante y calendario solarTodosSantos",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Mirador%20Ocean%20View%20Restaurant%20Todos%20Santos"
     },
     {
       "id": "jorobada",
@@ -403,7 +408,8 @@
           "Alberca",
           "Servicio de limpieza"
         ]
-      }
+      },
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Boutique%20Plaza%20Doradas%20San%20Jose%20del%20Cabo"
     },
     {
       "id": "one-lapaz",
@@ -425,7 +431,8 @@
         "fee": null,
         "luggageStorageConfirmed": null,
         "securityConfirmed": null
-      }
+      },
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=One%20La%20Paz%20Baja%20California%20Sur"
     },
     {
       "id": "mangle-parking",
@@ -456,7 +463,8 @@
       "source": "Usuario · 02 dic 2026 · confirmación del hotel y pago de $2,320",
       "confirmationPending": false,
       "amountPaid": 2320,
-      "balanceDue": 0
+      "balanceDue": 0,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur"
     },
     {
       "id": "oasis-dinner17",
@@ -470,7 +478,8 @@
       "time": null,
       "place": "Restaurante del Carmen · Hotel Oasis, Loreto",
       "note": "Oasis confirma restaurante y servicio a habitación; web publica atención hasta 22:00 y franja de comida/cena 13:00–22:00. Propuesta para regresar de las playas, cenar y descansar en hotel sin traslado en auto. Confirmar última orden y mesa para la noche 17; cena no incluida ni pagada por inferencia. Hospedaje 17–18 confirmado y pagado; cena independiente. No aplicar noche italiana de miércoles al jueves 17.",
-      "source": "https://hoteloasis.com/restaurante/ y carta oficial2026 · consulta02dic2026"
+      "source": "https://hoteloasis.com/restaurante/ y carta oficial2026 · consulta02dic2026",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante%20del%20Carmen%20Hotel%20Oasis%20Loreto"
     }
   ],
   "places": [
@@ -984,6 +993,11 @@
       "date": "2026-12-02",
       "title": "Cuánto falta desembolsar",
       "detail": "Presupuesto destaca17714sinopcional y22314contourdomingo. Diferencia desglosada:3700reservasporpagar +14014gastosprevistos +4600opcional. Grupos14014:Coronadosparque3420,gasolina3600,comidas5000,parking894,casetas1100. Cálculosderivadosderegis­tro­syestimaciones, sinpagosnuevos. Se reemplaza etiquetaambigua saldo real por Reservas por pagar."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Navegación móvil y ubicaciones",
+      "detail": "TarjetasResumen abren sección relacionada; Antesdesalir pasa aPreparativos, conteos identifican accioneslocales. Se archiva agrupadorduplicado logísticaÁlamoBJX sin dartrámitesporhechos. Botónvolverarriba,navegacióninferiormóvil,safeareaSafari,menúdesplazable yobjetivostáctiles44px. GoogleMapsdehoteles/restaurantes mediantebúsquedas públicas pornombre/lugar, no fichas exactas inventadas. Presupuesto sin cambios."
     }
   ],
   "timeNotice": {
@@ -1837,7 +1851,8 @@
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.322697,24.154256;-110.318436,24.161194?overview=false"
         }
       ],
-      "active": false
+      "active": false,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Asadero%20Rancho%20Viejo%20General%20Manuel%20M%C3%A1rquez%20de%20Le%C3%B3n%20228%20Baja%20California%20Sur"
     },
     {
       "id": "bismark",
@@ -1873,7 +1888,8 @@
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-110.313697,24.164922;-110.318436,24.161194?overview=false"
         }
       ],
-      "active": false
+      "active": false,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bismarkcito%20Paseo%20%C3%81lvaro%20Obreg%C3%B3n%2C%20entre%20Constituci%C3%B3n%20e%20Hidalgo%20Baja%20California%20Sur"
     },
     {
       "id": "piccolo",
@@ -1985,7 +2001,8 @@
           "planningMinutesMax": 30,
           "sourceUrl": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/-111.343626,26.009896;-111.3391741,26.0061295?overview=false"
         }
-      ]
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mi%20Loreto%20Andador%20Juan%20Mar%C3%ADa%20de%20Salvatierra%2050%2C%20Centro%20Baja%20California%20Sur"
     },
     {
       "id": "zopilote18",
@@ -2039,7 +2056,8 @@
       "sourceUrl": "https://hoteloasis.com/restaurante/",
       "menuUrl": "https://hoteloasis.com/wp-content/uploads/2026/09/comida_y_cena__esp_2026.pdf",
       "checkedOn": "2026-12-02",
-      "routes": []
+      "routes": [],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante%20del%20Carmen%20%C2%B7%20Oasis%20Dentro%20de%20Hotel%20Oasis%2C%20extremo%20sur%20del%20malec%C3%B3n%20Baja%20California%20Sur"
     }
   ],
   "roadPlans": [
@@ -2387,14 +2405,14 @@
     {
       "id": "car-logistics",
       "title": "Completar logística de Álamo y BJX",
-      "status": "pendiente",
+      "status": "resuelto",
       "amount": null,
       "startedOn": "2026-12-02",
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Pre check-in, garantía, combustible, tolerancia de recogida15dic y traslado al mostrador/terminal. Revisar casetas y tarifas finales de estacionamiento.",
-      "source": "Reconciliación del historial del usuario · 02 dic 2026"
+      "note": "Retirado del panel por ser una agrupación duplicada. Las acciones concretas de Álamo, combustible y BJX se mantienen en Preparativos; no implica trámites realizados.",
+      "source": "Solicitud de claridad y limpieza del usuario · 03 dic 2026"
     },
     {
       "id": "sunday-choice",

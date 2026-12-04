@@ -1115,6 +1115,11 @@
       "date": "2026-12-04",
       "title": "Itinerario compacto y avisos manuales",
       "detail": "Usuario confirma prueba de aviso funcionó y autoriza itinerario compacto/lista configuraciónmanual. Hora,actividad,Maps ysaldo visibles; logística yfuentes en desplegables; detallescompletos preservados. Siete avisospropuestos15minantesdesalidas con equivalenciasBCS/centro, sin crearalarmas. Urgente perteneceaRecordatoriosiOS26.2+,noCalendario ni prioridadalta; usuario activa yprueba. No cambianreservas,pagos ni total."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Mis avisos personales en el navegador",
+      "detail": "Usuario acepta guardar avisos desdeitinerario yreunirlosenMisavisos. Estado localporconfigurar/configuradosegúnmarca manual; no crea alarmas ni se sincroniza. Catálogo14:7citascon1hantes y7salidaspropuestascon15minantes. Se permiteguardarsalidaycita aunque coincidaaviso; no duplicamismoID. Cambiosdehora/zona/título invalidanmarca configurada. Quitarweb no elimina iPhone. Sin cambiosreservas/pagos/presupuesto."
     }
   ],
   "timeNotice": {

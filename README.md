@@ -124,3 +124,5 @@ Proyección parcial principal **$44,213.18 MXN**; con tour opcional domingo **$4
 Diseño móvil actualizado03dic: paleta turquesa/azul mar/arena/coral, foto licenciada deElRequesón enportada ycrédito visible. Menúinferior, botónArriba ysafeareas iOS conservados. AlternativaHampton seconsulta enResumen ydomingo20 con enlacesGoogleMaps/Hilton.
 
 Coronados18dic confirmado con Sea and Land para dos: total$3,200, anticipo$320 pagado04dic, saldo$2,880. Cita/muelle/regreso pendientes; oferta09:00 es orientativa. Estimación3200 archivada para no duplicar reserva; parque220 provisional. Proyección principal44213.18sin cambios.
+
+Actualización04dic: usuario confirma citaCoronados18a09:00 enmarina juntoa restauranteBajaMar (horaBCS). SalidaOasis08:15propuesta; rutaúltimotramo/desayuno/resguardo yregreso porconfirmar.

@@ -2,7 +2,7 @@
   "title": "Baja California Sur",
   "start": "2026-12-15",
   "end": "2026-12-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "currency": "MXN",
   "records": [
     {
@@ -131,9 +131,15 @@
       "end": "2026-12-16",
       "time": null,
       "place": "La Paz",
-      "note": "El usuario informa cancelación de la estancia 15–16 dic el 2 dic 2026. Pago previo $1,443 MXN conservado; reembolso, penalidad y plazo sin confirmar. No se considera hospedaje vigente. La propuesta independiente del 16–17 no se cancela ni confirma con este mensaje. Seguimiento de reembolso: usuario indica plazo 7 días hábiles desde 02 dic 2026. Fecha de seguimiento 11 dic contando desde el día siguiente y excluyendo sábados/domingo; no se afirma abono recibido.",
-      "source": "Mensajes del usuario · 02 dic 2026 · pago previo y cancelación reportada",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Zar%20La%20Paz%20Baja%20California%20Sur"
+      "note": "Estancia 15–16 cancelada el 2 dic. Pago histórico $1,443 conservado. El usuario confirma el 4 dic que recibió el reembolso; fecha exacta e importe del abono no detallados. Seguimiento de siete días hábiles cerrado. Excluido del presupuesto vigente desde su cancelación; no restar otra vez.",
+      "source": "Usuario · cancelación 02 dic y reembolso recibido reportado 04 dic 2026",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Zar%20La%20Paz%20Baja%20California%20Sur",
+      "refund": {
+        "status": "recibido",
+        "receivedOn": null,
+        "reportedOn": "2026-12-04",
+        "source": "Usuario confirma reembolso recibido; fecha exacta del abono no informada."
+      }
     },
     {
       "id": "oasis",
@@ -245,7 +251,7 @@
     },
     {
       "id": "loreto-tour",
-      "title": "Isla Coronado · Sea and Land Tours (por reservar)",
+      "title": "Isla Coronados · operador por elegir",
       "kind": "tour",
       "status": "propuesto",
       "payment": "desconocido",
@@ -254,8 +260,8 @@
       "end": null,
       "time": null,
       "place": "Loreto",
-      "note": "El usuario elige Isla Coronado con Loreto Sea and Land Tours para la mañana del 18 y planea reservar el 03 dic 2026; todavía no reservado. Fecha anterior propuesta: 17 dic, trasladada al 18. Web toursloreto.com publica salida orientativa 09:00 desde marina y regreso 13:30–14:30, con alimentos/bebidas/equipo; no son horarios ni inclusiones de una reserva confirmada. Cotizar paquete, impuesto/acceso al parque, neopreno, comida, cita y muelle exactos. No confundir con otras empresas o dominios de nombre parecido. Traslado de referencia Oasis–marina 912.7 m/12.17 min calculados, prever 20–25 min más 10 de acceso; no fijar salida de hotel hasta tener cita.",
-      "source": "Usuario y página oficial toursloreto.com/es/isla-coronados/ · consulta 02 dic 2026",
+      "note": "Propuesta para la mañana del 18; sin reserva, pago ni horario confirmado. El 4 dic el usuario informa falta de respuesta de Sea and Land y desconfianza: queda en evaluación, no como operador elegido. Oferta anterior conservada solo como referencia histórica; sus horarios e inclusiones no se trasladan a otras empresas. Confirmar cotización para dos, parque, neopreno, condiciones meteorológicas y reembolso antes de pagar. La ruta Oasis–marina es provisional hasta conocer el encuentro real. Fecha anterior propuesta: 17 dic, trasladada al 18.",
+      "source": "Usuario · 04 dic 2026; oferta histórica Sea and Land consultada 02 dic",
       "publicOffer": {
         "operator": "Loreto Sea and Land Tours",
         "plannedBookingOn": "2026-12-03",
@@ -264,7 +270,7 @@
         "referenceDepartureTime": "09:00",
         "referenceReturnWindow": "13:30–14:30",
         "referencePricePerPerson": 1600,
-        "note": "Referencia pública: $1,600 por persona ($3,200 para dos), sin reserva. Incluye alimentos, bebidas y equipo de snorkel, con neopreno en invierno/primavera. Propinas y alcohol no incluidos. La web separa acceso al parque de $110 por persona: confirmar vigencia y total final antes de pagar."
+        "note": "Referencia histórica de Sea and Land, no cotización vigente de otro operador. $3,200 para dos + $220 de parque por verificar. Operador en evaluación por falta de respuesta reportada por el usuario. No hay reserva ni pago."
       }
     },
     {
@@ -652,7 +658,7 @@
       "lng": -111.2735184,
       "category": "Actividad",
       "statusLabel": "Tour18 por reservar",
-      "description": "Referencia OSM de isla. Sea and Land Tours elegido; cita y muelle por confirmar. No es una ruta de carretera.",
+      "description": "Referencia aproximada de la isla Coronados; operador por elegir, sin reserva ni cita. El encuentro se confirmará antes de calcular el traslado final.",
       "sourceUrl": "https://www.openstreetmap.org/"
     }
   ],
@@ -725,9 +731,9 @@
     },
     {
       "id": "zar-refund",
-      "title": "Verificar reembolso Zar$1,443; seguimiento 11 dic",
-      "active": true,
-      "category": "Reservas y pagos"
+      "title": "Reembolso Zar recibido; seguimiento cerrado",
+      "active": false,
+      "category": "Archivo"
     },
     {
       "id": "plaza-doradas-payment",
@@ -779,7 +785,7 @@
     },
     {
       "id": "loreto-tour18",
-      "title": "Reservar Coronado 18 y confirmar cita, muelle, precio total e inclusiones",
+      "title": "Elegir otro operador para Coronados 18; confirmar precio, cita, equipo y clima antes de pagar",
       "active": true,
       "category": "Reservas y pagos"
     },
@@ -1045,6 +1051,16 @@
       "date": "2026-12-03",
       "title": "Aqua Splash y bitácora costera cálida",
       "detail": "Usuario elige Aqua Splash PANTONE14-4812. Anuncio oficialPantone01dic2026 verificado enbúsqueda. Aplicación web usa#86CED1 como aproximación visual sRGB, no equivalenciacertificadaimpresión. Paleta aqua,crema,coral,oliva y tintaoscura. Portadafotográfica estilo postal, jerarquía tipográfica cálida ytarjetas accionables diferenciadas; heroantesavisoelección. PWAicon/theme-color alineados; iOSsafeareas,navegación yestados permanecen. Datos,pagos yreservas sin cambios."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Zar reembolsado y nuevo operador para Coronados",
+      "detail": "Usuario confirma reembolso Zar recibido; se cierra pendiente y elimina alerta del11dic. Pago histórico conservado y presupuesto vigente sin doble descuento. Fecha exacta del abono no informada. Sea and Land no responde según usuario y queda en evaluación; Coronados18 sigue sin reservar/pagar. Se comparan tres alternativas desde sitios oficiales, sin asumir disponibilidad ni seguridad verificada. Oferta y plan previos conservados en historial."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Antecedente archivado · oferta y seguimiento previos",
+      "detail": "Estado anterior a la actualización del usuario: El usuario elige Isla Coronado con Loreto Sea and Land Tours para la mañana del 18 y planea reservar el 03 dic 2026; todavía no reservado. Fecha anterior propuesta: 17 dic, trasladada al 18. Web toursloreto.com publica salida orientativa 09:00 desde marina y regreso 13:30–14:30, con alimentos/bebidas/equipo; no son horarios ni inclusiones de una reserva confirmada. Cotizar paquete, impuesto/acceso al parque, neopreno, comida, cita y muelle exactos. No confundir con otras empresas o dominios de nombre parecido. Traslado de referencia Oasis–marina 912.7 m/12.17 min calculados, prever 20–25 min más 10 de acceso; no fijar salida de hotel hasta tener cita. Seguimiento Zar anterior: Cancelado 15–16 dic. Comprobar abono; si no aparece, contactar al hotel. No se descuenta ni se da por recibido. Alerta en la app prevista 11 dic 09:00, hora del centro."
     }
   ],
   "timeNotice": {
@@ -2165,7 +2181,7 @@
         },
         {
           "time": "17:15–17:25 · objetivo Oasis",
-          "description": "Check-in si faltaba, descanso y cumpleaños en Loreto. Coronado18 previsto con Sea and Land Tours, todavía sin reserva ni cita confirmada."
+          "description": "Check-in si faltaba, descanso y cumpleaños en Loreto. Coronados18 propuesto; operador por elegir, sin reserva ni cita confirmada."
         }
       ],
       "alternatives": [
@@ -2364,15 +2380,15 @@
   "pendingTasks": [
     {
       "id": "zar-refund",
-      "title": "Verificar reembolso de Zar",
-      "status": "pendiente",
+      "title": "Reembolso de Zar recibido",
+      "status": "resuelto",
       "amount": 1443,
       "startedOn": "2026-12-02",
       "periodDays": 7,
       "dueOn": "2026-12-11",
       "calculationNote": "Fecha calculada desde el día siguiente, excluyendo sábados y domingos; confirmar cómputo del hotel.",
-      "note": "Cancelado 15–16 dic. Comprobar abono; si no aparece, contactar al hotel. No se descuenta ni se da por recibido. Alerta en la app prevista 11 dic 09:00, hora del centro.",
-      "source": "Usuario ·02dic2026 · plazo desde hoy y días hábiles"
+      "note": "Usuario confirma recepción el 4 dic. Seguimiento cerrado y recordatorio del 11 dic eliminado. Fecha exacta del abono no informada.",
+      "source": "Usuario · 04 dic 2026"
     },
     {
       "id": "oasis-confirmation",
@@ -2388,15 +2404,15 @@
     },
     {
       "id": "coronado-booking",
-      "title": "Reservar Coronado",
+      "title": "Elegir operador y reservar Coronados · 18 dic",
       "status": "pendiente",
       "amount": null,
       "startedOn": null,
       "periodDays": null,
-      "dueOn": "2026-12-03",
+      "dueOn": null,
       "calculationNote": null,
-      "note": "18 dic con Sea and Land Tours. Referencia$3,200 por dos más$220parque por verificar. Sin reserva/pago; confirmar cita, muelle e inclusiones.",
-      "source": "Usuario ·02dic2026"
+      "note": "Sea and Land no responde según el usuario; operador en evaluación, sin reserva ni pago. Comparar Wild Loreto, Baja Mía y Sea Kayak Baja. Confirmar disponibilidad, total para dos, parque, cita, muelle, neopreno y cancelación por clima.",
+      "source": "Usuario y sitios oficiales de alternativas · 04 dic 2026"
     },
     {
       "id": "flight-other",
@@ -2550,7 +2566,7 @@
     },
     {
       "title": "Las reservas que faltan",
-      "detail": "Coronados18 con Sea and Land Tours sigue por reservar. El Mirador ya reservado para19dic16:30; presupuesto para ambos$2,500, pago/anticipo no informados."
+      "detail": "Coronados18: elegir operador y reservar; Sea and Land no responde y está en evaluación. El Mirador reservado19dic16:30; bolsa$2,500, pago/anticipo no informados."
     },
     {
       "title": "Playas del cumpleaños por elegir",
@@ -2562,7 +2578,7 @@
     },
     {
       "title": "Presupuesto principal y opción del domingo",
-      "detail": "Proyección parcial principal $44,213.18; con tour opcional de Los Cabos $48,813.18. Pagado en reservas $26,499.18; saldo real $3,700. No incluyen todavía todos los gastos señalados en Presupuesto. Reembolso Zar$1,443 pendiente de seguimiento11dic; máximo60min de manejo nocturno, preferir menos30."
+      "detail": "Proyección parcial principal $44,213.18; con tour opcional de Los Cabos $48,813.18. Pagado en reservas $26,499.18; saldo real $3,700. No incluyen todavía todos los gastos señalados en Presupuesto. Reembolso Zar recibido según el usuario; seguimiento cerrado; máximo60min de manejo nocturno, preferir menos30."
     },
     {
       "title": "Domingo20 y regreso a Aguascalientes",
@@ -2676,29 +2692,19 @@
       "detail": "Referencia: 913 m; reservar 20–25 min a pie más 10 min de acceso. Fijar salida del hotel cuando el operador confirme la cita y el muelle exactos; no requiere conducir."
     },
     {
-      "time": "09:00 · referencia del operador",
-      "title": "Isla Coronados · Sea and Land Tours",
-      "detail": "Por reservar para el 18; sin pago ni horario confirmado. Precio publicado $1,600 por persona ($3,200 para dos), con acceso al parque separado. Confirmar total y condiciones."
+      "time": "Mañana · horario por confirmar",
+      "title": "Isla Coronados · elegir operador",
+      "detail": "Sin reserva ni pago. Sea and Land queda en evaluación por falta de respuesta. Comparar las tres alternativas; fijar desayuno, salida de Oasis, cita y regreso solo con confirmación escrita."
     },
     {
-      "time": "09:00–09:30 · orientativo",
-      "title": "Fauna alrededor de la isla",
-      "detail": "Recorrido por colonias de lobos marinos y aves; avistamientos y actividades sujetos a condiciones."
+      "time": "Durante el tour · programa por confirmar",
+      "title": "Isla, playa y snorkel",
+      "detail": "Recorrido, equipo, alimentos y actividades dependen del operador elegido y del clima. No dar por incluidas las condiciones de la oferta anterior."
     },
     {
-      "time": "09:30–11:00 · orientativo",
-      "title": "Snorkel",
-      "detail": "Exploración alrededor de la isla. Equipo incluido; el operador anuncia neopreno en invierno y primavera."
-    },
-    {
-      "time": "11:00–13:30 · orientativo",
-      "title": "Playa y picnic",
-      "detail": "Playa, almuerzo y tiempo para explorar o hacer snorkel. Alimentos y bebidas incluidos en la oferta pública; avisar restricciones alimentarias al reservar."
-    },
-    {
-      "time": "13:30–14:30 · regreso de referencia",
-      "title": "Regreso a Loreto",
-      "detail": "Franja estimada del operador, ajustable por clima y operación. Volver a Oasis: reservar 20–25 min caminando desde la marina, sujeto al punto real de desembarque."
+      "time": "Regreso · hora por confirmar",
+      "title": "Volver a Oasis y descansar",
+      "detail": "Desde la marina reservar 20–25 min caminando si ese es el desembarque confirmado. Acordar resguardo del auto y equipaje con Oasis; no se necesita conducir si salida y regreso son en la marina."
     },
     {
       "time": "Después del regreso · flexible",
@@ -2716,7 +2722,7 @@
       "id": "coronado-estimate",
       "title": "Coronados · dos personas",
       "amount": 3200,
-      "note": "Oferta pública $1,600 por persona. Por reservar; no es pago ni saldo confirmado.",
+      "note": "Provisión histórica $3,200 para dos; operador por elegir. No es cotización de las alternativas ni deuda. Recalcular al recibir precio final.",
       "sourceUrl": "https://www.toursloreto.com/es/isla-coronados/",
       "checkedOn": "2026-12-02"
     },
@@ -2724,7 +2730,7 @@
       "id": "coronado-park-estimate",
       "title": "Acceso al parque · dos personas",
       "amount": 220,
-      "note": "Referencia publicada de $110 por persona, separada del tour. Vigencia y cobro para diciembre por confirmar; no sumarlo otra vez si la cotización final lo incluye.",
+      "note": "Provisión histórica $220 por verificar. Puede estar incluida con otro operador: no duplicarla al actualizar la cotización.",
       "sourceUrl": "https://www.toursloreto.com/es/isla-coronados/",
       "checkedOn": "2026-12-02"
     },
@@ -3235,5 +3241,28 @@
     "sourceUrl": "https://www.hilton.com/es/hotels/bjxsghx-hampton-silao-aeropuerto-bajio/",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hampton+Inn+by+Hilton+Silao+Aeropuerto+Bajio",
     "checkedOn": "2026-12-03"
-  }
+  },
+  "coronadoOptions": [
+    {
+      "name": "Wild Loreto · primera consulta sugerida",
+      "reason": "Recorrido publicado de cuatro horas, equipo de snorkel, almuerzo ligero y bebidas; encaja como primera consulta para conservar la tarde libre. Disponibilidad del 18 y hora exacta pendientes.",
+      "price": "Publica $95 por adulto ($190 para dos); moneda, impuestos y parque por confirmar antes de convertir a MXN. No sustituye aún la provisión del presupuesto.",
+      "logistics": "Punto de encuentro pendiente: distancia y tiempo desde Oasis sin calcular hasta tener dirección. Confirmar salida matutina, regreso, neopreno y política por cierre de puerto.",
+      "url": "https://www.wildloreto.com/ocean-tours/coronado-island-adventure/"
+    },
+    {
+      "name": "Baja Mía Suites & Tours · alternativa",
+      "reason": "Publica snorkel, comida, bebidas, sillas y sombra. Pide presentarse en su oficina 15 minutos antes; horario y disponibilidad del 18 pendientes.",
+      "price": "Total para dos y acceso al parque: por cotizar.",
+      "logistics": "Oficina Baja Mía indicada por el operador; confirmar dirección y embarque antes de calcular recorrido desde Oasis. No asumir salida desde la marina habitual.",
+      "url": "https://loretotour.com/es/tour/coronados-island-tour/"
+    },
+    {
+      "name": "Sea Kayak Baja · alternativa con kayak",
+      "reason": "Experiencia publicada de seis horas con panga, kayak o paddleboard, guía, snorkel, comida y permisos del parque. Interesante si quieren remar; mayor precio. Salida del 18 pendiente.",
+      "price": "Publica USD $345 por persona para dos participantes: USD $690 para ambos. Si se forma grupo de 3–5, publica USD $315 por persona. Confirmar tarifa final y cargos.",
+      "logistics": "Encuentro publicado en estatua de ballena azul de la marina. Oasis–marina: referencia 913 m, planear 20–25 min a pie +10 min de acceso; validar punto exacto y cita. Auto y equipaje en Oasis sujetos a acuerdo.",
+      "url": "https://www.seakayakbajamexico.com/kayak-trips/coronados-island-day-tour/"
+    }
+  ]
 }

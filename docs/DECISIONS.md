@@ -372,3 +372,7 @@ HamptonInnSilao–AeropuertoBajío propuesto20–21 a peticiónusuario. No reser
 ## 2026-12-03 · Aqua Splash
 
 Usuario eligePANTONE14-4812AquaSplash. Referencia oficialhttps://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash anuncia01dic2026. #86CED1 se usa como aproximación visual web, no equivalenciaimpresa certificada. Tinta#173F46paracontraste,crema/coralpara calidez. Hero estilo postal con fotoexistente/atribución,tarjetas aqua/arena, barraPWA/icon consistentes. Se conservan datos,botones44px,safeareas ypreferenciamovimientoreducido.
+
+## 2026-12-04 · Reembolso cerrado y Coronados por elegir
+
+Usuario confirma reembolso de Zar recibido; fecha e importe exactos del abono no detallados. Pago histórico1443 y cancelación conservados; pendiente resuelto y recordatorio11dic eliminado. Presupuesto vigente ya excluíaZar: sin doble descuento. Sea and Land no responde según usuario; sin reserva ni pago, queda en evaluación. Itinerario18 deja de usar su horario como plan vigente. Tres alternativas con fuentes oficiales y precios publicados claramente condicionados; cita, disponibilidad18, parque, equipo, políticas y tramos exactos siguen pendientes. Provisión3420 se conserva como referencia histórica, no como cotización de otras empresas.

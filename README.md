@@ -33,7 +33,7 @@ Los datos desconocidos son `null`. `status` admite confirmado, reservado, pendie
 
 Resumen con importes conocidos, itinerario seleccionable por día, registros sin fecha, mapa con puntos aproximados y enlace a OpenStreetMap, filtros de reservas, presupuesto parcial, checklist local y exportación del JSON público. Las alertas proceden de contradicciones reportadas; no son un motor de navegación o tiempos de carretera. La ilustración de portada es decorativa; la galería fotográfica queda pendiente.
 
-Presupuesto vigente de reservas reales: **$30,199.18 MXN**. Pagado: **$26,499.18 MXN**. Saldo explícito: **$3,700 MXN** (Baja Vice $2,200 y Plaza Doradas $1,500). Oasis17–18 está confirmado por el hotel y pagado. Zar cancelado conserva $1,443 pagados en historial y su reembolso se sigue en Pendientes, sin asumir abono. Los vuelos de ambas personas por $5,407 cada una están pagados e incluidos; viajan juntas con los mismos horarios. Solo faltan números de vuelo y check-in. Las propuestas no forman parte del presupuesto vigente. No existe un presupuesto objetivo total informado.
+Presupuesto vigente de reservas reales: **$30,199.18 MXN**. Pagado: **$26,499.18 MXN**. Saldo explícito: **$3,700 MXN** (Baja Vice $2,200 y Plaza Doradas $1,500). Oasis17–18 está confirmado por el hotel y pagado. Zar cancelado conserva $1,443 pagados en historial y el usuario confirmó el 4 dic el reembolso recibido: seguimiento cerrado, sin descontarlo otra vez del presupuesto vigente. Los vuelos de ambas personas por $5,407 cada una están pagados e incluidos; viajan juntas con los mismos horarios. Solo faltan números de vuelo y check-in. Las propuestas no forman parte del presupuesto vigente. No existe un presupuesto objetivo total informado.
 
 ## Offline y privacidad
 

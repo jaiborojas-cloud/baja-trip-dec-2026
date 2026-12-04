@@ -408,3 +408,5 @@ Validación publicada04dic:40tests ybuildcorrectos; GitHubPagesfbfc44f desplegad
 ## 2026-12-04 · Itinerario compacto y avisos manuales
 
 Autorizado porusuario. Timeline17/18/19/20 conservaordenexistente,15/16derivanagenda convuelos/renta; hoteldenoche yregresotour visibles. Logística,fuentes yopciones previas permanecenen detallescompletos, sinborrar datos. Hoycompacta detallelargodepróximoevento. ManualAlerts enHoy/Preparativos deriva6salidasnavigationPlans+salidaMirador16:00declosingDays; alarma15minantes claramentepropuesta, no reserva. Fechas2026 ydosrepresentacionesdelmismoinstanteBCS/centro; copiarlista nocreaalarmas. RecordatoriosUrgenteiOS26.2+ requieredecisión/permiso/pruebadelusuario. Reporteusuario:pruebaavisofuncionó,no afirmarsonidourgente. Presupuesto yreservas sin cambios.
+
+Validación:41tests ybuildcorrectos. Versión2988a18 publicada yrevisadaa390×844:18cita09:00/saldo2880/regresoaprox14, detallesdesplegablesyopcionesOrlando/WineCellarpreservadas. Lista7horarios10:45centro,06:10/07:00/08:00/07:00/15:45/11:45BCS ybotóncopiarexitoso. Sin crearalarmasni comprobarurgenteenSafari/iPhonefísico. Introacortadaparaevitarocuparpantallaconavisos.

@@ -386,3 +386,7 @@ Actualización04dic: usuario confirma citaCoronados18a09:00 enmarina juntoa rest
 ## 2026-12-04 · Regreso Coronados
 
 Usuario informa regreso aproximado14:00BCS para18dic. Se actualiza returnTime con nota de estimación, itinerario, resumen, pendientes y preparativos. Caminata20–25min más desembarque hastaOasis, llegada14:30–14:45 condicionada. Sin cambios financieros.
+
+## 2026-12-04 · Parque Coronados260
+
+Usuario informa130por persona,260ambos,compra ahí mismo pendiente,no incluidos. Sustituye referencia220 (+40). Sin cambio reservas/pagos/saldos; principal44253.18,opcional48853.18,estimaciones10854,falta17434/22034. BrazaletesBalandra19son independientes y no se alteran.

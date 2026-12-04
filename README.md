@@ -126,3 +126,5 @@ Diseño móvil actualizado03dic: paleta turquesa/azul mar/arena/coral, foto lice
 Coronados18dic confirmado con Sea and Land para dos: total$3,200, anticipo$320 pagado04dic, saldo$2,880. Cita/muelle/regreso pendientes; oferta09:00 es orientativa. Estimación3200 archivada para no duplicar reserva; parque220 provisional. Proyección principal44213.18sin cambios.
 
 Actualización04dic: usuario confirma citaCoronados18a09:00 enmarina juntoa restauranteBajaMar (horaBCS). SalidaOasis08:15propuesta; rutaúltimotramo/desayuno/resguardo yregreso porconfirmar.
+
+ParqueCoronados: usuario informa04dic$130por persona,$260ambos,compra ahí mismo pendiente y aparte del tour. Proyección actual principal$44,253.18;con opcional$48,853.18.

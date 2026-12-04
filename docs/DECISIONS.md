@@ -382,3 +382,7 @@ Usuario confirma reembolso de Zar recibido; fecha e importe exactos del abono no
 Captura confirma18dic,dos personas,total3200,anticipo320,saldo2880. Reserva confirmada/pago parcial; no publicar identificador ni captura. Hora/muelle/regreso sin confirmar. Registro previo y estimación preservados en historial,3200 salen de estimaciones para no duplicar; parque220 provisional. Reservas33399.18,pagado26819.18,saldo6580; principal44213.18/opcional48813.18sin cambio. Se cierra reservar y abre logística; alternativas plegadas como archivo.
 
 Actualización04dic: usuario confirma citaCoronados18a09:00 enmarina juntoa restauranteBajaMar (horaBCS). SalidaOasis08:15propuesta; rutaúltimotramo/desayuno/resguardo yregreso porconfirmar.
+
+## 2026-12-04 · Regreso Coronados
+
+Usuario informa regreso aproximado14:00BCS para18dic. Se actualiza returnTime con nota de estimación, itinerario, resumen, pendientes y preparativos. Caminata20–25min más desembarque hastaOasis, llegada14:30–14:45 condicionada. Sin cambios financieros.

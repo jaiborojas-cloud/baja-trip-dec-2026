@@ -260,8 +260,8 @@
       "end": null,
       "time": "09:00",
       "place": "Loreto",
-      "note": "Reserva confirmada para dos personas el viernes18dic2026. Cita09:00 hora local BCS en marina de Loreto, al costado del restaurante Baja Mar, según usuario. Total$3,200, anticipo$320 pagado04dic y saldo$2,880. Regreso por confirmar;13:30–14:30 solo referencia pública. Confirmar parque, neopreno y condiciones por clima. Fecha anterior propuesta: 17 dic, trasladada al 18.",
-      "source": "Captura y cita aportadas por el usuario ·04dic2026; sin identificadores privados",
+      "note": "Reserva confirmada para dos personas el viernes18dic2026. Cita09:00 hora local BCS en marina de Loreto, al costado del restaurante Baja Mar, según usuario. Total$3,200, anticipo$320 pagado04dic y saldo$2,880. Regreso aproximado14:00 según usuario, sujeto al clima y operación; no garantizado. Confirmar parque, neopreno y condiciones por clima. Fecha anterior propuesta: 17 dic, trasladada al 18.",
+      "source": "Captura, cita y regreso aproximado aportados por el usuario ·04dic2026; sin identificadores privados",
       "publicOffer": {
         "operator": "Loreto Sea and Land Tours",
         "plannedBookingOn": "2026-12-03",
@@ -270,7 +270,7 @@
         "referenceDepartureTime": "09:00",
         "referenceReturnWindow": "13:30–14:30",
         "referencePricePerPerson": 1600,
-        "note": "Oferta pública orientativa: equipo, alimentos y bebidas; neopreno en invierno/primavera. Cita confirmada por usuario:09:00, marina al costado del restaurante Baja Mar. Confirmar inclusiones y regreso. Parque publicado $110 por persona, vigencia y cobro separados por verificar. Reserva total$3,200, anticipo$320 y saldo$2,880 confirmados por captura; el usuario aporta posteriormente la cita09:00."
+        "note": "Oferta pública orientativa: equipo, alimentos y bebidas; neopreno en invierno/primavera. Cita confirmada por usuario:09:00, marina al costado del restaurante Baja Mar. Regreso aproximado14:00 aportado por el usuario; no garantizado. Confirmar inclusiones. Parque publicado $110 por persona, vigencia y cobro separados por verificar. Reserva total$3,200, anticipo$320 y saldo$2,880 confirmados por captura; el usuario aporta posteriormente la cita09:00."
       },
       "amountPaid": 320,
       "balanceDue": 2880,
@@ -278,7 +278,8 @@
       "confirmationPending": false,
       "meetingTime": "09:00",
       "meetingPoint": "Marina de Loreto, al costado del restaurante Baja Mar",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante+Baja+Mar+Marina+Loreto"
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante+Baja+Mar+Marina+Loreto",
+      "returnTime": "14:00"
     },
     {
       "id": "zar-alternativa",
@@ -792,7 +793,7 @@
     },
     {
       "id": "loreto-tour18",
-      "title": "Coronados18: cita09:00 marina junto a Baja Mar; preparar saldo$2,880 y confirmar regreso, parque y neopreno",
+      "title": "Coronados18: cita09:00 marina junto a Baja Mar; preparar saldo$2,880 y regreso aprox14:00; confirmar parque y neopreno",
       "active": true,
       "category": "Reservas y pagos"
     },
@@ -1078,6 +1079,11 @@
       "date": "2026-12-04",
       "title": "Cita Coronados09:00 junto a Baja Mar",
       "detail": "Usuario confirma09:00 en marina de Loreto, costado del restaurante Baja Mar. Salida08:15 de Oasis propuesta con ruta genérica a marina913m/20–25min+10acceso y llegada objetivo08:50; tramo exacto hasta restaurante sin cálculo verificado. Confirmar desayuno temprano/resguardo y acceso final. Regreso pendiente. Sin cambios financieros."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Regreso aproximado de Coronados14:00",
+      "detail": "Usuario informa regreso aproximado14:00 del18dic, horaBCS. Sustituye pendiente de hora de regreso; no se presenta como garantía. Planear caminata20–25min y margen de desembarque hastaOasis, llegada orientativa14:30–14:45 condicionada. Sin cambios financieros."
     }
   ],
   "timeNotice": {
@@ -2517,15 +2523,15 @@
     },
     {
       "id": "coronado-logistics",
-      "title": "Coronados · confirmar regreso e inclusiones",
+      "title": "Coronados · confirmar inclusiones y resguardo",
       "status": "pendiente",
       "amount": null,
       "startedOn": "2026-12-04",
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Cita09:00 en marina al costado de restaurante Baja Mar, confirmada por usuario. Falta regreso, parque, neopreno y política por clima. Acordar auto y equipaje con Oasis. Salida08:15 del hotel propuesta; ruta final hasta restaurante por verificar.",
-      "source": "Captura del usuario sin horario · 04 dic 2026"
+      "note": "Cita09:00 en marina al costado de restaurante Baja Mar, confirmada por usuario. Regreso aproximado14:00 según usuario. Falta parque, neopreno y política por clima. Acordar auto y equipaje con Oasis. Salida08:15 del hotel propuesta; ruta final hasta restaurante por verificar.",
+      "source": "Usuario ·04dic2026"
     }
   ],
   "localPlans": [
@@ -2595,7 +2601,7 @@
     },
     {
       "title": "Tours y restaurante reservados",
-      "detail": "Coronados18 confirmado con Sea and Land: total$3,200, pagado$320, saldo$2,880. Cita09:00 en marina junto al restaurante Baja Mar; regreso pendiente. Mirador19dic16:30 reservado; bolsa$2,500, pago no informado."
+      "detail": "Coronados18 confirmado con Sea and Land: total$3,200, pagado$320, saldo$2,880. Cita09:00 en marina junto al restaurante Baja Mar; regreso aproximado14:00 según usuario. Mirador19dic16:30 reservado; bolsa$2,500, pago no informado."
     },
     {
       "title": "Playas del cumpleaños por elegir",
@@ -2636,7 +2642,7 @@
     {
       "date": "2026-12-18",
       "title": "Coronado y Loreto",
-      "detail": "Desayuno Oasis incluido · salida propuesta08:15 · cita09:00 marina junto a Baja Mar · Coronados confirmado, anticipo$320 · Zopilote opcional",
+      "detail": "Desayuno Oasis incluido · salida propuesta08:15 · cita09:00 marina junto a Baja Mar · regreso aprox14:00 · Coronados confirmado, anticipo$320 · Zopilote opcional",
       "badge": "Tour confirmado"
     },
     {
@@ -2723,7 +2729,7 @@
     {
       "time": "09:00 · cita confirmada por usuario",
       "title": "Isla Coronados · Sea and Land Tours",
-      "detail": "Marina de Loreto, al costado del restaurante Baja Mar. Dos personas; total$3,200, anticipo$320 pagado y saldo$2,880. Hora local BCS (UTC−7). Confirmar regreso, parque e inclusiones."
+      "detail": "Marina de Loreto, al costado del restaurante Baja Mar. Dos personas; total$3,200, anticipo$320 pagado y saldo$2,880. Hora local BCS (UTC−7). Regreso aproximado14:00 según usuario. Confirmar parque e inclusiones."
     },
     {
       "time": "Durante el tour · programa por confirmar",
@@ -2731,9 +2737,9 @@
       "detail": "Programa público de referencia: recorrido, snorkel, playa y picnic. Confirmar inclusiones, neopreno y condiciones con Sea and Land; actividades sujetas al clima."
     },
     {
-      "time": "Regreso · hora por confirmar",
+      "time": "14:00 aprox · regreso del tour",
       "title": "Volver a Oasis y descansar",
-      "detail": "Desde la marina reservar 20–25 min caminando si ese es el desembarque confirmado. Acordar resguardo del auto y equipaje con Oasis; no se necesita conducir si salida y regreso son en la marina."
+      "detail": "Hora local BCS; estimación aportada por el usuario, sujeta al clima y operación. Desde la marina reservar20–25min caminando más margen de desembarque; llegada orientativa a Oasis14:30–14:45 si el regreso es puntual. Verificar desembarque exacto. Auto y equipaje bajo condiciones acordadas con Oasis."
     },
     {
       "time": "Después del regreso · flexible",

@@ -1100,6 +1100,11 @@
       "date": "2026-12-04",
       "title": "Tres opciones tarde18 con costos y Maps",
       "detail": "Usuario solicita opciones de vinos/playa, enlaces e impacto en resumen/itinerario/presupuesto. WineCellar cartaoficial295tabla+2copas150=595sinpropina/taxi, no cenacompleta. PlayaNopolóacceso/ruta/estacionamientopendientes. CentroZopilote conserva rutapeatonalcalculada. No se suman alternativas ni se inventa bolsa; todas fuera del total hasta elección. Preferencia local no sincronizada ni modifica reservas. TermalesSanCosme fuera del plan de tarde. Antecedente de itinerario: [{\"time\": \"Después del regreso · flexible\", \"title\": \"Descanso y paseo por Loreto\", \"detail\": \"Descansar en Oasis y, si apetece, caminar por misión, plaza y malecón. Oasis → misión: prever 25–30 min a pie por trayecto. El museo cierra a las 15:00 según la referencia consultada; no contar con visitarlo después del tour.\"}, {\"time\": \"18:00–19:00 · propuesta\", \"title\": \"Cena en Zopilote Brewing\", \"detail\": \"Única alternativa de cena mostrada. Desde Oasis: 1.34 km, reservar 22–27 min a pie por trayecto. Consultar carta y apertura; elegir taxi si el cansancio o las condiciones del regreso lo aconsejan.\"}]"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Opciones breves de comida del18",
+      "detail": "Usuario solicita publicar Orlando’s, MiLoreto y delCarmenOasis con GoogleMaps. Trespropuestas sinreservas ni pagos: Orlando’s referencia440dos conrefrescos deZonaTuristica,MiLoreto totalpendiente y rutaexistente1.54km25–30min, Oasis sintraslado/bolsaexistente. Elegir comida o cena segúnpicnic, no sumartodas ni duplicarbolsa. Fuentes consultadas04dic: https://www.zonaturistica.com/restaurantes/baja-california-sur/loreto/orlandos ; https://www.tripadvisor.es/Restaurant_Review-g150772-d8733622-Reviews-Mi_Loreto-Loreto_Baja_California.html ; https://hoteloasis.com/restaurante/ . Presupuesto sin cambios."
     }
   ],
   "timeNotice": {
@@ -3361,5 +3366,22 @@
         "checkedOn": "2026-12-04"
       }
     ]
-  }
+  },
+  "loretoLunchOptions": [
+    {
+      "name": "Orlando’s · primera opción",
+      "note": "Comida mexicana y mariscos. Referencia de directorio: $440 para dos con refrescos; precio y apertura por confirmar. Ruta desde Oasis pendiente de verificar.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Orlandos+Restaurante+Loreto+BCS"
+    },
+    {
+      "name": "Mi Loreto · comida y paseo",
+      "note": "Cocina mexicana en el centro. Desde Oasis: 1.54 km, reservar25–30min a pie. Total para dos y apertura por confirmar.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mi+Loreto+Restaurante+Loreto+BCS"
+    },
+    {
+      "name": "Restaurante del Carmen · Oasis",
+      "note": "Pescado y cocina local frente al mar, sin traslado. Comida/cena publicada13:00–22:00; confirmar platos y precios. Usar la bolsa de comidas Oasis sin duplicarla.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante+del+Carmen+Hotel+Oasis+Loreto"
+    }
+  ]
 }

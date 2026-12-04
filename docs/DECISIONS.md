@@ -394,3 +394,7 @@ Usuario informa130por persona,260ambos,compra ahí mismo pendiente,no incluidos.
 ## 2026-12-04 · Tarde18 para elegir
 
 Tres opciones separadas con Maps,fuentes,costos y limitaciones; WineCellar295+2x150=595IVAincluido según carta, sinpropina/taxi,no cena completa. Nopolótramo/acceso/costos null,no promesa de agua caliente. Zopilote1.34km/22–27minapee referenciaexistente. Summary y timeline reemplazan cena impuesta por elección; historial conserva previo. Presupuesto incluye comparativa sin sumar alternativas ni crear bolsa no autorizada; totales44253.18/48853.18sin cambio. Preparaciónparque actualizada, quitado pendiente de precio ya confirmado. Preferencia local/compartir explícito, no sincronización. Fotos soloenlaces sin copiar assetsconlicenciadesconocida. No comprobación física de Safari/offline en esta sesión.
+
+## 2026-12-04 · Comida18 breve
+
+Orlando’s,MiLoreto ydelCarmenOasis como opciones breves conGoogleMaps, sin reserva ni sumarse a presupuesto. Referencias previas yfuentes04dic conservadasen historialpúblico; costos/ruta desconocidos se explicitan. Nocomprobación física Safari en estaedición.

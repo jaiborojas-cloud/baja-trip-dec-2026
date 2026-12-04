@@ -390,3 +390,7 @@ Usuario informa regreso aproximado14:00BCS para18dic. Se actualiza returnTime co
 ## 2026-12-04 · Parque Coronados260
 
 Usuario informa130por persona,260ambos,compra ahí mismo pendiente,no incluidos. Sustituye referencia220 (+40). Sin cambio reservas/pagos/saldos; principal44253.18,opcional48853.18,estimaciones10854,falta17434/22034. BrazaletesBalandra19son independientes y no se alteran.
+
+## 2026-12-04 · Tarde18 para elegir
+
+Tres opciones separadas con Maps,fuentes,costos y limitaciones; WineCellar295+2x150=595IVAincluido según carta, sinpropina/taxi,no cena completa. Nopolótramo/acceso/costos null,no promesa de agua caliente. Zopilote1.34km/22–27minapee referenciaexistente. Summary y timeline reemplazan cena impuesta por elección; historial conserva previo. Presupuesto incluye comparativa sin sumar alternativas ni crear bolsa no autorizada; totales44253.18/48853.18sin cambio. Preparaciónparque actualizada, quitado pendiente de precio ya confirmado. Preferencia local/compartir explícito, no sincronización. Fotos soloenlaces sin copiar assetsconlicenciadesconocida. No comprobación física de Safari/offline en esta sesión.

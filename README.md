@@ -128,3 +128,5 @@ Coronados18dic confirmado con Sea and Land para dos: total$3,200, anticipo$320 p
 Actualización04dic: usuario confirma citaCoronados18a09:00 enmarina juntoa restauranteBajaMar (horaBCS). SalidaOasis08:15propuesta; rutaúltimotramo/desayuno/resguardo yregreso porconfirmar.
 
 ParqueCoronados: usuario informa04dic$130por persona,$260ambos,compra ahí mismo pendiente y aparte del tour. Proyección actual principal$44,253.18;con opcional$48,853.18.
+
+Tarde18: tres alternativas en itinerario y presupuesto con GoogleMaps/fuentes. WineCellar referencia$595tabla+dos copas sin taxi/propina; Nopoló sin ruta/acceso/costo validados; centroZopilote rutaexistente. Consumos fuera de totales hastaelección y bolsa. Preferencia local compartible no sincroniza ni modifica datos. Fotos enlazadas, sin importar imágenes sin licencia.

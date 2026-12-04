@@ -1095,6 +1095,11 @@
       "date": "2026-12-04",
       "title": "Brazaletes Coronados130 por persona, compra pendiente",
       "detail": "Usuario confirma compra ahí mismo y costo130por persona/260ambos, fuera del tour. Sustituye estimación anterior110por persona/220ambos; +40 al presupuesto, sin inventar pago ni duplicar Balandra19. Principal44253.18/opcional48853.18; pagos vigentes26819.18 y saldoreservas6580sin cambios; gastosprevistos10854, dinero restante17434/22034."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Tres opciones tarde18 con costos y Maps",
+      "detail": "Usuario solicita opciones de vinos/playa, enlaces e impacto en resumen/itinerario/presupuesto. WineCellar cartaoficial295tabla+2copas150=595sinpropina/taxi, no cenacompleta. PlayaNopolóacceso/ruta/estacionamientopendientes. CentroZopilote conserva rutapeatonalcalculada. No se suman alternativas ni se inventa bolsa; todas fuera del total hasta elección. Preferencia local no sincronizada ni modifica reservas. TermalesSanCosme fuera del plan de tarde. Antecedente de itinerario: [{\"time\": \"Después del regreso · flexible\", \"title\": \"Descanso y paseo por Loreto\", \"detail\": \"Descansar en Oasis y, si apetece, caminar por misión, plaza y malecón. Oasis → misión: prever 25–30 min a pie por trayecto. El museo cierra a las 15:00 según la referencia consultada; no contar con visitarlo después del tour.\"}, {\"time\": \"18:00–19:00 · propuesta\", \"title\": \"Cena en Zopilote Brewing\", \"detail\": \"Única alternativa de cena mostrada. Desde Oasis: 1.34 km, reservar 22–27 min a pie por trayecto. Consultar carta y apertura; elegir taxi si el cansancio o las condiciones del regreso lo aconsejan.\"}]"
     }
   ],
   "timeNotice": {
@@ -2612,7 +2617,7 @@
     },
     {
       "title": "Tours y restaurante reservados",
-      "detail": "Coronados18 confirmado con Sea and Land: total$3,200, pagado$320, saldo$2,880. Cita09:00 en marina junto al restaurante Baja Mar; regreso aproximado14:00 según usuario. Mirador19dic16:30 reservado; bolsa$2,500, pago no informado."
+      "detail": "Coronados18 confirmado con Sea and Land: total$3,200, pagado$320, saldo$2,880. Cita09:00 en marina junto al restaurante Baja Mar; regreso aproximado14:00 según usuario. Mirador19dic16:30 reservado; bolsa$2,500, pago no informado. Tarde18: elegir vinos en WineCellar, playaNopoló o centro+Zopilote; ver itinerario y presupuesto. Referencia$595tabla+dos copas, fuera del total hasta elegir; traslados adicionales sin cotizar."
     },
     {
       "title": "Playas del cumpleaños por elegir",
@@ -2653,7 +2658,7 @@
     {
       "date": "2026-12-18",
       "title": "Coronado y Loreto",
-      "detail": "Desayuno Oasis incluido · salida propuesta08:15 · cita09:00 marina junto a Baja Mar · regreso aprox14:00 · Coronados confirmado, anticipo$320 · Zopilote opcional",
+      "detail": "Oasis desayuno incluido · cita09:00 junto a Baja Mar · regreso aprox14:00 · tarde por elegir: vinos / Nopoló / centro+Zopilote · nocheOasis pagada",
       "badge": "Tour confirmado"
     },
     {
@@ -2753,14 +2758,9 @@
       "detail": "Hora local BCS; estimación aportada por el usuario, sujeta al clima y operación. Desde la marina reservar20–25min caminando más margen de desembarque; llegada orientativa a Oasis14:30–14:45 si el regreso es puntual. Verificar desembarque exacto. Auto y equipaje bajo condiciones acordadas con Oasis."
     },
     {
-      "time": "Después del regreso · flexible",
-      "title": "Descanso y paseo por Loreto",
-      "detail": "Descansar en Oasis y, si apetece, caminar por misión, plaza y malecón. Oasis → misión: prever 25–30 min a pie por trayecto. El museo cierra a las 15:00 según la referencia consultada; no contar con visitarlo después del tour."
-    },
-    {
-      "time": "18:00–19:00 · propuesta",
-      "title": "Cena en Zopilote Brewing",
-      "detail": "Única alternativa de cena mostrada. Desde Oasis: 1.34 km, reservar 22–27 min a pie por trayecto. Consultar carta y apertura; elegir taxi si el cansancio o las condiciones del regreso lo aconsejan."
+      "time": "Desde15:00 · alternativas propuestas",
+      "title": "Elegir tarde y cena en Loreto",
+      "detail": "Descansar en Oasis y elegir entre Wine Cellar, Playa Nopoló o centro+Zopilote. Ver tarjetas con Google Maps, costos y limitaciones. Nopoló requiere validar traslado; no programar todo ni asumir cena doble. Se duerme en Oasis18–19, confirmado y pagado."
     }
   ],
   "budgetEstimates": [
@@ -2862,11 +2862,10 @@
     "note": "Kilometraje presupuestado, no ruta completa medida: el recorrido principal calculado suma aproximadamente 1244 km; se completa hasta 1,400 km como provisión para aeropuerto–hotel del15, Palmita–SJD del20, accesos y movimientos locales todavía sin medir. Balandra opcional y cambios de circuito requieren recalcular. Consumo 12–15 km/L y base13 son supuestos prudentes de planificación para Creta o similar, no rendimiento homologado ni garantizado. Precio Magna$25/L indicado por el usuario, no cotización en estaciones. Revisar combustible requerido por el vehículo entregado. Se presupuesta reponer lo consumido, sin asumir tanque inicial lleno, garantía ni cargos de abastecimiento."
   },
   "budgetMissing": [
-    "Cena en Zopilote del 18 y comidas/desayunos fuera de las tres bolsas asignadas.",
+    "Elegir tarde/cena18: Wine Cellar, playa Nopoló o centro+Zopilote. Consumos, taxi, accesos y propinas sin bolsa asignada; referenciaWineCellar$595por tabla+dos copas, no cena completa. No sumar alternativas como gastos simultáneos.",
     "Confirmar cobro final de casetas (provisión ya incluida) y estacionamientos adicionales.",
     "Propinas y bebidas si no caben en los presupuestos de comida.",
     "Taxi/Uber si se necesitan y margen para imprevistos.",
-    "Confirmar tarifa del parque de Coronados y precio final del tour.",
     "Garantía de Álamo: monto por confirmar; puede ser retención, no gasto.",
     "Regreso BJX–Aguascalientes: posible noche en Hampton (precio por cotizar) y día extra de estacionamiento por límite nocturno; tarifas finales de peajes del Virtus (provisión incluida).",
     "Si eligen Todos Santos el domingo: entrada al museo, café y estacionamiento; importe aún no verificado."
@@ -3235,7 +3234,7 @@
   ],
   "budgetGroups": [
     {
-      "title": "Acceso al parque Coronados · por confirmar",
+      "title": "Brazaletes Coronados · por comprar",
       "estimateIds": [
         "coronado-park-estimate"
       ]
@@ -3301,5 +3300,66 @@
       "logistics": "Encuentro publicado en estatua de ballena azul de la marina. Oasis–marina: referencia 913 m, planear 20–25 min a pie +10 min de acceso; validar punto exacto y cita. Auto y equipaje en Oasis sujetos a acuerdo.",
       "url": "https://www.seakayakbajamexico.com/kayak-trips/coronados-island-day-tour/"
     }
-  ]
+  ],
+  "loretoAfternoon": {
+    "date": "2026-12-18",
+    "title": "Después de las 15:00 · elegir juntos",
+    "note": "Regreso del tour aprox14:00; llegada propuesta a Oasis14:30–14:45 y descanso. Son alternativas, no actividades acumuladas ni reservas. Se duerme otra noche en Oasis, ya pagada. Todos los horarios son locales BCS.",
+    "budgetNote": "Estos consumos no se suman todavía al total principal: falta elegir opción y asignar un límite. Wine Cellar sustituiría la cena de Zopilote si cenan ahí; si solo toman vino y después cenan, se pagan ambos consumos. No usar dos veces la bolsa de comidas de Oasis. Taxi, propinas, estacionamiento y posible acceso a playa siguen sin precio.",
+    "thermalNote": "San Cosme tiene referencias de termales, pero no se incorpora al18por la tarde: acceso de terracería, ruta y estado actual sin verificar. Requiere otro plan con margen diurno; no se asegura agua caliente en Nopoló.",
+    "thermalUrl": "https://atmex.org/destinos-de-aventura/loreto/",
+    "options": [
+      {
+        "id": "wine-nopolo",
+        "title": "1. Wine Cellar @ Nopoló · para vinos",
+        "reason": "Primera opción si quieren una experiencia de vinos. Bar con carta mexicana e internacional; no es viñedo ni cata guiada confirmada.",
+        "schedule": "Propuesta16:30–18:00, sujeta a confirmar traslado. Publica miércoles–lunes16:00–22:00; confirmar apertura18dic.",
+        "cost": "Referencia de carta: tabla de quesos$295 +2copas de$150 = $595para dos, IVAincluido según menú; sin propina ni taxi. No equivale a cena completa. Vino regional Desert Wine5 rosé publicado$135/copa; disponibilidad por confirmar.",
+        "referenceAmount": 595,
+        "budgetStatus": "Referencia de consumo; no incluida en el total ni pagada.",
+        "transfer": "Oasis → Wine Cellar en Loreto Bay/Nopoló: distancia, tiempo y tarifa de taxi pendientes; no fijar salida hasta cotizar ida y regreso. Si ambos toman vino, usar taxi con recogida acordada; espera y punto exacto por confirmar.",
+        "parking": "Preferir dejar auto y equipaje en Oasis bajo resguardo acordado. Si usan auto, confirmar estacionamiento, horario, cupoSUV y vigilancia; conductor sin alcohol. No asumir seguridad por reseñas.",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wine%20Cellar%20at%20Nopolo%20Loreto%20Baja%20California%20Sur",
+        "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur&destination=Wine%20Cellar%20at%20Nopolo%20Loreto%20Baja%20California%20Sur&travelmode=driving",
+        "sourceUrl": "https://nopolowinecellar.com/",
+        "menuUrl": "https://nopolowinecellar.com/wine-cellar-menu/",
+        "photoNote": "Fotos en sitio oficial y Google Maps; fotografía para el sitio pendiente de licencia.",
+        "checkedOn": "2026-12-04"
+      },
+      {
+        "id": "beach-nopolo",
+        "title": "2. Playa Nopoló · paseo corto",
+        "reason": "Para caminar y meter los pies si todavía tienen energía. No es termal; temperatura y condiciones del agua no verificadas para diciembre.",
+        "schedule": "Propuesta15:30–16:30 solo si acceso y ruta se validan. Priorizar regreso de día; no asumir que cabe si el tour se retrasa.",
+        "cost": "Precio de acceso, estacionamiento o club: por verificar. No se afirma que sea gratuito; consumos y servicios aparte.",
+        "referenceAmount": null,
+        "budgetStatus": "Sin importe; fuera del total hasta confirmar acceso y traslado.",
+        "transfer": "Oasis → acceso público de Playa Nopoló: origen conocido, entrada exacta pendiente; distancia y duración no calculadas. Google Maps es consulta, no ruta validada. Definir acceso antes de salir; calcular regreso y luz diurna para respetar máximo60min nocturnos, preferir menos30.",
+        "parking": "Pendiente confirmar acceso, tarifa, horario, cupoSUV y vigilancia; no dejar equipaje visible. Si no se puede resolver, elegir centro/Zopilote. El club de Arturo ofrece servicios, pero no se asumen incluidos en acceso público.",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Playa%20Nopolo%20Loreto%20Baja%20California%20Sur",
+        "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur&destination=Playa%20Nopolo%20Loreto%20Baja%20California%20Sur&travelmode=driving",
+        "sourceUrl": "https://loreto.visitbajasur.travel/es/what-to-do/aventura/",
+        "menuUrl": "https://arturosport.com/club-de-playa-nopolo/",
+        "photoNote": "Fotos de referencia en Google Maps y proveedor; sin fotografía propia con licencia verificada.",
+        "checkedOn": "2026-12-04"
+      },
+      {
+        "id": "zopilote-walk",
+        "title": "3. Centro + Zopilote · la opción sencilla",
+        "reason": "Paseo por plaza, fachada de misión y malecón; después cena y vino o cerveza. Recomendable si prefieren evitar traslados adicionales.",
+        "schedule": "Paseo propuesto15:30–17:00 y cena18:00–19:00. Horarios publicados de Zopilote discrepan; confirmar apertura. Museo cierra15:00, no incluirlo después de esa hora.",
+        "cost": "Total para dos y carta de vinos vigente: por confirmar. La referencia anterior de terceros$360–900para dos se conserva en cena, no como cotización ni límite aprobado; bebidas/propinas pueden elevarlo.",
+        "referenceAmount": null,
+        "budgetStatus": "Cena aún sin bolsa asignada, no pagada y fuera del total previsto.",
+        "transfer": "Oasis → Zopilote: referencia de ruta peatonal1.34km/18min de cálculo; planear22–27min por trayecto. Sumar tiempo del paseo y descansos. Si cansancio o condiciones no convienen, taxi con tarifa y espera por consultar.",
+        "parking": "Auto y equipaje en Oasis bajo condiciones acordadas; no requiere estacionamiento adicional caminando. Confirmar acceso al hotel al regresar.",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Zopilote%20Brewing%20Co%20Calle%20Davis%2013%20Loreto%20Baja%20California%20Sur",
+        "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur&destination=El%20Zopilote%20Brewing%20Co%20Calle%20Davis%2013%20Loreto%20Baja%20California%20Sur&travelmode=walking",
+        "sourceUrl": "https://hotel1697.com/restaurant/",
+        "menuUrl": null,
+        "photoNote": "Fotos y menús disponibles en Google Maps; imagen para el sitio pendiente de licencia.",
+        "checkedOn": "2026-12-04"
+      }
+    ]
+  }
 }

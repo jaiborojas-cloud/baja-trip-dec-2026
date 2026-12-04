@@ -41,6 +41,12 @@ export function eventClock(event:JourneyEvent) {
   const central=event.at.endsWith('-06:00')&&!event.id.startsWith('alamo-');
   return new Intl.DateTimeFormat('es-MX',{timeZone:central?'America/Mexico_City':'America/Mazatlan',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(event.at))+ (central?' · centro UTC−6':' · BCS UTC−7');
 }
+export function manualAlarms(trip:TripData) {
+  const departures=trip.navigationPlans.map(p=>({id:p.id,title:p.title,at:`${p.date}T${p.time}:00${p.offset}`,date:p.date,offset:p.offset,source:p.source}));
+  const mirador=trip.closingDays.find(d=>d.date==='2026-12-19')?.steps.find(s=>s.title==='Salir hacia El Mirador');
+  if(mirador&&/^\d{2}:\d{2}/.test(mirador.time))departures.push({id:'salida-mirador',title:mirador.title,at:`2026-12-19T${mirador.time.slice(0,5)}:00-07:00`,date:'2026-12-19',offset:'-07:00',source:'Plan del19 en el repositorio; horario propuesto'});
+  return departures.sort((a,b)=>Date.parse(a.at)-Date.parse(b.at)).map(d=>({...d,alarmAt:new Date(Date.parse(d.at)-15*60000).toISOString()}));
+}
 const escapeText=(s:string)=>s.replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,');
 const utc=(s:string)=>new Date(s).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z$/,'Z');
 function fold(line:string) {

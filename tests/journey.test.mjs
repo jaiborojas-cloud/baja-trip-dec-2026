@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import ts from 'typescript';
 const trip=JSON.parse(readFileSync(new URL('../src/data/trip.json',import.meta.url),'utf8'));
 const js=ts.transpileModule(readFileSync(new URL('../src/journey.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;
-const {journeyEvents,bcsDate,tripDay,nextJourneyEvent,eventClock,calendarText,calendarTest}=await import(`data:text/javascript;base64,${Buffer.from(js).toString('base64')}`);
+const {manualAlarms,journeyEvents,bcsDate,tripDay,nextJourneyEvent,eventClock,calendarText,calendarTest}=await import(`data:text/javascript;base64,${Buffer.from(js).toString('base64')}`);
 
 test('agenda deriva siete citas reales, agrupa vuelos y deja planes separados',()=>{
   const events=journeyEvents(trip),real=events.filter(e=>!e.proposed);
@@ -44,4 +44,14 @@ test('prueba se agenda a cinco minutos con una sola alerta al inicio y texto esc
   assert.ok(output.includes('DTSTART:20261204T180500Z'));assert.equal((output.match(/BEGIN:VALARM/g)||[]).length,1);assert.ok(output.includes('TRIGGER:PT0S'));
   const e=journeyEvents(trip)[0];const escaped=calendarText([{...e,title:'A,B;C\\D\nE'}],new Date('2026-12-04T18:00:00Z')).replace(/\r\n /g,'');
   assert.ok(escaped.includes('A\\,B\\;C\\\\D\\nE'));
+});
+
+
+test('avisos manuales son siete propuestas15min antes con husos correctos',()=>{
+ const alarms=manualAlarms(trip);assert.equal(alarms.length,7);
+ for(const a of alarms)assert.equal(Date.parse(a.at)-Date.parse(a.alarmAt),15*60000);
+ assert.equal(alarms.find(a=>a.id==='salida-bjx').alarmAt,'2026-12-15T16:45:00.000Z');
+ assert.equal(alarms.find(a=>a.id==='salida-marina').alarmAt,'2026-12-18T15:00:00.000Z');
+ assert.equal(alarms.find(a=>a.id==='salida-mirador').alarmAt,'2026-12-19T22:45:00.000Z');
+ assert.equal(journeyEvents(trip).filter(e=>!e.proposed).length,7);
 });

@@ -1110,6 +1110,11 @@
       "date": "2026-12-04",
       "title": "Hoy, próxima cita y calendario para iPhone",
       "detail": "Usuario autoriza mejoras de navegación. Hoy usa fechaBCS y permite vista previa15–20. Próximas citas derivan reservas vigentes, vuelos conjuntos sin duplicar y salidas propuestas separadas. CalendarioUTC .ics conavisos1día/1hora,planesoptin,TENTATIVE; fechasdesconocidas noexportadas. Archivos no activanpush ni confirman importación; prueba5min yguíaApple. No modifica reservas ni presupuesto."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Itinerario compacto y avisos manuales",
+      "detail": "Usuario confirma prueba de aviso funcionó y autoriza itinerario compacto/lista configuraciónmanual. Hora,actividad,Maps ysaldo visibles; logística yfuentes en desplegables; detallescompletos preservados. Siete avisospropuestos15minantesdesalidas con equivalenciasBCS/centro, sin crearalarmas. Urgente perteneceaRecordatoriosiOS26.2+,noCalendario ni prioridadalta; usuario activa yprueba. No cambianreservas,pagos ni total."
     }
   ],
   "timeNotice": {

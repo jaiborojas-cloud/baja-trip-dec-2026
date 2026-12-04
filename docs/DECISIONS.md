@@ -376,3 +376,7 @@ Usuario eligePANTONE14-4812AquaSplash. Referencia oficialhttps://www.pantone.com
 ## 2026-12-04 · Reembolso cerrado y Coronados por elegir
 
 Usuario confirma reembolso de Zar recibido; fecha e importe exactos del abono no detallados. Pago histórico1443 y cancelación conservados; pendiente resuelto y recordatorio11dic eliminado. Presupuesto vigente ya excluíaZar: sin doble descuento. Sea and Land no responde según usuario; sin reserva ni pago, queda en evaluación. Itinerario18 deja de usar su horario como plan vigente. Tres alternativas con fuentes oficiales y precios publicados claramente condicionados; cita, disponibilidad18, parque, equipo, políticas y tramos exactos siguen pendientes. Provisión3420 se conserva como referencia histórica, no como cotización de otras empresas.
+
+## 2026-12-04 · Confirmación Coronados
+
+Captura confirma18dic,dos personas,total3200,anticipo320,saldo2880. Reserva confirmada/pago parcial; no publicar identificador ni captura. Hora/muelle/regreso sin confirmar. Registro previo y estimación preservados en historial,3200 salen de estimaciones para no duplicar; parque220 provisional. Reservas33399.18,pagado26819.18,saldo6580; principal44213.18/opcional48813.18sin cambio. Se cierra reservar y abre logística; alternativas plegadas como archivo.

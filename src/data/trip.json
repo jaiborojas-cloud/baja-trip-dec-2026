@@ -1105,6 +1105,11 @@
       "date": "2026-12-04",
       "title": "Opciones breves de comida del18",
       "detail": "Usuario solicita publicar Orlando’s, MiLoreto y delCarmenOasis con GoogleMaps. Trespropuestas sinreservas ni pagos: Orlando’s referencia440dos conrefrescos deZonaTuristica,MiLoreto totalpendiente y rutaexistente1.54km25–30min, Oasis sintraslado/bolsaexistente. Elegir comida o cena segúnpicnic, no sumartodas ni duplicarbolsa. Fuentes consultadas04dic: https://www.zonaturistica.com/restaurantes/baja-california-sur/loreto/orlandos ; https://www.tripadvisor.es/Restaurant_Review-g150772-d8733622-Reviews-Mi_Loreto-Loreto_Baja_California.html ; https://hoteloasis.com/restaurante/ . Presupuesto sin cambios."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Hoy, próxima cita y calendario para iPhone",
+      "detail": "Usuario autoriza mejoras de navegación. Hoy usa fechaBCS y permite vista previa15–20. Próximas citas derivan reservas vigentes, vuelos conjuntos sin duplicar y salidas propuestas separadas. CalendarioUTC .ics conavisos1día/1hora,planesoptin,TENTATIVE; fechasdesconocidas noexportadas. Archivos no activanpush ni confirman importación; prueba5min yguíaApple. No modifica reservas ni presupuesto."
     }
   ],
   "timeNotice": {
@@ -3382,6 +3387,74 @@
       "name": "Restaurante del Carmen · Oasis",
       "note": "Pescado y cocina local frente al mar, sin traslado. Comida/cena publicada13:00–22:00; confirmar platos y precios. Usar la bolsa de comidas Oasis sin duplicarla.",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante+del+Carmen+Hotel+Oasis+Loreto"
+    }
+  ],
+  "navigationPlans": [
+    {
+      "id": "salida-bjx",
+      "date": "2026-12-15",
+      "time": "11:00",
+      "offset": "-06:00",
+      "title": "Salir de Aguascalientes hacia BJX",
+      "location": "Aeropuerto Internacional del Bajío BJX",
+      "detail": "Salida propuesta desde origen aproximado; planear3h de traslado y30min de estacionamiento/trámites. Terminalobjetivo14:30 para vuelo16:39. Confirmar domicilio de salida y ruta.",
+      "parking": "Estacionamiento oficialBJX: provisión894por6días; confirmar tarifa, cupo y condiciones de resguardo.",
+      "source": "Plan BJX del repositorio ·02dic2026"
+    },
+    {
+      "id": "salida-paz",
+      "date": "2026-12-16",
+      "time": "06:25",
+      "offset": "-07:00",
+      "title": "Salir de Plaza Doradas hacia One La Paz",
+      "location": "One La Paz hotel Baja California Sur",
+      "detail": "Salida propuesta06:25; llegadaOne09:10–09:25, estacionar y dejar equipaje antes de ir al muelle. Cita10:45. Revisar ruta/clima y luz; máximo60min nocturnos, preferir menos30.",
+      "parking": "One autorizó dejar el auto; acceso temprano, equipaje y condiciones de resguardo por confirmar. MANGLE solo respaldo.",
+      "source": "Plan de salida16 del repositorio ·02dic2026"
+    },
+    {
+      "id": "salida-loreto",
+      "date": "2026-12-17",
+      "time": "07:15",
+      "offset": "-07:00",
+      "title": "Salir de One rumbo a Loreto",
+      "location": "Hotel Oasis Loreto Baja California Sur",
+      "detail": "Salida máxima propuesta07:15 después de desayuno temprano. Combustible en Constitución20min; baseLoreto12:05. Playas solo con margen para volver de día.",
+      "parking": "Acordar conOasis equipaje temprano, estacionamiento y continuidad de habitación; condiciones de custodia pendientes.",
+      "source": "Plan de carretera17 del repositorio ·02dic2026"
+    },
+    {
+      "id": "salida-marina",
+      "date": "2026-12-18",
+      "time": "08:15",
+      "offset": "-07:00",
+      "title": "Salir caminando de Oasis a la marina",
+      "location": "Restaurante Baja Mar Marina Loreto Baja California Sur",
+      "detail": "Salida propuesta08:15; referencia913m,20–25min a pie+10min de acceso. Objetivo08:50 para cita09:00. Ruta exacta hastaBajaMar por verificar; confirmar desayuno temprano.",
+      "parking": "Auto y equipaje enOasis bajo acuerdo de resguardo; no requiere estacionamiento extra caminando.",
+      "source": "Plan18 y cita aportados por usuario ·04dic2026"
+    },
+    {
+      "id": "salida-sur",
+      "date": "2026-12-19",
+      "time": "07:15",
+      "offset": "-07:00",
+      "title": "Salir de Oasis hacia Todos Santos y Palmita",
+      "location": "Proyecto Palmita El Pescadero Baja California Sur",
+      "detail": "Salida propuesta07:15; confirmar desayuno temprano. Parada combustible/descanso enConstitución20–30min. TodosSantos13:30–14:00 solo con margen; Palmita15:00–15:30 y Mirador16:30.",
+      "parking": "Confirmar equipaje/estacionamiento enTodosSantos y acceso aPalmita. Si no hay resguardo, recortar paseo.",
+      "source": "Plan19 del repositorio ·02dic2026"
+    },
+    {
+      "id": "salida-sjd",
+      "date": "2026-12-20",
+      "time": "12:00",
+      "offset": "-07:00",
+      "title": "Salir de Palmita hacia SJD y Álamo",
+      "location": "Alamo Los Cabos Aeropuerto Check In Julio Pimentel Green",
+      "detail": "Salida propuesta12:00. Referencia101km/83.5min de motor; reservar105–120min+30–45min para gasolina/acceso. Devolver15:00; vuelo17:58. Ubicación exacta del mostrador y traslado a terminal pendientes.",
+      "parking": "DevoluciónÁlamo y traslado al aeropuerto por confirmar; no programar tour opcional sin validar sus tiempos.",
+      "source": "Plan20 del repositorio ·02dic2026"
     }
   ]
 }

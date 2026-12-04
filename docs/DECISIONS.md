@@ -398,3 +398,7 @@ Tres opciones separadas con Maps,fuentes,costos y limitaciones; WineCellar295+2x
 ## 2026-12-04 · Comida18 breve
 
 Orlando’s,MiLoreto ydelCarmenOasis como opciones breves conGoogleMaps, sin reserva ni sumarse a presupuesto. Referencias previas yfuentes04dic conservadasen historialpúblico; costos/ruta desconocidos se explicitan. Nocomprobación física Safari en estaedición.
+
+## 2026-12-04 · Hoy, Lo siguiente y calendario
+
+Autorizaciónusuario para primeras tresmejoras. Agenda derivada de reservas vigentes, vuelos deduplicados,horasUTC yvisualizaciónlocal. Hoy usaBCS/fechaelegida,previsualizaciónfuera delviaje yselector15–20. Próximoevento no asume finalización; enlacesMapsrequierenred/validaciónentrada. Seis salidaspropuestas enJSONcon fuente; calendario predeterminado solo7citas,planesoptin/TENTATIVE,avisos1día/1hora,UIDestable,CRLFyfold75bytesUTF8. Tests verifican vuelos109min,UTC,renta18/15BCS,alarmas,escape,medianoche ydesconocidos. PruebaICS5mincon1alarma inicio. Apple permiteimportarICSdesdeMail; sinpush ni sincronización/promesas de importación oavisos. CorregidavisualizaciónÁlamo:serializaciónoffset−06equivalente a18:00/15:00BCS, no19:00/16:00rotuladosUTC−7. Pagos/reservas sin cambios. Vista local noaccesibledesde navegadorautomatizado(timeout127.0.0.1); verificar publicado en ancho móvil. Safari físico yalarma real requieren comprobación delusuario.

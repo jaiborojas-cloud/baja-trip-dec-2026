@@ -130,3 +130,9 @@ Actualización04dic: usuario confirma citaCoronados18a09:00 enmarina juntoa rest
 ParqueCoronados: usuario informa04dic$130por persona,$260ambos,compra ahí mismo pendiente y aparte del tour. Proyección actual principal$44,253.18;con opcional$48,853.18.
 
 Tarde18: tres alternativas en itinerario y presupuesto con GoogleMaps/fuentes. WineCellar referencia$595tabla+dos copas sin taxi/propina; Nopoló sin ruta/acceso/costo validados; centroZopilote rutaexistente. Consumos fuera de totales hastaelección y bolsa. Preferencia local compartible no sincroniza ni modifica datos. Fotos enlazadas, sin importar imágenes sin licencia.
+
+## Consulta rápida y Calendario del iPhone
+
+Hoy aparece en el menú y la barra móvil. Durante15–20dic abre esa vista al iniciar; fuera del viaje muestra Resumen y permite preparar cualquier día. La fecha se interpreta enAmerica/Mazatlan(BCS); BJX se muestraUTC−6. Lo siguiente es la próxima cita o salida con hora del día elegido; no infiere actividades completadas ni navegación en vivo.
+
+`src/journey.ts` deriva siete citas de reservas vigentes (vuelos compartidos una vez, renta, tours yMirador) y seis salidas propuestas de `navigationPlans`. `src/TodayView.tsx` ofrece vista rápida y exportación. `.ics` usaUTC,UIDestables,CRLF/plegadoUTF8 y avisos1día/1hora; las propuestas son optin/TENTATIVE. No se inventan finales de tours ni check-in desconocidos. Prueba descargable a5min con aviso al inicio. Importar desdeMail cuandoSafari noofrezcaimportación; comprobaralertas ynotificaciones. Descargar no prueba importación yel sitio noenvíapush; nuevasexportaciones pueden duplicar eventos yno sincronizan.

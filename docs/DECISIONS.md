@@ -414,3 +414,9 @@ Validación:41tests ybuildcorrectos. Versión2988a18 publicada yrevisadaa390×84
 ## 2026-12-04 · Mis avisos
 
 Autorizado por usuario. Catálogo derivado14(7citas1hantes,7salidas15minantes),guardadoidempotente porID,perfil local validado sinincluirPII. NoticesProvider comparteestado enpágina,storageerroresvisibles. Configuración manual marcada porusuario; fingerprintdehora/zona/título obliga revisar cuandoactualiza. Quitar no borraiPhone. Accesos desdeHoy/itinerario/ManualAlerts ysecciónMisavisos con filtros/copiar. Sin cambios financieros.
+
+## 2026-12-04 · Offline y Por pagar hoy
+
+Autorizados. Estadooffline comprueba cachéHTML/entryJS/CSSycontroldelworker, onlineesindicadordeldispositivonopruebared. Marca de pruebamodoaviónmanual asociadaalbundleactual, no garantía automática. Maps/externos necesitared; Safari puede borraralmacenamiento. Tests con cachéantigua/incompleta/ausente.
+
+PrevisionesplannedFor:18parque260,16cena1000,19Mirador2500,20opcional4600; resto nullcompartido. Saldos porfechaactividad no afirman fechadecobro. DailyPayments enResumen/Hoy/Itinerario, separa desconocidoMirador yevita cobrarBalandrapagada. Test asegura6580saldos,10854previsionescompartidas+fechadas sin duplicación. Totales44253.18/48853.18intactos.

@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import ts from 'typescript';
 const data=JSON.parse(readFileSync(new URL('../src/data/trip.json',import.meta.url),'utf8'));
 const js=ts.transpileModule(readFileSync(new URL('../src/domain.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;
-const {totals,onDay,flightMinutes,realReservations,itineraryRecords,budgetProjection}=await import(`data:text/javascript;base64,${Buffer.from(js).toString('base64')}`);
+const {dailyPayments,totals,onDay,flightMinutes,realReservations,itineraryRecords,budgetProjection}=await import(`data:text/javascript;base64,${Buffer.from(js).toString('base64')}`);
 test('registros únicos, estados válidos y desconocidos explícitos',()=>{assert.equal(new Set(data.records.map(r=>r.id)).size,data.records.length);for(const r of data.records){assert.ok(['confirmado','reservado','pendiente','propuesto','descartado','cancelado'].includes(r.status));assert.ok(['pagado','parcial','pendiente','desconocido'].includes(r.payment));assert.ok(r.source);for(const key of ['start','end','time','amount'])assert.notEqual(r[key],undefined);if(r.start)assert.match(r.start,/^2026-12-\d{2}$/);if(r.amount!==null)assert.ok(r.amount>=0)}});
 test('totales no convierten pago desconocido en deuda',()=>{assert.deepEqual(totals(data.records),{known:34842.18,paid:28262.18,pending:6580,unverified:1});const oasis=data.records.find(r=>r.id==='oasis');assert.equal(oasis.payment,'pagado');assert.equal(totals([...data.records,{...oasis,id:'discarded',status:'descartado',payment:'pagado',amount:999}]).paid,28262.18)});
 test('entrada inclusiva y salida exclusiva del hotel; vuelo de regreso visible',()=>{const oasis=data.records.find(r=>r.id==='oasis');assert.ok(onDay(oasis,'2026-12-18'));assert.equal(onDay(oasis,'2026-12-19'),false);assert.ok(onDay(data.records.find(r=>r.id==='volaris'),'2026-12-20'))});
@@ -56,3 +56,14 @@ test('Oasis incluye desayunos sin inventar horario y Armenta solo queda en archi
 test('reserva Mirador no inventa pago ni duplica presupuesto',()=>{const r=data.records.find(r=>r.id==='mirador');assert.equal(r.status,'reservado');assert.equal(r.time,'16:30');assert.equal(r.amount,null);assert.equal(r.payment,'desconocido');assert.equal(data.pendingTasks.find(t=>t.id==='mirador-booking').status,'resuelto');assert.equal(data.checklist.find(c=>c.id==='mirador').active,false);assert.equal(data.budgetEstimates.find(e=>e.id==='mirador-meal').amount,2500);assert.equal(budgetProjection(data).withOptional,48853.18)});
 
 test('Hampton es respaldo sin reserva, pago ni precio inventados; Mirador conserva reserva y Maps',()=>{const h=data.records.find(r=>r.id==='hampton-return');assert.equal(h.status,'propuesto');assert.equal(h.payment,'desconocido');assert.equal(h.amount,null);assert.equal(h.start,'2026-12-20');assert.equal(h.end,'2026-12-21');assert.ok(!realReservations(data.records).some(r=>r.id===h.id));assert.ok(data.returnStay.mapsUrl.startsWith('https://www.google.com/maps/'));const m=data.records.find(r=>r.id==='mirador');assert.equal(m.status,'reservado');assert.equal(m.time,'16:30');assert.ok(m.googleMapsUrl.includes('google.com/maps'));assert.equal(data.pendingTasks.find(t=>t.id==='mirador-booking').status,'resuelto');assert.equal(budgetProjection(data).base,44253.18)});
+
+
+test('pagos por día separan saldos, compras previstas, opcionales y bolsas compartidas',()=>{
+ const d=dailyPayments(data,'2026-12-18');assert.equal(d.reservedTotal,2880);assert.equal(d.expectedTotal,260);assert.equal(d.reservedTotal+d.expectedTotal,3140);
+ assert.equal(dailyPayments(data,'2026-12-15').reservedTotal,1500);
+ const sat=dailyPayments(data,'2026-12-19');assert.equal(sat.reservedTotal,0);assert.equal(sat.expectedTotal,2500);assert.ok(sat.unknown.some(r=>r.id==='mirador'));assert.ok(!sat.reservations.some(r=>r.id==='balandra'));
+ const sun=dailyPayments(data,'2026-12-20');assert.equal(sun.expectedTotal,0);assert.equal(sun.optional[0].amount,4600);
+ const days=data.summaryDays.map(x=>dailyPayments(data,x.date));assert.equal(days.reduce((s,d)=>s+d.reservedTotal,0),6580);
+ assert.equal(days.reduce((s,d)=>s+d.expectedTotal,0)+d.shared.reduce((s,e)=>s+e.amount,0),10854);
+ assert.deepEqual(budgetProjection(data),{paid:26819.18,confirmedBalance:6580,base:44253.18,optional:4600,withOptional:48853.18});
+});

@@ -1120,6 +1120,11 @@
       "date": "2026-12-04",
       "title": "Mis avisos personales en el navegador",
       "detail": "Usuario acepta guardar avisos desdeitinerario yreunirlosenMisavisos. Estado localporconfigurar/configuradosegúnmarca manual; no crea alarmas ni se sincroniza. Catálogo14:7citascon1hantes y7salidaspropuestascon15minantes. Se permiteguardarsalidaycita aunque coincidaaviso; no duplicamismoID. Cambiosdehora/zona/título invalidanmarca configurada. Quitarweb no elimina iPhone. Sin cambiosreservas/pagos/presupuesto."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Estado offline y pagos por día",
+      "detail": "Usuario autoriza estadooffline visible yPorpagarhoy. Caché secomprueba paraHTML/JS/CSS deversiónabierta; no garantizar mapas/externos ni permanenciaalmacenamiento. Pruebamodoavión marcada porusuario diferenciada de cache. Saldos se asocian al iniciodelaactividad para preparar, no fecha contractual decobro. Previsiones18parque260,16cena1000,19Mirador2500 y20opcional4600; gasolina/casetas/Oasis/BJX quedan compartidas sin duplicación ni reparto inventado. Pagado/proyeccionesglobales intactos."
     }
   ],
   "timeNotice": {
@@ -2790,7 +2795,8 @@
       "amount": 260,
       "note": "Brazaletes no incluidos en el tour: comprar ahí mismo a$130 por persona,$260 para dos. Importe informado por usuario; compra pendiente, no sumar como pago realizado. Son distintos de los brazaletes Balandra19 ya adquiridos.",
       "sourceUrl": null,
-      "checkedOn": "2026-12-04"
+      "checkedOn": "2026-12-04",
+      "plannedFor": "2026-12-18"
     },
     {
       "id": "fuel-estimate",
@@ -2798,7 +2804,8 @@
       "amount": 3000,
       "note": "Reserva redondeada, sin pago registrado. Escenario de 1,400 km a $25/L: aproximadamente $2,692 con 13 km/L; rango $2,333–$2,917 usando 15–12 km/L. No se suma el cálculo base además de esta reserva.",
       "sourceUrl": "https://www.hyundai.com.mx/modelos/creta-2026/especificaciones",
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": null
     },
     {
       "id": "mirador-meal",
@@ -2806,7 +2813,8 @@
       "amount": 2500,
       "note": "Mesa reservada19dic16:30. Presupuesto conjunto$2,500 indicado por el usuario, no precio final contratado. Pago/anticipo no informados; confirmar bebidas y propina.",
       "sourceUrl": null,
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": "2026-12-19"
     },
     {
       "id": "lapaz-meal",
@@ -2814,7 +2822,8 @@
       "amount": 1000,
       "note": "Presupuesto conjunto para Piccolo Pomodoro, Dulce Romero o Claros Fish. Se cuenta una sola cena, no las tres opciones.",
       "sourceUrl": null,
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": "2026-12-16"
     },
     {
       "id": "oasis-meal",
@@ -2822,7 +2831,8 @@
       "amount": 1500,
       "note": "Bolsa total indicada por el usuario para comer en Oasis; no se multiplica por noche. Definir qué comidas cubre; sin pago registrado.",
       "sourceUrl": null,
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": null
     },
     {
       "id": "bjx-parking",
@@ -2830,7 +2840,8 @@
       "amount": 894,
       "note": "$149 diarios ×6. Provisión15–20, no pagado. Confirmar fracciones; recoger el21 puede costar más. Cupo y condiciones de custodia por confirmar.",
       "sourceUrl": "https://www.aeropuertosgap.com.mx/es/guanajuato/estacionamiento.html",
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": null
     },
     {
       "id": "virtus-fuel",
@@ -2838,7 +2849,8 @@
       "amount": 600,
       "note": "320km presupuestados/15km por litro supuesto ×$25 = $533; reserva$600. Aparte de la SUV en BCS. Versión y rendimiento real desconocidos; no incluye peajes.",
       "sourceUrl": null,
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": null
     },
     {
       "id": "tolls-estimate",
@@ -2846,7 +2858,8 @@
       "amount": 1100,
       "note": "Aguascalientes–León ida/vuelta y posibles libramientos en LosCabos. Reserva provisional; ruta final, accesos y tarifas por confirmar. No pagado.",
       "sourceUrl": "https://redviacorta.mx/documents/d/red-v%C3%ADa-corta/tarifas-vigentes-farac",
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": null
     },
     {
       "id": "cabos-optional",
@@ -2855,7 +2868,8 @@
       "optional": true,
       "note": "Opcional por decisión del usuario. Evaluar después de revisar gastos reales de los días15–19; no reservado ni pagado. Horario y compatibilidad con devolución15:00/vuelo17:58 por confirmar.",
       "sourceUrl": null,
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-02",
+      "plannedFor": "2026-12-20"
     }
   ],
   "fuelEstimate": {

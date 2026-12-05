@@ -140,3 +140,9 @@ Hoy aparece en el menú y la barra móvil. Durante15–20dic abre esa vista al i
 Itinerario compacto: hora/actividad/Maps/saldo visibles, resto en desplegables. Detalles completos del día conservan todos los planes y fuentes. Hoy y Preparativos incluyen siete avisos manuales propuestos15min antes de salidas, con equivalenciaBCS/centro y botóncopiar; el usuario activaUrgente enRecordatoriosiOS26.2+,no enCalendario. Usuario confirmó prueba de aviso recibida04dic; alarmaurgente aún porcomprobar.
 
 Mis avisos: lista local enSafari/localStorage(baja-my-notices-v1), botonesenitinerario/Hoy/avisosmanuales, estadosmanuales,filtros,copiar/quitar. No crea ni eliminaalarmas del iPhone ni sincroniza. Cambiosdehora,zona/título invalidanmarcaconfigurado. Los avisos coincidentes de salida/cita son accionesdistintas; revisarantesdeconfigurar.
+
+## Estado offline y pagos del día
+
+OfflineStatus compruebaHTMLdeíndice+JS/CSSdelaversiónabierta enCacheStorage, compatibilidadycontroldelserviceworker. No dependeúnicamente deonOfflineReady; no afirmaque mapas/externos estén guardados ni queSafari conserve cachéindefinidamente. Prueba manualmodoavión marcada porusuario, ligadaalJSactual.
+
+DailyPayments enResumen/Hoy/Itinerario separasaldosrealesasociados al inicio deactividad, previsionesfechadas,opcionales ybolsascompartidas sinrepartir ni duplicar. plannedForenestimaciones indica día deplanificación,nofechacontractualdecobro. El18:2880+260=3140; totalesglobalessin cambios.

@@ -37,3 +37,11 @@ export function budgetProjection(trip:Pick<TripData,'records'|'budgetEstimates'>
   const optional=trip.budgetEstimates.filter(e=>e.optional).reduce((sum,e)=>sum+e.amount,0);
   return {paid:reservations.paid,confirmedBalance:reservations.pending,base:Math.round((reservations.known+planned)*100)/100,optional,withOptional:Math.round((reservations.known+planned+optional)*100)/100};
 }
+export function dailyPayments(trip:Pick<TripData,'records'|'budgetEstimates'>,day:string){
+  const records=realReservations(trip.records).filter(r=>r.start===day);
+  const reservations=records.map(r=>({id:r.id,title:r.title,amount:r.balanceDue??(r.payment==='pendiente'?r.amount:null)})).filter((r):r is {id:string;title:string;amount:number}=>r.amount!==null&&r.amount>0);
+  const expected=trip.budgetEstimates.filter(e=>e.plannedFor===day&&!e.optional);
+  const optional=trip.budgetEstimates.filter(e=>e.plannedFor===day&&e.optional);
+  const shared=trip.budgetEstimates.filter(e=>e.plannedFor===null&&!e.optional);
+  return {reservations,expected,optional,shared,unknown:records.filter(r=>r.payment==='desconocido'),reservedTotal:reservations.reduce((s,r)=>s+r.amount,0),expectedTotal:expected.reduce((s,e)=>s+e.amount,0)};
+}

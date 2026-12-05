@@ -420,3 +420,5 @@ Autorizado por usuario. Catálogo derivado14(7citas1hantes,7salidas15minantes),g
 Autorizados. Estadooffline comprueba cachéHTML/entryJS/CSSycontroldelworker, onlineesindicadordeldispositivonopruebared. Marca de pruebamodoaviónmanual asociadaalbundleactual, no garantía automática. Maps/externos necesitared; Safari puede borraralmacenamiento. Tests con cachéantigua/incompleta/ausente.
 
 PrevisionesplannedFor:18parque260,16cena1000,19Mirador2500,20opcional4600; resto nullcompartido. Saldos porfechaactividad no afirman fechadecobro. DailyPayments enResumen/Hoy/Itinerario, separa desconocidoMirador yevita cobrarBalandrapagada. Test asegura6580saldos,10854previsionescompartidas+fechadas sin duplicación. Totales44253.18/48853.18intactos.
+
+Validación04dic:45tests/build yPages e2fa24b correctos. Browser390×844 aplicóactualizaciónPWA; OfflineStatus detectaInformaciónesencialguardada ypermiteComprobararchivos. Día18visible2880saldo+260previsión=3140. Guíademodoavión/externosvisible; checkboxprueba permanecefalse,noseafirmanavegaciónsinred nivalidaciónSafari físico. Presupuesto global sin cambios.

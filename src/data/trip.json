@@ -116,7 +116,7 @@
         "alerts": [
           "15 dic: aterrizaje SJD 17:28 y recogida 18:00, solo 32 minutos. Confirmar margen y tolerancia con Álamo considerando desembarque, equipaje y traslado al mostrador; no se declara viable automáticamente.",
           "20 dic: devolución 15:00 y salida del vuelo 17:58, intervalo de 2 h 58 min. Ese intervalo incluye revisión del auto, traslado, documentación y seguridad; no es tiempo libre ni garantía de llegar al embarque.",
-          "Horarios en hora local de Los Cabos UTC−7. Zar del 15 fue cancelado; buscar hospedaje en Los Cabos para evitar el traslado nocturno. La Paz el 16 requiere llegar al Muelle Fiscal a las 10:45."
+          "Horarios en hora local de Los Cabos UTC−7. Noche 15–16 confirmada en Hotel Boutique Plaza Doradas (San José del Cabo) para evitar el traslado nocturno. La Paz el 16 requiere llegar al Muelle Fiscal a las 10:45."
         ]
       }
     },
@@ -153,7 +153,7 @@
       "time": null,
       "place": "Loreto",
       "note": "Importe actualizado por el usuario a $2,001 MXN y pago confirmado. Importe previo reportado: $1,860 MXN, conservado en el historial. Fechas 18–19 dic sin cambios; horarios de entrada/salida y fecha de pago no informados. Desayuno incluido confirmado por el hotel según el usuario; horario por confirmar.",
-      "source": "Mensaje del usuario · 02 dic 2026 · corrección de importe y confirmación de pago; desayuno confirmado por el usuario03dic2026",
+      "source": "Mensaje del usuario · 02 dic 2026 · corrección de importe y confirmación de pago; desayuno confirmado por el usuario 03 dic 2026",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur",
       "breakfastDetails": {
         "included": true,
@@ -190,7 +190,7 @@
       "time": null,
       "place": "Balandra",
       "note": "Dos brazaletes adquiridos y pagados: se conserva $130 sin cancelación ni reembolso asumidos. Usuario informa turno de tarde y evalúa omitir la visita para priorizar Todos Santos y atardecer en El Mirador. CONANP publica turno 13:00–17:00; corroborar comprobante y condiciones/cupo. Es una opción, no actividad obligatoria. Si se elige, visita corta y salida objetivo 14:00; no quedarse hasta 17:00 si se mantiene El Mirador.",
-      "source": "Usuario y https://descubreanp.conanp.gob.mx/es/conanp/anp?suri=9 · consultado02dic2026",
+      "source": "Usuario y https://descubreanp.conanp.gob.mx/es/conanp/anp?suri=9 · consultado 02 dic 2026",
       "itineraryRole": "opcional"
     },
     {
@@ -260,8 +260,8 @@
       "end": null,
       "time": "09:00",
       "place": "Loreto",
-      "note": "Reserva confirmada para dos personas el viernes18dic2026. Cita09:00 hora local BCS en marina de Loreto, al costado del restaurante Baja Mar, según usuario. Total$3,200, anticipo$320 pagado04dic y saldo$2,880. Regreso aproximado14:00 según usuario, sujeto al clima y operación; no garantizado. Brazaletes del parque no incluidos: comprar ahí mismo a$130 por persona ($260 ambos), según usuario. Confirmar neopreno y condiciones por clima. Fecha anterior propuesta: 17 dic, trasladada al 18.",
-      "source": "Captura, cita y regreso aproximado aportados por el usuario ·04dic2026; sin identificadores privados",
+      "note": "Reserva confirmada para dos personas el viernes 18 dic 2026. Cita 09:00 hora local BCS en marina de Loreto, al costado del restaurante Baja Mar, según usuario. Total $3,200, anticipo $320 pagado 04 dic y saldo $2,880. Regreso aproximado 14:00 según usuario, sujeto al clima y operación; no garantizado. Brazaletes del parque no incluidos: comprar ahí mismo a $130 por persona ($260 ambos), según usuario. Confirmar neopreno y condiciones por clima. Fecha anterior propuesta: 17 dic, trasladada al 18.",
+      "source": "Captura, cita y regreso aproximado aportados por el usuario · 04 dic 2026; sin identificadores privados",
       "publicOffer": {
         "operator": "Loreto Sea and Land Tours",
         "plannedBookingOn": "2026-12-03",
@@ -270,7 +270,7 @@
         "referenceDepartureTime": "09:00",
         "referenceReturnWindow": "13:30–14:30",
         "referencePricePerPerson": 1600,
-        "note": "Oferta pública orientativa: equipo, alimentos y bebidas; neopreno en invierno/primavera. Cita confirmada por usuario:09:00, marina al costado del restaurante Baja Mar. Regreso aproximado14:00 aportado por el usuario; no garantizado. Confirmar inclusiones. Actualización del usuario04dic: parque no incluido; comprar brazaletes ahí mismo,$130 por persona/$260 ambos. La referencia web anterior$110 queda superada. Reserva total$3,200, anticipo$320 y saldo$2,880 confirmados por captura; el usuario aporta posteriormente la cita09:00."
+        "note": "Oferta pública orientativa: equipo, alimentos y bebidas; neopreno en invierno/primavera. Cita confirmada por usuario: 09:00, marina al costado del restaurante Baja Mar. Regreso aproximado 14:00 aportado por el usuario; no garantizado. Confirmar inclusiones. Actualización del usuario 04 dic: parque no incluido; comprar brazaletes ahí mismo, $130 por persona/$260 ambos. La referencia web anterior $110 queda superada. Reserva total $3,200, anticipo $320 y saldo $2,880 confirmados por captura; el usuario aporta posteriormente la cita 09:00."
       },
       "amountPaid": 320,
       "balanceDue": 2880,
@@ -335,7 +335,7 @@
       "end": null,
       "time": null,
       "place": "Bahía Concepción y Mulegé",
-      "note": "El usuario solicita mover del 18 al 17 El Requesón y playas cercanas, con Mulegé si cabe. Plan condicionado tras La Paz–Loreto: se recomienda solo El Requesón y volver a Loreto antes de anochecer. El Coyote queda alternativa breve si van adelantados; no se considera viable asegurar tres playas y Mulegé con descansos. La fecha anterior propuesta del 18 se conserva en decisiones. Revisión del usuario: salida máxima a carretera 07:15,20 min de gasolina en Constitución y visitas 10 min por playa/30 en una. Se recomienda terna Santispac–Coyote–Requesón con cortes de luz; seis playas y mirador se conservan como deseo no validado por accesos/horario. Véase roadPlans. Armenta retirada del recorrido por el usuario03dic2026; no se incluye en las opciones activas.",
+      "note": "El usuario solicita mover del 18 al 17 El Requesón y playas cercanas, con Mulegé si cabe. Plan condicionado tras La Paz–Loreto: se recomienda solo El Requesón y volver a Loreto antes de anochecer. El Coyote queda alternativa breve si van adelantados; no se considera viable asegurar tres playas y Mulegé con descansos. La fecha anterior propuesta del 18 se conserva en decisiones. Revisión del usuario: salida máxima a carretera 07:15, 20 min de gasolina en Constitución y visitas 10 min por playa/30 en una. Se recomienda terna Santispac–Coyote–Requesón con cortes de luz; seis playas y mirador se conservan como deseo no validado por accesos/horario. Véase roadPlans. Armenta retirada del recorrido por el usuario 03 dic 2026; no se incluye en las opciones activas.",
       "source": "Mensaje del usuario · 02 dic 2026 · cambio solicitado del 18 al 17; viabilidad revisada con rutas OSM"
     },
     {
@@ -349,8 +349,8 @@
       "end": null,
       "time": "16:30",
       "place": "El Mirador Ocean View Restaurant · Todos Santos",
-      "note": "Reserva informada por el usuario para sábado19dic2026 a las16:30, hora localBCS. Pago o anticipo no informados; importe contratado desconocido. Presupuesto previsto para ambos$2,500, no cotización. Puesta solar de referencia17:38. Confirmar mesa/vista, carta y condiciones de estacionamiento; regreso directo aPalmita20–30min planeados, máximo60min nocturnos.",
-      "source": "Usuario · 03 dic 2026 · reserva19dic16:30; datos privados no publicados",
+      "note": "Reserva informada por el usuario para sábado 19 dic 2026 a las 16:30, hora local BCS. Pago o anticipo no informados; importe contratado desconocido. Presupuesto previsto para ambos $2,500, no cotización. Puesta solar de referencia 17:38. Confirmar mesa/vista, carta y condiciones de estacionamiento; regreso directo a Palmita 20–30 min planeados, máximo 60 min nocturnos.",
+      "source": "Usuario · 03 dic 2026 · reserva 19 dic 16:30; datos privados no publicados",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Mirador%20Ocean%20View%20Restaurant%20Todos%20Santos"
     },
     {
@@ -379,8 +379,8 @@
       "end": "2026-12-20",
       "time": null,
       "place": "BJX – SJD · SJD – BJX",
-      "note": "El usuario confirma que ambas personas viajan juntas en los mismos vuelos, fechas y horarios. Importe individual$5,407 MXN pagado; fecha de pago no informada. Horarios locales: BJX UTC−6 y SJD UTC−7. Números de vuelo y check-in pendientes. Antecedentes de incertidumbre conservados en el historial.",
-      "source": "Usuario ·02dic2026 · confirma mismos vuelos y horarios para ambos; pago confirmado previamente",
+      "note": "El usuario confirma que ambas personas viajan juntas en los mismos vuelos, fechas y horarios. Importe individual $5,407 MXN pagado; fecha de pago no informada. Horarios locales: BJX UTC−6 y SJD UTC−7. Números de vuelo y check-in pendientes. Antecedentes de incertidumbre conservados en el historial.",
+      "source": "Usuario · 02 dic 2026 · confirma mismos vuelos y horarios para ambos; pago confirmado previamente",
       "flightLegs": [
         {
           "date": "2026-12-15",
@@ -480,7 +480,7 @@
       "time": null,
       "place": "Loreto",
       "note": "Oasis 17–18 dic 2026: habitación estándar vista al mar, dos adultos y una noche. Confirmado por el hotel según el usuario; $2,320 MXN pagados, saldo $0. La noche 18–19 por $2,001 pagados conserva su registro independiente. La confirmación no acredita misma habitación, acceso temprano a equipaje ni condiciones del estacionamiento; consultar esos detalles logísticos. Antecedentes conservados en el historial. Desayuno incluido confirmado por el hotel según el usuario; horario por confirmar.",
-      "source": "Usuario · 02 dic 2026 · confirmación del hotel y pago de $2,320; desayuno confirmado por el usuario03dic2026",
+      "source": "Usuario · 02 dic 2026 · confirmación del hotel y pago de $2,320; desayuno confirmado por el usuario 03 dic 2026",
       "confirmationPending": false,
       "amountPaid": 2320,
       "balanceDue": 0,
@@ -504,7 +504,7 @@
       "time": null,
       "place": "Restaurante del Carmen · Hotel Oasis, Loreto",
       "note": "Oasis confirma restaurante y servicio a habitación; web publica atención hasta 22:00 y franja de comida/cena 13:00–22:00. Propuesta para regresar de las playas, cenar y descansar en hotel sin traslado en auto. Confirmar última orden y mesa para la noche 17; cena no incluida ni pagada por inferencia. Hospedaje 17–18 confirmado y pagado; cena independiente. No aplicar noche italiana de miércoles al jueves 17.",
-      "source": "https://hoteloasis.com/restaurante/ y carta oficial2026 · consulta02dic2026",
+      "source": "https://hoteloasis.com/restaurante/ y carta oficial 2026 · consulta 02 dic 2026",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante%20del%20Carmen%20Hotel%20Oasis%20Loreto"
     },
     {
@@ -518,8 +518,8 @@
       "end": "2026-12-21",
       "time": null,
       "place": "Silao · cerca de BJX",
-      "note": "Propuesta del usuario para descansar si regresan tarde o cansados. No reservado ni pagado; precio y disponibilidad20–21por cotizar. Hilton publica desayuno y estacionamiento gratuitos y traslado al aeropuerto; confirmar horarios, recepción nocturna y tarifa concreta. El estacionamiento no figura como vigilado en la web oficial. No asumir custodia del Virtus ni traslado nocturno disponible sin acuerdo previo.",
-      "source": "Usuario y web oficialHilton · 03 dic2026",
+      "note": "Propuesta del usuario para descansar si regresan tarde o cansados. No reservado ni pagado; precio y disponibilidad 20–21 por cotizar. Hilton publica desayuno y estacionamiento gratuitos y traslado al aeropuerto; confirmar horarios, recepción nocturna y tarifa concreta. El estacionamiento no figura como vigilado en la web oficial. No asumir custodia del Virtus ni traslado nocturno disponible sin acuerdo previo.",
+      "source": "Usuario y web oficial Hilton · 03 dic 2026",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hampton+Inn+by+Hilton+Silao+Aeropuerto+Bajio"
     }
   ],
@@ -556,7 +556,7 @@
       "name": "Loreto",
       "lat": 26.0128,
       "lng": -111.3433,
-      "description": "Oasis 17–19 pagado; confirmación final 17–18 pendiente. Coronado 18 por reservar.",
+      "description": "Oasis 17–19 confirmado y pagado. Tour Isla Coronados confirmado para el 18 a las 09:00.",
       "category": "Destino",
       "statusLabel": "Referencia"
     },
@@ -567,7 +567,7 @@
       "lng": -111.8320651,
       "description": "Referencia OSM de playa; propuesta condicionada para 17 dic. Acceso, tarifa y estacionamiento pendientes.",
       "category": "Naturaleza",
-      "statusLabel": "Propuesta17"
+      "statusLabel": "Propuesta 17"
     },
     {
       "id": "plaza-doradas",
@@ -595,8 +595,8 @@
       "lat": 26.0061295,
       "lng": -111.3391741,
       "category": "Hotel",
-      "statusLabel": "Pagado17–19 · confirmación17–18 pendiente",
-      "description": "Dos registros para ambas noches; confirmar continuidad de habitación y equipaje.",
+      "statusLabel": "Confirmado y pagado · 17–19",
+      "description": "Dos registros para ambas noches; desayunos incluidos. Confirmar continuidad de habitación y equipaje.",
       "sourceUrl": "https://hoteloasis.com/"
     },
     {
@@ -615,7 +615,7 @@
       "lat": 24.161194,
       "lng": -110.318436,
       "category": "Actividad",
-      "statusLabel": "Cita16dic10:45",
+      "statusLabel": "Cita 16 dic 10:45",
       "description": "Acceso de referencia; confirmar punto exacto con Baja Vice.",
       "sourceUrl": "https://www.openstreetmap.org/"
     },
@@ -625,7 +625,7 @@
       "lat": 26.724532,
       "lng": -111.908305,
       "category": "Naturaleza",
-      "statusLabel": "Propuesta17",
+      "statusLabel": "Propuesta 17",
       "description": "Visita breve propuesta; acceso y estacionamiento pendientes.",
       "sourceUrl": "https://www.openstreetmap.org/"
     },
@@ -635,7 +635,7 @@
       "lat": 26.7649923,
       "lng": -111.8881726,
       "category": "Naturaleza",
-      "statusLabel": "Propuesta17",
+      "statusLabel": "Propuesta 17",
       "description": "Punto norte del circuito propuesto, sin agregar Mulegé pueblo.",
       "sourceUrl": "https://www.openstreetmap.org/"
     },
@@ -645,7 +645,7 @@
       "lat": 23.450067,
       "lng": -110.225374,
       "category": "Destino",
-      "statusLabel": "Propuesta19",
+      "statusLabel": "Propuesta 19",
       "description": "Paseo corto condicionado al traslado, equipaje y llegada a El Mirador.",
       "sourceUrl": "https://www.openstreetmap.org/"
     },
@@ -655,8 +655,8 @@
       "lat": 23.4354314,
       "lng": -110.2330918,
       "category": "Comida",
-      "statusLabel": "Reservado · 19 dic16:30",
-      "description": "Mesa reservada16:30 para el atardecer17:38. Presupuesto para ambos$2,500; pago/anticipo no informado. Confirmar carta y estacionamiento.",
+      "statusLabel": "Reservado · 19 dic 16:30",
+      "description": "Mesa reservada 16:30 para el atardecer 17:38. Presupuesto para ambos $2,500; pago/anticipo no informado. Confirmar carta y estacionamiento.",
       "sourceUrl": "https://www.guaycura.com/restaurantes/el-mirador-restaurante"
     },
     {
@@ -665,8 +665,8 @@
       "lat": 26.117915,
       "lng": -111.2735184,
       "category": "Actividad",
-      "statusLabel": "Tour confirmado · cita pendiente",
-      "description": "Referencia aproximada de isla. Cita18dic09:00 en marina de Loreto al costado del restaurante Baja Mar, según usuario; no es coordenada exacta del embarque.",
+      "statusLabel": "Tour confirmado · 18 dic 09:00",
+      "description": "Referencia aproximada de isla. Cita 18 dic 09:00 en marina de Loreto al costado del restaurante Baja Mar, según usuario; no es coordenada exacta del embarque.",
       "sourceUrl": "https://www.openstreetmap.org/"
     }
   ],
@@ -691,7 +691,7 @@
     },
     {
       "id": "island",
-      "title": "Llevar equipo personal y preparar saldo$2,200 de Baja Vice",
+      "title": "Llevar equipo personal y preparar saldo $2,200 de Baja Vice",
       "active": true,
       "category": "Reservas y pagos"
     },
@@ -745,7 +745,7 @@
     },
     {
       "id": "plaza-doradas-payment",
-      "title": "Preparar pago$1,500 de Plaza Doradas y salida temprana del 16",
+      "title": "Preparar pago $1,500 de Plaza Doradas y salida temprana del 16",
       "active": true,
       "category": "Reservas y pagos"
     },
@@ -793,7 +793,7 @@
     },
     {
       "id": "loreto-tour18",
-      "title": "Coronados18: cita09:00 marina junto a Baja Mar; preparar saldo$2,880 y regreso aprox14:00; comprar brazaletes$260 aparte y confirmar neopreno",
+      "title": "Coronados 18: cita 09:00 marina junto a Baja Mar; preparar saldo $2,880 y regreso aprox 14:00; comprar brazaletes $260 aparte y confirmar neopreno",
       "active": true,
       "category": "Reservas y pagos"
     },
@@ -811,13 +811,13 @@
     },
     {
       "id": "sunday-choice",
-      "title": "Elegir domingo: Todos Santos, descanso o tour$4,600 según gasto y horarios",
+      "title": "Elegir domingo: Todos Santos, descanso o tour $4,600 según gasto y horarios",
       "active": true,
       "category": "Elegir juntos"
     },
     {
       "id": "bjx-night",
-      "title": "Decidir Hampton20–21 u otra alternativa cerca deBJX; cotizar y confirmar traslado nocturno/estacionamiento",
+      "title": "Decidir Hampton 20–21 u otra alternativa cerca deBJX; cotizar y confirmar traslado nocturno/estacionamiento",
       "active": true,
       "category": "Traslados y hoteles"
     },
@@ -835,7 +835,7 @@
     },
     {
       "id": "coronado-park",
-      "title": "Comprar brazaletes Coronados ahí mismo:$130 por persona,$260 ambos; no incluidos en tour",
+      "title": "Comprar brazaletes Coronados ahí mismo: $130 por persona, $260 ambos; no incluidos en tour",
       "active": true,
       "category": "Reservas y pagos"
     }
@@ -934,7 +934,7 @@
     {
       "date": "2026-12-02",
       "title": "Reordenación propuesta del 17–18 y combustible",
-      "detail": "A petición del usuario: BahíaConcepción pasa de propuesta 18 a 17; tourLoreto de 17 a mañana 18, aún sin operador/hora. Se conserva historial de fechas anteriores. Oasis 17–18 adicional solo propuesto;18–19 pagado se mantiene. SalirOne 07:00 tras desayuno sujeto a horario; ElRequesón solo si partenLoreto antes de las 13:30, regresar desdeplaya 15:30 y hotelantes de las 17:00. Mulegé con todaslasplayas no recomendado por tiempo. Nivel inicial del tanque desconocido; se añaden verificaciones y tres puntos candidatos de combustible con límites explícitos."
+      "detail": "A petición del usuario: Bahía Concepción pasa de propuesta 18 a 17; tourLoreto de 17 a mañana 18, aún sin operador/hora. Se conserva historial de fechas anteriores. Oasis 17–18 adicional solo propuesto;18–19 pagado se mantiene. SalirOne 07:00 tras desayuno sujeto a horario; El Requesón solo si partenLoreto antes de las 13:30, regresar desdeplaya 15:30 y hotelantes de las 17:00. Mulegé con todaslasplayas no recomendado por tiempo. Nivel inicial del tanque desconocido; se añaden verificaciones y tres puntos candidatos de combustible con límites explícitos."
     },
     {
       "date": "2026-12-02",
@@ -954,12 +954,12 @@
     {
       "date": "2026-12-02",
       "title": "Salida máxima 07:15 y circuito panorámico de playas del 17",
-      "detail": "Usuario endurece salida a carretera 07:15,4 h 30 base a Loreto y 20 min de combustible en Constitución; llegada base 12:05 sin demoras. Solicita Santispac, Escondida, Burro, Coyote, Requesón, Armenta y mirador de captura. Se preserva propuesta anterior en historial; nueva recomendación 3 playas con Requesón 30 min yotras 10, salidaLoreto 12:30/Requesón 16:00. Seis requieren 80 min de visita más accesos; Escondida no tiene acceso completo verificado por motor. Regreso estimado 18:15–18:45 puede superar máximo 60 nocturnos: no se valida circuito completo. No se modifica ninguna reserva."
+      "detail": "Usuario endurece salida a carretera 07:15, 4 h 30 base a Loreto y 20 min de combustible en Constitución; llegada base 12:05 sin demoras. Solicita Santispac, Escondida, Burro, Coyote, Requesón, Armenta y mirador de captura. Se preserva propuesta anterior en historial; nueva recomendación 3 playas con Requesón 30 min yotras 10, salidaLoreto 12:30/Requesón 16:00. Seis requieren 80 min de visita más accesos; Escondida no tiene acceso completo verificado por motor. Regreso estimado 18:15–18:45 puede superar máximo 60 nocturnos: no se valida circuito completo. No se modifica ninguna reserva."
     },
     {
       "date": "2026-12-02",
       "title": "Sitio compartido para elegir y celebrar",
-      "detail": "El usuario explica que el viaje es un regalo de cumpleaños y solicita visibilidad y oportunidad de elección para su acompañante. Regla permanente: fotos reales identificadas, tres alternativas comparables y elecciones explícitas; no tratar recomendaciones como decisiones tomadas. Se añaden cinco fotos con licencia CC BY-SA2.0 y créditos; Armenta sin foto verificada queda pendiente. Preferencias de galería solo locales y copiables, sin cambiar reservas ni itinerario oficial. Sin nombres de viajeros en sitio público."
+      "detail": "El usuario explica que el viaje es un regalo de cumpleaños y solicita visibilidad y oportunidad de elección para su acompañante. Regla permanente: fotos reales identificadas, tres alternativas comparables y elecciones explícitas; no tratar recomendaciones como decisiones tomadas. Se añaden cinco fotos con licencia CC BY-SA 2.0 y créditos; Armenta sin foto verificada queda pendiente. Preferencias de galería solo locales y copiables, sin cambiar reservas ni itinerario oficial. Sin nombres de viajeros en sitio público."
     },
     {
       "date": "2026-12-02",
@@ -968,108 +968,108 @@
     },
     {
       "date": "2026-12-02",
-      "title": "Oasis17–18 recibido; vistas limpias y seguimientoZar",
-      "detail": "Captura: Oasis17–18,2adultos,1noche estándar vista al mar,$2,320 total,$0pagado,$2,320saldo; correo dice pendiente de confirmación. Se registra reservado con confirmationPending, sin convertirlo en confirmado. Reservaciones/Presupuesto muestran solo confirmados o reservados, por fecha; propuestas, cancelados y pendientes no acreditados siguen en historial. Presupuesto real$24,792.18: pagado$18,772.18 y saldo$6,020; excluye Zar$1,443 cancelado y referencia de vuelo persona2$5,407. ReembolsoZar se sigue aparte:7días hábiles desde02dic, seguimiento11dic bajo cómputo lunes-viernes desde día siguiente. Alertas app: prueba02dic22 y seguimiento11dic09, America/Mexico_City; no modifican reservas."
+      "title": "Oasis 17–18 recibido; vistas limpias y seguimientoZar",
+      "detail": "Captura: Oasis 17–18,2 adultos,1 noche estándar vista al mar, $2,320 total, $0 pagado, $2,320 saldo; correo dice pendiente de confirmación. Se registra reservado con confirmationPending, sin convertirlo en confirmado. Reservaciones/Presupuesto muestran solo confirmados o reservados, por fecha; propuestas, cancelados y pendientes no acreditados siguen en historial. Presupuesto real $24,792.18: pagado $18,772.18 y saldo $6,020; excluye Zar $1,443 cancelado y referencia de vuelo persona 2$5,407. ReembolsoZar se sigue aparte: 7 días hábiles desde 02 dic, seguimiento 11 dic bajo cómputo lunes-viernes desde día siguiente. Alertas app: prueba 02 dic 22 y seguimiento 11 dic 09, America/Mexico_City; no modifican reservas."
     },
     {
       "date": "2026-12-02",
-      "title": "Pagos de Oasis y vuelos2; plan del sábado19",
-      "detail": "Usuario confirma Oasis17–18 pagado2320 y vuelospersona2 pagados5407. Pago no sustituye confirmación finalOasis ni permite copiar horarios del otro billete. Vuelos2 pasan a reservado como compra real, fechas/horarios pendientes. Presupuesto vigente30199.18,pagado26499.18,saldo3700. Usuario propone Todos Santos y El Mirador19, reserva prevista03dic; mesa16:30 sugerida y puesta17:38. Balandra comprado130 sigue opcional turno tarde, sin cancelar ni borrar. Plan principalLoreto–TodosSantos–Palmita–Mirador, nocturno20–30min haciaPalmita; alternativas de descanso o Balandra breve sinpaseo."
+      "title": "Pagos de Oasis y vuelos 2; plan del sábado 19",
+      "detail": "Usuario confirma Oasis 17–18 pagado 2320 y vuelos persona 2 pagados 5407. Pago no sustituye confirmación finalOasis ni permite copiar horarios del otro billete. Vuelos 2 pasan a reservado como compra real, fechas/horarios pendientes. Presupuesto vigente 30199.18, pagado 26499.18, saldo 3700. Usuario propone Todos Santos y El Mirador 19, reserva prevista 03 dic; mesa 16:30 sugerida y puesta 17:38. Balandra comprado 130 sigue opcional turno tarde, sin cancelar ni borrar. Plan principalLoreto–Todos Santos–Palmita–Mirador, nocturno 20–30 min haciaPalmita; alternativas de descanso o Balandra breve sinpaseo."
     },
     {
       "date": "2026-12-02",
       "title": "Vuelos conjuntos y limpieza de vistas actuales",
-      "detail": "Usuario confirma mismos vuelos y horarios para ambas personas. Se incorporan flightLegs iguales con evidencia explícita; pagos individuales5407 conservados sin duplicar gasto. Se resuelve pendiente de horarios persona2. Preparativos agrupa solo acciones vigentes y archiva duplicados; resumen usa datos actuales y decisiones principales separadas de bitácora completa. Mapa añade hoteles/destinos verificados y10trazadosOSRM; se elimina línea recta. Balandra opcional identificada. No se borran antecedentes."
+      "detail": "Usuario confirma mismos vuelos y horarios para ambas personas. Se incorporan flightLegs iguales con evidencia explícita; pagos individuales 5407 conservados sin duplicar gasto. Se resuelve pendiente de horarios persona 2. Preparativos agrupa solo acciones vigentes y archiva duplicados; resumen usa datos actuales y decisiones principales separadas de bitácora completa. Mapa añade hoteles/destinos verificados y 10 trazadosOSRM; se elimina línea recta. Balandra opcional identificada. No se borran antecedentes."
     },
     {
       "date": "2026-12-02",
       "title": "Oasis confirmado y vuelos unificados en itinerario",
-      "detail": "Usuario confirma recepción de confirmación hotelera Oasis17–18. Se actualiza a confirmado/pagado, se resuelve pendiente y archiva preparativo de confirmación. Se unifican visualmente vuelos compartidos sin alterar los dos registros contables. Se oculta sección vacía de registros sin fecha. Cambios locales: usuario pide no publicar todavía."
+      "detail": "Usuario confirma recepción de confirmación hotelera Oasis 17–18. Se actualiza a confirmado/pagado, se resuelve pendiente y archiva preparativo de confirmación. Se unifican visualmente vuelos compartidos sin alterar los dos registros contables. Se oculta sección vacía de registros sin fecha. Cambios locales: usuario pide no publicar todavía."
     },
     {
       "date": "2026-12-02",
       "title": "Día 16 en orden cronológico",
-      "detail": "Salida y One como ruta principal, después tour Baja Vice, regreso habitual17:30 en tarjeta propia y cena al final. MANGLE queda como referencia de respaldo sin desplegables ni tarjeta de reserva. Zar adicional y bloque sin fecha retirados del itinerario, conservados en historial. Prioridad cena: Piccolo Pomodoro, Dulce Romero, Claros Fish; enlaces Google Maps de búsqueda por nombre/dirección para consultar ficha y menús. Sin publicar por instrucción del usuario."
+      "detail": "Salida y One como ruta principal, después tour Baja Vice, regreso habitual 17:30 en tarjeta propia y cena al final. MANGLE queda como referencia de respaldo sin desplegables ni tarjeta de reserva. Zar adicional y bloque sin fecha retirados del itinerario, conservados en historial. Prioridad cena: Piccolo Pomodoro, Dulce Romero, Claros Fish; enlaces Google Maps de búsqueda por nombre/dirección para consultar ficha y menús. Sin publicar por instrucción del usuario."
     },
     {
       "date": "2026-12-02",
       "title": "Itinerario del 17 simplificado",
-      "detail": "Línea de tiempo única: desayuno, salida máxima07:15, gasolina, Oasis, playas, regreso16 y cena. EstanciaOasis17–19 en una tarjeta confirmada/pagada por4321, sin unir registros contables ni dar cena por pagada. Horas propuestas identificadas; check-in exacto desconocido no equivale a fecha sin confirmar. Rutas, alternativas y combustible bajo consulta plegada. Usuario autoriza publicar todos los cambios acumulados."
+      "detail": "Línea de tiempo única: desayuno, salida máxima 07:15, gasolina, Oasis, playas, regreso 16 y cena. EstanciaOasis 17–19 en una tarjeta confirmada/pagada por 4321, sin unir registros contables ni dar cena por pagada. Horas propuestas identificadas; check-in exacto desconocido no equivale a fecha sin confirmar. Rutas, alternativas y combustible bajo consulta plegada. Usuario autoriza publicar todos los cambios acumulados."
     },
     {
       "date": "2026-12-02",
-      "title": "Coronados18 y cena Zopilote",
-      "detail": "Página oficial consultada02dic:1600porpersona, alimentos/bebidas/equipo y neopreno invierno; salida09/regreso13:30–14:30 orientativos. Parque110 publicado porpersona separado, vigencia por confirmar. No se confirma reserva/pago. Día18 en secuencia cronológica, Oasis pagado, regreso propio y paseo flexible. Usuario pide conservar solo Zopilote como opción de cena; MiLoreto/Oasis archivados active:false. Se añade GoogleMaps y enlace oficial restaurante."
+      "title": "Coronados 18 y cena Zopilote",
+      "detail": "Página oficial consultada 02 dic: 1600 por persona, alimentos/bebidas/equipo y neopreno invierno; salida 09/regreso 13:30–14:30 orientativos. Parque 110 publicado por persona separado, vigencia por confirmar. No se confirma reserva/pago. Día 18 en secuencia cronológica, Oasis pagado, regreso propio y paseo flexible. Usuario pide conservar solo Zopilote como opción de cena; Mi Loreto/Oasis archivados active: false. Se añade Google Maps y enlace oficial restaurante."
     },
     {
       "date": "2026-12-02",
       "title": "Presupuesto estimado de tour y gasolina",
-      "detail": "Se agregan estimaciones separadas de reservas: Coronados3200 para2, parque220 publicado porconfirmar y gasolinareserva3000. Gasolina:1400km de planificación (base calculada1244.05km más provisión no medida), Magna25/L aportado porusuario, base13km/L/rango12–15 supuestos, costo base2692.31/rango2333.33–2916.67. No cambia pagado26499.18 ni saldo confirmado3700. Proyección parcial36619.18, sin comidas/peajes/otros gastos."
+      "detail": "Se agregan estimaciones separadas de reservas: Coronados 3200 para 2, parque 220 publicado por confirmar y gasolinareserva 3000. Gasolina: 1400 km de planificación (base calculada 1244.05 km más provisión no medida), Magna 25/L aportado porusuario, base 13 km/L/rango 12–15 supuestos, costo base 2692.31/rango 2333.33–2916.67. No cambia pagado 26499.18 ni saldo confirmado 3700. Proyección parcial 36619.18, sin comidas/peajes/otros gastos."
     },
     {
       "date": "2026-12-02",
       "title": "Comidas presupuestadas y cierre del viaje ordenado",
-      "detail": "Usuario2500k interpretado2500MXN Mirador,1000 cenaLaPaz16 y1500 bolsa totalOasis, sin multiplicar por noches. Proyección41619.18. Días19/20 cronológicos; ballenas solo antecedente no confirmado. Palmita–SJD motor101.28km/83.52min, margen105–120 más30–45gas/acceso, salida12 propuesta ydevolución15confirmada. Endpoint aproximado aeropuerto no sucursal. Se simplifican textos técnicos OSM a Ver ruta/tiempo estimado sin tráfico."
+      "detail": "Usuario 2500 k interpretado 2500 MXN Mirador,1000 cenaLaPaz 16 y 1500 bolsa totalOasis, sin multiplicar por noches. Proyección 41619.18. Días 19/20 cronológicos; ballenas solo antecedente no confirmado. Palmita–SJD motor 101.28 km/83.52 min, margen 105–120 más 30–45 gas/acceso, salida 12 propuesta ydevolución 15 confirmada. Endpoint aproximado aeropuerto no sucursal. Se simplifican textos técnicos OSM a Ver ruta/tiempo estimado sin tráfico."
     },
     {
       "date": "2026-12-02",
       "title": "Traslado Aguascalientes a BJX",
-      "detail": "GAP149/día×6=894. Virtus2026reserva600:320km/15kmLsupuesto×25=533.33. CentroAGS a parkingGAP148051.8m/6501.8s,plan3h+30minparking:salida11,terminal14:30,vuelo16:39. Regreso20tras20:34 supera60nocturnos: pendiente resolver sin inventar hotel. Proyección43113.18. Alerta15dic10:30."
+      "detail": "GAP 149/día×6=894. Virtus 2026 reserva 600:320 km/15 kmLsupuesto×25=533.33. CentroAGS a parkingGAP 148051.8 m/6501.8 s, plan 3 h+30 minparking: salida 11, terminal 14:30, vuelo 16:39. Regreso 20 tras 20:34 supera 60 nocturnos: pendiente resolver sin inventar hotel. Proyección 43113.18. Alerta 15 dic 10:30."
     },
     {
       "date": "2026-12-02",
       "title": "Qué llevar y casetas",
-      "detail": "Se añade secciónQué llevar con lista práctica porcategorías y checks locales independientes dePreparativos. FuentesVolaris/operadorCoronados consultadas02dic. RCO noviembreautos182Encarnación+192León=374corredor,748ida/vuelta; accesosBJX porvalidar. CAPUFE30novSJD–SanJosé52/SanJosé–CSL95/SJD–CSL120 segúnrecorrido. Provisiónpeajes1100sinpagos; proyección44213.18. No confundir enlaceElMangle conparkingMANGLE. No se afirman rutas libres con tiempos de cuota."
+      "detail": "Se añade secciónQué llevar con lista práctica porcategorías y checks locales independientes dePreparativos. FuentesVolaris/operadorCoronados consultadas 02 dic. RCO noviembreautos 182 Encarnación+192 León=374 corredor,748 ida/vuelta; accesosBJX porvalidar. CAPUFE 30 novSJD–SanJosé 52/SanJosé–CSL 95/SJD–CSL 120 segúnrecorrido. Provisiónpeajes 1100 sinpagos; proyección 44213.18. No confundir enlaceElMangle conparkingMANGLE. No se afirman rutas libres con tiempos de cuota."
     },
     {
       "date": "2026-12-02",
       "title": "Tour dominical opcional sujeto al gasto",
-      "detail": "Usuario informa4600paraambos tourLosCabos20. Se registra propuesto/opcional, sin reserva/pago ni operador/actividad exacta inferida. Antecedente jorobada conservado en nota. Presupuesto principal44213.18 no suma opcional; escenario con tour48813.18. Revisar gasto15–19 ycompatibilidadhoraria antes dereservar."
+      "detail": "Usuario informa 4600 paraambos tourLosCabos 20. Se registra propuesto/opcional, sin reserva/pago ni operador/actividad exacta inferida. Antecedente jorobada conservado en nota. Presupuesto principal 44213.18 no suma opcional; escenario con tour 48813.18. Revisar gasto 15–19 ycompatibilidadhoraria antes dereservar."
     },
     {
       "date": "2026-12-02",
       "title": "Todos Santos como alternativa dominical",
-      "detail": "Usuario propone paseo20antesSJD. Tresopciones:TodosSantos09:30–11, descansoPalmita o tour4600 sujeto presupuesto/horarios. MuseoHistoriaRegional SIC publica sáb/dom08–15; apertura20dic/tarifa pendientes. Plazamisiónteatroexterior ygalerías/café alternativas cercanas. Equipaje solo bajo custodiaautorizadahotel; regresohotel11:30/salida12 mantieneplanbase. RutaTodos–SJD110908.8m/5579.4s, endpointaproximado noÁlamoexacto. No se combinan paseo+tour."
+      "detail": "Usuario propone paseo 20 antesSJD. Tresopciones: Todos Santos 09:30–11, descansoPalmita o tour 4600 sujeto presupuesto/horarios. MuseoHistoriaRegional SIC publica sáb/dom 08–15; apertura 20 dic/tarifa pendientes. Plazamisiónteatroexterior ygalerías/café alternativas cercanas. Equipaje solo bajo custodiaautorizadahotel; regresohotel 11:30/salida 12 mantieneplanbase. RutaTodos–SJD 110908.8 m/5579.4 s, endpointaproximado noÁlamoexacto. No se combinan paseo+tour."
     },
     {
       "date": "2026-12-02",
       "title": "Totales visibles y pendientes reconciliados",
-      "detail": "Se muestran encabezados comunes con principal44213.18 yconopcional48813.18 enResumen/Presupuesto/Decisiones/domingo. Cálculo compartido desde reservas+estimaciones evita divergencias. Pendientes reales reconciliados:Zar,Coronados,Mirador,regresoBJX,pagos3700,condicioneshoteles,logísticaauto yeleccióndomingo. Oasisconfirmado yvuelosresueltos no reabiertos. Presupuesto parcial, gastos sinimportes siguen listados."
+      "detail": "Se muestran encabezados comunes con principal 44213.18 yconopcional 48813.18 enResumen/Presupuesto/Decisiones/domingo. Cálculo compartido desde reservas+estimaciones evita divergencias. Pendientes reales reconciliados: Zar, Coronados, Mirador, regresoBJX, pagos 3700, condicioneshoteles, logísticaauto yeleccióndomingo. Oasisconfirmado yvuelosresueltos no reabiertos. Presupuesto parcial, gastos sinimportes siguen listados."
     },
     {
       "date": "2026-12-02",
       "title": "Cuánto falta desembolsar",
-      "detail": "Presupuesto destaca17714sinopcional y22314contourdomingo. Diferencia desglosada:3700reservasporpagar +14014gastosprevistos +4600opcional. Grupos14014:Coronadosparque3420,gasolina3600,comidas5000,parking894,casetas1100. Cálculosderivadosderegis­tro­syestimaciones, sinpagosnuevos. Se reemplaza etiquetaambigua saldo real por Reservas por pagar."
+      "detail": "Presupuesto destaca 17714 sinopcional y 22314 contourdomingo. Diferencia desglosada: 3700 reservasporpagar +14014 gastosprevistos +4600 opcional. Grupos 14014:Coronadosparque 3420, gasolina 3600, comidas 5000, parking 894, casetas 1100. Cálculosderivadosderegis­tro­syestimaciones, sinpagosnuevos. Se reemplaza etiquetaambigua saldo real por Reservas por pagar."
     },
     {
       "date": "2026-12-03",
       "title": "Navegación móvil y ubicaciones",
-      "detail": "TarjetasResumen abren sección relacionada; Antesdesalir pasa aPreparativos, conteos identifican accioneslocales. Se archiva agrupadorduplicado logísticaÁlamoBJX sin dartrámitesporhechos. Botónvolverarriba,navegacióninferiormóvil,safeareaSafari,menúdesplazable yobjetivostáctiles44px. GoogleMapsdehoteles/restaurantes mediantebúsquedas públicas pornombre/lugar, no fichas exactas inventadas. Presupuesto sin cambios."
+      "detail": "TarjetasResumen abren sección relacionada; Antesdesalir pasa aPreparativos, conteos identifican accioneslocales. Se archiva agrupadorduplicado logísticaÁlamoBJX sin dartrámitesporhechos. Botónvolverarriba, navegacióninferiormóvil, safeareaSafari, menúdesplazable yobjetivostáctiles 44 px. GoogleMapsdehoteles/restaurantes mediantebúsquedas públicas pornombre/lugar, no fichas exactas inventadas. Presupuesto sin cambios."
     },
     {
       "date": "2026-12-03",
       "title": "Desayuno Oasis incluido y Armenta retirada",
-      "detail": "Usuario confirma desayuno incluido enOasis ambas mañanas18/19. Se incorpora areservas, resumen e itinerario; horarios desconocidos siguenporconfirmar, enespecialsalida07:15del19. Armenta se retira de galería, alternativas y rutas visibles conactive:false, conservando antecedentes. No se altera presupuesto: desayunos incluidos sin cargo adicional informado."
+      "detail": "Usuario confirma desayuno incluido en Oasis ambas mañanas 18/19. Se incorpora areservas, resumen e itinerario; horarios desconocidos siguenporconfirmar, enespecialsalida 07:15 del 19. Armenta se retira de galería, alternativas y rutas visibles conactive: false, conservando antecedentes. No se altera presupuesto: desayunos incluidos sin cargo adicional informado."
     },
     {
       "date": "2026-12-03",
-      "title": "El Mirador reservado19 a16:30",
-      "detail": "Usuario informa reserva sábado19dic16:30BCS. Statusreservado sin inventar pago,anticipo o preciofinal. Amountnull/pagodesconocido; bolsa2500estimada se mantiene sin duplicar. Pendientereservarresuelto ypreparativoarchivado. Resumen, itinerario19,reservaciones ypresupuesto actualizados. Coronados sigueporreservar."
+      "title": "El Mirador reservado 19 a 16:30",
+      "detail": "Usuario informa reserva sábado 19 dic 16:30 BCS. Statusreservado sin inventar pago, anticipo o preciofinal. Amountnull/pagodesconocido; bolsa 2500 estimada se mantiene sin duplicar. Pendientereservarresuelto ypreparativoarchivado. Resumen, itinerario 19, reservaciones ypresupuesto actualizados. Coronados sigueporreservar."
     },
     {
       "date": "2026-12-03",
       "title": "Hampton opcional y nueva identidad visual",
-      "detail": "Usuario proponeHamptonSilaoAeropuertoBajío20–21paradescanso. Propuesto/no pagado/precionull, no se suma. Hilton anunciaubicación4kmdelaeropuerto,desayuno/parking/shuttlegratuitos; horarios,custodia ytarifaconcreta porconfirmar. Resumen,itinerario20,pendientes ypresupuesto lo identifican. Mirador sigue reservado19dic16:30 con GoogleMaps; pendientesresueltos soloenarchivo. DiseñoBCS turquesa,mar,arena,coral; fotoRequesónconlicenciaexistente, móvilprimero ysafeareasiOS."
+      "detail": "Usuario proponeHamptonSilaoAeropuertoBajío 20–21 paradescanso. Propuesto/no pagado/precionull, no se suma. Hilton anunciaubicación 4 kmdelaeropuerto, desayuno/parking/shuttlegratuitos; horarios, custodia ytarifaconcreta por confirmar. Resumen, itinerario 20, pendientes ypresupuesto lo identifican. Mirador sigue reservado 19 dic 16:30 con Google Maps; pendientesresueltos soloenarchivo. DiseñoBCS turquesa, mar, arena, coral; fotoRequesónconlicenciaexistente, móvilprimero ysafeareasiOS."
     },
     {
       "date": "2026-12-03",
       "title": "Aqua Splash y bitácora costera cálida",
-      "detail": "Usuario elige Aqua Splash PANTONE14-4812. Anuncio oficialPantone01dic2026 verificado enbúsqueda. Aplicación web usa#86CED1 como aproximación visual sRGB, no equivalenciacertificadaimpresión. Paleta aqua,crema,coral,oliva y tintaoscura. Portadafotográfica estilo postal, jerarquía tipográfica cálida ytarjetas accionables diferenciadas; heroantesavisoelección. PWAicon/theme-color alineados; iOSsafeareas,navegación yestados permanecen. Datos,pagos yreservas sin cambios."
+      "detail": "Usuario elige Aqua Splash PANTONE 14-4812. Anuncio oficialPantone 01 dic 2026 verificado enbúsqueda. Aplicación web usa#86 CED 1 como aproximación visual sRGB, no equivalenciacertificadaimpresión. Paleta aqua, crema, coral, oliva y tintaoscura. Portadafotográfica estilo postal, jerarquía tipográfica cálida ytarjetas accionables diferenciadas; heroantesavisoelección. PWAicon/theme-color alineados; iOSsafeareas, navegación yestados permanecen. Datos, pagos yreservas sin cambios."
     },
     {
       "date": "2026-12-04",
       "title": "Zar reembolsado y nuevo operador para Coronados",
-      "detail": "Usuario confirma reembolso Zar recibido; se cierra pendiente y elimina alerta del11dic. Pago histórico conservado y presupuesto vigente sin doble descuento. Fecha exacta del abono no informada. Sea and Land no responde según usuario y queda en evaluación; Coronados18 sigue sin reservar/pagar. Se comparan tres alternativas desde sitios oficiales, sin asumir disponibilidad ni seguridad verificada. Oferta y plan previos conservados en historial."
+      "detail": "Usuario confirma reembolso Zar recibido; se cierra pendiente y elimina alerta del 11 dic. Pago histórico conservado y presupuesto vigente sin doble descuento. Fecha exacta del abono no informada. Sea and Land no responde según usuario y queda en evaluación; Coronados 18 sigue sin reservar/pagar. Se comparan tres alternativas desde sitios oficiales, sin asumir disponibilidad ni seguridad verificada. Oferta y plan previos conservados en historial."
     },
     {
       "date": "2026-12-04",
@@ -1079,52 +1079,52 @@
     {
       "date": "2026-12-04",
       "title": "Coronados confirmado y anticipo pagado",
-      "detail": "Captura del usuario confirma18dic, dos personas,total3200,pagado320,saldo2880. Sin identificadores privados. Se cierra reserva pendiente; nueva acción logística para cita/muelle/parque/neopreno/clima. Estimación3200 sustituida por reserva real para evitar duplicación; parque220 sigue provisional. Presupuesto real33399.18,pagado26819.18,saldos6580; proyección principal44213.18 y opcional48813.18 sin cambio. Antecedente de propuesta: {\"id\": \"loreto-tour\", \"title\": \"Isla Coronados · operador por elegir\", \"kind\": \"tour\", \"status\": \"propuesto\", \"payment\": \"desconocido\", \"amount\": null, \"start\": \"2026-12-18\", \"end\": null, \"time\": null, \"place\": \"Loreto\", \"note\": \"Propuesta para la mañana del 18; sin reserva, pago ni horario confirmado. El 4 dic el usuario informa falta de respuesta de Sea and Land y desconfianza: queda en evaluación, no como operador elegido. Oferta anterior conservada solo como referencia histórica; sus horarios e inclusiones no se trasladan a otras empresas. Confirmar cotización para dos, parque, neopreno, condiciones meteorológicas y reembolso antes de pagar. La ruta Oasis–marina es provisional hasta conocer el encuentro real. Fecha anterior propuesta: 17 dic, trasladada al 18.\", \"source\": \"Usuario · 04 dic 2026; oferta histórica Sea and Land consultada 02 dic\", \"publicOffer\": {\"operator\": \"Loreto Sea and Land Tours\", \"plannedBookingOn\": \"2026-12-03\", \"sourceUrl\": \"https://www.toursloreto.com/es/isla-coronados/\", \"checkedOn\": \"2026-12-02\", \"referenceDepartureTime\": \"09:00\", \"referenceReturnWindow\": \"13:30–14:30\", \"referencePricePerPerson\": 1600, \"note\": \"Referencia histórica de Sea and Land, no cotización vigente de otro operador. $3,200 para dos + $220 de parque por verificar. Operador en evaluación por falta de respuesta reportada por el usuario. No hay reserva ni pago.\"}} Estimación archivada: {\"id\": \"coronado-estimate\", \"title\": \"Coronados · dos personas\", \"amount\": 3200, \"note\": \"Provisión histórica $3,200 para dos; operador por elegir. No es cotización de las alternativas ni deuda. Recalcular al recibir precio final.\", \"sourceUrl\": \"https://www.toursloreto.com/es/isla-coronados/\", \"checkedOn\": \"2026-12-02\"}"
+      "detail": "Captura del usuario confirma 18 dic, dos personas, total 3200, pagado 320, saldo 2880. Sin identificadores privados. Se cierra reserva pendiente; nueva acción logística para cita/muelle/parque/neopreno/clima. Estimación 3200 sustituida por reserva real para evitar duplicación; parque 220 sigue provisional. Presupuesto real 33399.18, pagado 26819.18, saldos 6580; proyección principal 44213.18 y opcional 48813.18 sin cambio. Antecedente de propuesta: {\"id\": \"loreto-tour\", \"title\": \"Isla Coronados · operador por elegir\", \"kind\": \"tour\", \"status\": \"propuesto\", \"payment\": \"desconocido\", \"amount\": null, \"start\": \"2026-12-18\", \"end\": null, \"time\": null, \"place\": \"Loreto\", \"note\": \"Propuesta para la mañana del 18; sin reserva, pago ni horario confirmado. El 4 dic el usuario informa falta de respuesta de Sea and Land y desconfianza: queda en evaluación, no como operador elegido. Oferta anterior conservada solo como referencia histórica; sus horarios e inclusiones no se trasladan a otras empresas. Confirmar cotización para dos, parque, neopreno, condiciones meteorológicas y reembolso antes de pagar. La ruta Oasis–marina es provisional hasta conocer el encuentro real. Fecha anterior propuesta: 17 dic, trasladada al 18.\", \"source\": \"Usuario · 04 dic 2026; oferta histórica Sea and Land consultada 02 dic\", \"publicOffer\": {\"operator\": \"Loreto Sea and Land Tours\", \"plannedBookingOn\": \"2026-12-03\", \"sourceUrl\": \"https://www.toursloreto.com/es/isla-coronados/\", \"checkedOn\": \"2026-12-02\", \"referenceDepartureTime\": \"09:00\", \"referenceReturnWindow\": \"13:30–14:30\", \"referencePricePerPerson\": 1600, \"note\": \"Referencia histórica de Sea and Land, no cotización vigente de otro operador. $3,200 para dos + $220 de parque por verificar. Operador en evaluación por falta de respuesta reportada por el usuario. No hay reserva ni pago.\"}} Estimación archivada: {\"id\": \"coronado-estimate\", \"title\": \"Coronados · dos personas\", \"amount\": 3200, \"note\": \"Provisión histórica $3,200 para dos; operador por elegir. No es cotización de las alternativas ni deuda. Recalcular al recibir precio final.\", \"sourceUrl\": \"https://www.toursloreto.com/es/isla-coronados/\", \"checkedOn\": \"2026-12-02\"}"
     },
     {
       "date": "2026-12-04",
-      "title": "Cita Coronados09:00 junto a Baja Mar",
-      "detail": "Usuario confirma09:00 en marina de Loreto, costado del restaurante Baja Mar. Salida08:15 de Oasis propuesta con ruta genérica a marina913m/20–25min+10acceso y llegada objetivo08:50; tramo exacto hasta restaurante sin cálculo verificado. Confirmar desayuno temprano/resguardo y acceso final. Regreso pendiente. Sin cambios financieros."
+      "title": "Cita Coronados 09:00 junto a Baja Mar",
+      "detail": "Usuario confirma 09:00 en marina de Loreto, costado del restaurante Baja Mar. Salida 08:15 de Oasis propuesta con ruta genérica a marina 913 m/20–25 min+10 acceso y llegada objetivo 08:50; tramo exacto hasta restaurante sin cálculo verificado. Confirmar desayuno temprano/resguardo y acceso final. Regreso pendiente. Sin cambios financieros."
     },
     {
       "date": "2026-12-04",
-      "title": "Regreso aproximado de Coronados14:00",
-      "detail": "Usuario informa regreso aproximado14:00 del18dic, horaBCS. Sustituye pendiente de hora de regreso; no se presenta como garantía. Planear caminata20–25min y margen de desembarque hastaOasis, llegada orientativa14:30–14:45 condicionada. Sin cambios financieros."
+      "title": "Regreso aproximado de Coronados 14:00",
+      "detail": "Usuario informa regreso aproximado 14:00 del 18 dic, horaBCS. Sustituye pendiente de hora de regreso; no se presenta como garantía. Planear caminata 20–25 min y margen de desembarque hastaOasis, llegada orientativa 14:30–14:45 condicionada. Sin cambios financieros."
     },
     {
       "date": "2026-12-04",
-      "title": "Brazaletes Coronados130 por persona, compra pendiente",
-      "detail": "Usuario confirma compra ahí mismo y costo130por persona/260ambos, fuera del tour. Sustituye estimación anterior110por persona/220ambos; +40 al presupuesto, sin inventar pago ni duplicar Balandra19. Principal44253.18/opcional48853.18; pagos vigentes26819.18 y saldoreservas6580sin cambios; gastosprevistos10854, dinero restante17434/22034."
+      "title": "Brazaletes Coronados 130 por persona, compra pendiente",
+      "detail": "Usuario confirma compra ahí mismo y costo 130 por persona/260 ambos, fuera del tour. Sustituye estimación anterior 110 por persona/220 ambos; +40 al presupuesto, sin inventar pago ni duplicar Balandra 19. Principal 44253.18/opcional 48853.18; pagos vigentes 26819.18 y saldoreservas 6580 sin cambios; gastosprevistos 10854, dinero restante 17434/22034."
     },
     {
       "date": "2026-12-04",
-      "title": "Tres opciones tarde18 con costos y Maps",
-      "detail": "Usuario solicita opciones de vinos/playa, enlaces e impacto en resumen/itinerario/presupuesto. WineCellar cartaoficial295tabla+2copas150=595sinpropina/taxi, no cenacompleta. PlayaNopolóacceso/ruta/estacionamientopendientes. CentroZopilote conserva rutapeatonalcalculada. No se suman alternativas ni se inventa bolsa; todas fuera del total hasta elección. Preferencia local no sincronizada ni modifica reservas. TermalesSanCosme fuera del plan de tarde. Antecedente de itinerario: [{\"time\": \"Después del regreso · flexible\", \"title\": \"Descanso y paseo por Loreto\", \"detail\": \"Descansar en Oasis y, si apetece, caminar por misión, plaza y malecón. Oasis → misión: prever 25–30 min a pie por trayecto. El museo cierra a las 15:00 según la referencia consultada; no contar con visitarlo después del tour.\"}, {\"time\": \"18:00–19:00 · propuesta\", \"title\": \"Cena en Zopilote Brewing\", \"detail\": \"Única alternativa de cena mostrada. Desde Oasis: 1.34 km, reservar 22–27 min a pie por trayecto. Consultar carta y apertura; elegir taxi si el cansancio o las condiciones del regreso lo aconsejan.\"}]"
+      "title": "Tres opciones tarde 18 con costos y Maps",
+      "detail": "Usuario solicita opciones de vinos/playa, enlaces e impacto en resumen/itinerario/presupuesto. Wine Cellar cartaoficial 295 tabla+2 copas 150=595 sinpropina/taxi, no cenacompleta. PlayaNopolóacceso/ruta/estacionamientopendientes. CentroZopilote conserva rutapeatonalcalculada. No se suman alternativas ni se inventa bolsa; todas fuera del total hasta elección. Preferencia local no sincronizada ni modifica reservas. TermalesSanCosme fuera del plan de tarde. Antecedente de itinerario: [{\"time\": \"Después del regreso · flexible\", \"title\": \"Descanso y paseo por Loreto\", \"detail\": \"Descansar en Oasis y, si apetece, caminar por misión, plaza y malecón. Oasis → misión: prever 25–30 min a pie por trayecto. El museo cierra a las 15:00 según la referencia consultada; no contar con visitarlo después del tour.\"}, {\"time\": \"18:00–19:00 · propuesta\", \"title\": \"Cena en Zopilote Brewing\", \"detail\": \"Única alternativa de cena mostrada. Desde Oasis: 1.34 km, reservar 22–27 min a pie por trayecto. Consultar carta y apertura; elegir taxi si el cansancio o las condiciones del regreso lo aconsejan.\"}]"
     },
     {
       "date": "2026-12-04",
-      "title": "Opciones breves de comida del18",
-      "detail": "Usuario solicita publicar Orlando’s, MiLoreto y delCarmenOasis con GoogleMaps. Trespropuestas sinreservas ni pagos: Orlando’s referencia440dos conrefrescos deZonaTuristica,MiLoreto totalpendiente y rutaexistente1.54km25–30min, Oasis sintraslado/bolsaexistente. Elegir comida o cena segúnpicnic, no sumartodas ni duplicarbolsa. Fuentes consultadas04dic: https://www.zonaturistica.com/restaurantes/baja-california-sur/loreto/orlandos ; https://www.tripadvisor.es/Restaurant_Review-g150772-d8733622-Reviews-Mi_Loreto-Loreto_Baja_California.html ; https://hoteloasis.com/restaurante/ . Presupuesto sin cambios."
+      "title": "Opciones breves de comida del 18",
+      "detail": "Usuario solicita publicar Orlando’s, Mi Loreto y delCarmenOasis con Google Maps. Trespropuestas sinreservas ni pagos: Orlando’s referencia 440 dos conrefrescos deZonaTuristica, Mi Loreto totalpendiente y rutaexistente 1.54 km 25–30 min, Oasis sintraslado/bolsaexistente. Elegir comida o cena segúnpicnic, no sumartodas ni duplicarbolsa. Fuentes consultadas 04 dic: https://www.zonaturistica.com/restaurantes/baja-california-sur/loreto/orlandos ; https://www.tripadvisor.es/Restaurant_Review-g150772-d8733622-Reviews-Mi_Loreto-Loreto_Baja_California.html ; https://hoteloasis.com/restaurante/ . Presupuesto sin cambios."
     },
     {
       "date": "2026-12-04",
       "title": "Hoy, próxima cita y calendario para iPhone",
-      "detail": "Usuario autoriza mejoras de navegación. Hoy usa fechaBCS y permite vista previa15–20. Próximas citas derivan reservas vigentes, vuelos conjuntos sin duplicar y salidas propuestas separadas. CalendarioUTC .ics conavisos1día/1hora,planesoptin,TENTATIVE; fechasdesconocidas noexportadas. Archivos no activanpush ni confirman importación; prueba5min yguíaApple. No modifica reservas ni presupuesto."
+      "detail": "Usuario autoriza mejoras de navegación. Hoy usa fechaBCS y permite vista previa 15–20. Próximas citas derivan reservas vigentes, vuelos conjuntos sin duplicar y salidas propuestas separadas. CalendarioUTC .ics conavisos 1 día/1 hora, planesoptin, TENTATIVE; fechasdesconocidas noexportadas. Archivos no activanpush ni confirman importación; prueba 5 min yguíaApple. No modifica reservas ni presupuesto."
     },
     {
       "date": "2026-12-04",
       "title": "Itinerario compacto y avisos manuales",
-      "detail": "Usuario confirma prueba de aviso funcionó y autoriza itinerario compacto/lista configuraciónmanual. Hora,actividad,Maps ysaldo visibles; logística yfuentes en desplegables; detallescompletos preservados. Siete avisospropuestos15minantesdesalidas con equivalenciasBCS/centro, sin crearalarmas. Urgente perteneceaRecordatoriosiOS26.2+,noCalendario ni prioridadalta; usuario activa yprueba. No cambianreservas,pagos ni total."
+      "detail": "Usuario confirma prueba de aviso funcionó y autoriza itinerario compacto/lista configuraciónmanual. Hora, actividad, Maps ysaldo visibles; logística yfuentes en desplegables; detallescompletos preservados. Siete avisospropuestos 15 minantesdesalidas con equivalenciasBCS/centro, sin crearalarmas. Urgente perteneceaRecordatoriosiOS 26.2+, noCalendario ni prioridadalta; usuario activa yprueba. No cambianreservas, pagos ni total."
     },
     {
       "date": "2026-12-04",
       "title": "Mis avisos personales en el navegador",
-      "detail": "Usuario acepta guardar avisos desdeitinerario yreunirlosenMisavisos. Estado localporconfigurar/configuradosegúnmarca manual; no crea alarmas ni se sincroniza. Catálogo14:7citascon1hantes y7salidaspropuestascon15minantes. Se permiteguardarsalidaycita aunque coincidaaviso; no duplicamismoID. Cambiosdehora/zona/título invalidanmarca configurada. Quitarweb no elimina iPhone. Sin cambiosreservas/pagos/presupuesto."
+      "detail": "Usuario acepta guardar avisos desdeitinerario yreunirlosenMisavisos. Estado localporconfigurar/configuradosegúnmarca manual; no crea alarmas ni se sincroniza. Catálogo 14:7 citascon 1 hantes y 7 salidaspropuestascon 15 minantes. Se permiteguardarsalidaycita aunque coincidaaviso; no duplicamismoID. Cambiosdehora/zona/título invalidanmarca configurada. Quitarweb no elimina iPhone. Sin cambiosreservas/pagos/presupuesto."
     },
     {
       "date": "2026-12-04",
       "title": "Estado offline y pagos por día",
-      "detail": "Usuario autoriza estadooffline visible yPorpagarhoy. Caché secomprueba paraHTML/JS/CSS deversiónabierta; no garantizar mapas/externos ni permanenciaalmacenamiento. Pruebamodoavión marcada porusuario diferenciada de cache. Saldos se asocian al iniciodelaactividad para preparar, no fecha contractual decobro. Previsiones18parque260,16cena1000,19Mirador2500 y20opcional4600; gasolina/casetas/Oasis/BJX quedan compartidas sin duplicación ni reparto inventado. Pagado/proyeccionesglobales intactos."
+      "detail": "Usuario autoriza estadooffline visible yPorpagarhoy. Caché secomprueba paraHTML/JS/CSS deversiónabierta; no garantizar mapas/externos ni permanenciaalmacenamiento. Pruebamodoavión marcada porusuario diferenciada de cache. Saldos se asocian al iniciodelaactividad para preparar, no fecha contractual decobro. Previsiones 18 parque 260,16 cena 1000,19 Mirador 2500 y 20 opcional 4600; gasolina/casetas/Oasis/BJX quedan compartidas sin duplicación ni reparto inventado. Pagado/proyeccionesglobales intactos."
     }
   ],
   "timeNotice": {
@@ -1686,7 +1686,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-111.6860512,25.0607765?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-troje-todos",
@@ -1702,7 +1702,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.6860512,25.0607765;-110.2253740,23.4500670?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-oasis-todos",
@@ -1718,7 +1718,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-110.2253740,23.4500670?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-todos-palmita",
@@ -1734,7 +1734,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.2253740,23.4500670;-110.183717226,23.368180035?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-palmita-mirador",
@@ -1750,7 +1750,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.183717226,23.368180035;-110.2330918,23.4354314?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-mirador-palmita",
@@ -1766,7 +1766,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.2330918,23.4354314;-110.183717226,23.368180035?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-oasis-balandra",
@@ -1782,7 +1782,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-111.3391741,26.0061295;-110.325,24.3214?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-balandra-mirador",
@@ -1798,7 +1798,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.325,24.3214;-110.2330918,23.4354314?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sat19-balandra-palmita",
@@ -1814,7 +1814,7 @@
       "waitingMinutesMax": 0,
       "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-110.325,24.3214;-110.183717226,23.368180035?overview=false",
       "checkedOn": "2026-12-02",
-      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno20–30min planeados, ideal menos30 y máximo60; con demoras que excedan60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
+      "note": "OSM de referencia sin tráfico ni estado de carretera en vivo; paradas se suman. Palmita: referencia del mapa incrustado en web oficial, no portón o estacionamiento exacto verificado. Mirador–Palmita nocturno 20–30 min planeados, ideal menos 30 y máximo 60; con demoras que excedan 60 replantear traslado. Confirmar recepción/check-in, vigilanciaSUV y ruta final. Balandra solo alternativa, no sumar todos los tramos al plan principal."
     },
     {
       "id": "sun20-palmita-sjd",
@@ -2069,7 +2069,7 @@
       "address": "Ignacio Allende 167, Centro",
       "suggestedTime": "19:00–19:30",
       "hours": "Sitio oficial: lunes a sábado 08:00–22:00. Carta de cenas 15:00–22:00; el 16 es miércoles. Confirmar última orden.",
-      "priceNote": "Carta oficial consultada 02 dic: pasta de tomate cremosa$160, pesto$202, hamburguesa de pollo$180; pizza pepperoni$238 y caprese$290. Ejemplo: dos pastas de tomate y dos cafés americanos regulares de$40 = $400 por dos, antes de propina; confirmar vigencia. No usar precios de desayuno para presupuestar cena.",
+      "priceNote": "Carta oficial consultada 02 dic: pasta de tomate cremosa $160, pesto $202, hamburguesa de pollo $180; pizza pepperoni $238 y caprese $290. Ejemplo: dos pastas de tomate y dos cafés americanos regulares de $40 = $400 por dos, antes de propina; confirmar vigencia. No usar precios de desayuno para presupuestar cena.",
       "sourceUrl": "https://www.dulceromero.mx/",
       "menuUrl": "https://www.dulceromero.mx/wp-content/uploads/desayunos.pdf",
       "checkedOn": "2026-12-02",
@@ -2143,7 +2143,7 @@
       "reason": "Opción elegida para cenar: pizza y cerveza artesanal junto a la plaza; sin reserva.",
       "address": "Calle Davis 13, Centro",
       "suggestedTime": "18:00–19:00",
-      "hours": "Fuentes discrepan:16:30–22:00 o 18:00–22:00; las 18:00 encajan como propuesta, confirmar ese día. No programar comida temprana aquí sin verificar.",
+      "hours": "Fuentes discrepan: 16:30–22:00 o 18:00–22:00; las 18:00 encajan como propuesta, confirmar ese día. No programar comida temprana aquí sin verificar.",
       "priceNote": "Restaurant Guru publica $180–450 por persona: referencia de terceros, $360–900 por dos, sin cotización ni desglose de bebidas/propina. Carta vigente pendiente.",
       "sourceUrl": "https://hotel1697.com/restaurant/",
       "menuUrl": null,
@@ -2196,7 +2196,7 @@
       "departureTime": "07:00",
       "sunsetTime": "17:37",
       "sunsetSourceUrl": "https://sunrise-sunset.org/mx/loreto-baja-california-sur",
-      "note": "Horas locales BCS UTC−7. Objetivo salir a carretera a las 07:00; máximo 07:15, con check-out y combustible de La Paz resueltos antes. Usuario propone 4 h 30 de conducción a Loreto más 20 min exclusivamente de gasolina en Ciudad Constitución: llegada base 12:05 si salen 07:15, sin otras demoras. Es una hipótesis de planificación, no tiempo garantizado. OSRM directo One–Oasis da 4 h 20; cualquier descanso adicional se toma cuando haga falta y se recortan playas. Oasis17–18 confirmado y pagado: permiso de equipaje temprano y continuidad de habitación pendientes de consulta. No dejar equipaje en el auto durante las visitas como sustituto del resguardo.",
+      "note": "Horas locales BCS UTC−7. Objetivo salir a carretera a las 07:00; máximo 07:15, con check-out y combustible de La Paz resueltos antes. Usuario propone 4 h 30 de conducción a Loreto más 20 min exclusivamente de gasolina en Ciudad Constitución: llegada base 12:05 si salen 07:15, sin otras demoras. Es una hipótesis de planificación, no tiempo garantizado. OSRM directo One–Oasis da 4 h 20; cualquier descanso adicional se toma cuando haga falta y se recortan playas. Oasis 17–18 confirmado y pagado: permiso de equipaje temprano y continuidad de habitación pendientes de consulta. No dejar equipaje en el auto durante las visitas como sustituto del resguardo.",
       "breakfastSourceUrl": "https://www.fiestamericanatravelty.com/one-hoteles/hoteles/one-la-paz/desayuno",
       "steps": [
         {
@@ -2237,15 +2237,15 @@
         },
         {
           "time": "15:15 aprox. · El Requesón",
-          "description": "Prioridad principal:30 min en la playa más 5–10 de acceso/estacionamiento. No se promete cruzar al islote: depende de marea y condiciones, no se añade esa actividad."
+          "description": "Prioridad principal: 30 min en la playa más 5–10 de acceso/estacionamiento. No se promete cruzar al islote: depende de marea y condiciones, no se añade esa actividad."
         },
         {
           "time": "16:00 · salida límite de El Requesón",
-          "description": "Regresar directo a Loreto:75–85 min planeados, llegada 17:15–17:25. Puesta solar de referencia 17:37. Si las demoras consumen el margen, quitar una parada antes; no mantener todas contando con conducir de noche."
+          "description": "Regresar directo a Loreto: 75–85 min planeados, llegada 17:15–17:25. Puesta solar de referencia 17:37. Si las demoras consumen el margen, quitar una parada antes; no mantener todas contando con conducir de noche."
         },
         {
           "time": "17:15–17:25 · objetivo Oasis",
-          "description": "Check-in si faltaba, descanso y cumpleaños en Loreto. Coronados18 confirmado con Sea and Land; cita y muelle por confirmar."
+          "description": "Check-in si faltaba, descanso y cumpleaños en Loreto. Coronados 18 confirmado con Sea and Land; cita y muelle por confirmar."
         }
       ],
       "alternatives": [
@@ -2264,12 +2264,12 @@
         },
         {
           "title": "3 · Solo El Requesón si hay retraso",
-          "detail": "Reducir el recorrido a la playa prioritaria:30min de visita, más acceso/estacionamiento. La alternativa anterior ya fijaba regresar desde esta playa15:30 si salen tarde deLoreto. Si se pierde el margen de luz, omitir playas y descansar enLoreto. Sin agregarMulegé."
+          "detail": "Reducir el recorrido a la playa prioritaria: 30 min de visita, más acceso/estacionamiento. La alternativa anterior ya fijaba regresar desde esta playa 15:30 si salen tarde deLoreto. Si se pierde el margen de luz, omitir playas y descansar enLoreto. Sin agregarMulegé."
         }
       ],
       "fuelStops": [
         {
-          "name": "Servicio ATI · E08646",
+          "name": "Servicio ATI · E 08646",
           "place": "Ignacio Allende 1015, esquina Primo de Verdad · La Paz",
           "when": "Antes de las 07:15 de salida a carretera; resolver horario y estación el 16. Carga urbana 15–20 min más traslado 5–10, no después del límite.",
           "note": "Candidata cercana, no carga confirmada: el directorio presenta horario contradictorio (cerrado entre semana y abierto ahora). Verificar apertura al llegar a La Paz el 16; si no se confirma, seleccionar otra estación urbana y recalcular antes de salir. No esperar a estar en reserva.",
@@ -2287,7 +2287,7 @@
           "checkedOn": "2026-12-02"
         },
         {
-          "name": "Grupo ECO Nopolo · E01698",
+          "name": "Grupo ECO Nopolo · E 01698",
           "place": "Salvatierra s/n, Centro, Loreto",
           "when": "Loreto antes de salir a playas: carga y desvío deben caber antes del corte 12:30 para tres playas; si no, reducir circuito.",
           "note": "Directorio de red Edenred 2024–25 corrobora dirección; no garantiza operación del 17 dic. Confirmar punto de acceso, horario y disponibilidad. Ruta local y desvío pendientes: quedan incluidos en bloque flexible de Loreto, sin distancia inventada.",
@@ -2296,7 +2296,7 @@
           "checkedOn": "2026-12-02"
         }
       ],
-      "parkingNote": "Oasis 17–18 confirmado por el hotel y pagado por $2,320; 18–19 también confirmado y pagado. Confirmar vinculación y misma habitación, acceso temprano a equipaje, cupoSUV, vigilancia y responsabilidad del estacionamiento. Para el tour18 aún falta cita/muelle definitivo.",
+      "parkingNote": "Oasis 17–18 confirmado por el hotel y pagado por $2,320; 18–19 también confirmado y pagado. Confirmar vinculación y misma habitación, acceso temprano a equipaje, cupoSUV, vigilancia y responsabilidad del estacionamiento. Para el tour 18 aún falta cita/muelle definitivo.",
       "latestDepartureTime": "07:15",
       "beachOptions": [
         {
@@ -2417,7 +2417,7 @@
       "name": "La Escondida",
       "date": "2026-12-17",
       "visitMinutes": 10,
-      "priority": "6 · candidata a omitir primero",
+      "priority": "5 · candidata a omitir primero",
       "note": "Motor OSRM ajusta la referencia de localidad a un camino a 564 m: no demuestra ausencia de acceso, pero el cálculo no llega a la playa. Acceso de terracería reportado por prensa; no venderla como parada total 10 min. Reservar provisionalmente 25–35 min adicionales de acceso/estacionar/caminar, pendientes de verificación.",
       "photo": {
         "src": "/destinations/escondida.jpg",
@@ -2436,7 +2436,7 @@
       "date": "2026-12-17",
       "visitMinutes": 10,
       "priority": "5 · candidata a omitir",
-      "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a 173 m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada. Retirada del plan por el usuario03dic2026; registro histórico.",
+      "note": "Al sur de Requesón, sobre la ruta de regreso. Referencia OSM a 173 m del camino reconocido; acceso, tarifa y estacionamiento no verificados. Añadir solo si hay tiempo y entrada adecuada. Retirada del plan por el usuario 03 dic 2026; registro histórico.",
       "photo": null,
       "active": false
     }
@@ -2475,7 +2475,7 @@
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Reserva confirmada y anticipo$320 pagado. Total$3,200; saldo$2,880. La logística se sigue en Preparativos.",
+      "note": "Reserva confirmada y anticipo $320 pagado. Total $3,200; saldo $2,880. La logística se sigue en Preparativos.",
       "source": "Captura del usuario · 04 dic 2026"
     },
     {
@@ -2487,8 +2487,8 @@
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Ambas personas viajan juntas en los mismos vuelos y horarios; ambos importes individuales$5,407 pagados. Solo falta preparar check-in y recuperar números de vuelo en Preparativos.",
-      "source": "Historial del usuario ·02dic2026"
+      "note": "Ambas personas viajan juntas en los mismos vuelos y horarios; ambos importes individuales $5,407 pagados. Solo falta preparar check-in y recuperar números de vuelo en Preparativos.",
+      "source": "Historial del usuario · 02 dic 2026"
     },
     {
       "id": "mirador-booking",
@@ -2499,7 +2499,7 @@
       "periodDays": null,
       "dueOn": "2026-12-03",
       "calculationNote": null,
-      "note": "Usuario informa reserva19dic16:30. No implica pago ni anticipo; presupuesto2500paraambos separado.",
+      "note": "Usuario informa reserva 19 dic 16:30. No implica pago ni anticipo; presupuesto 2500 paraambos separado.",
       "source": "Usuario · 03 dic 2026 · reserva realizada"
     },
     {
@@ -2511,8 +2511,8 @@
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "El vuelo20dic llega20:34. Hampton Inn Silao–Aeropuerto Bajío queda como opción20–21, no reservado y precio por cotizar. Confirmar disponibilidad, llegada nocturna, traslado y dónde queda el Virtus. No programar casi2h de carretera nocturna aAguascalientes.",
-      "source": "Horarios del usuario y regla nocturna; ruta calculada02dic2026"
+      "note": "El vuelo 20 dic llega 20:34. Hampton Inn Silao–Aeropuerto Bajío queda como opción 20–21, no reservado y precio por cotizar. Confirmar disponibilidad, llegada nocturna, traslado y dónde queda el Virtus. No programar casi 2 h de carretera nocturna a Aguascalientes.",
+      "source": "Horarios del usuario y regla nocturna; ruta calculada 02 dic 2026"
     },
     {
       "id": "payments-open",
@@ -2571,20 +2571,20 @@
       "periodDays": null,
       "dueOn": null,
       "calculationNote": null,
-      "note": "Cita09:00 en marina al costado de restaurante Baja Mar, confirmada por usuario. Regreso aproximado14:00 según usuario. Comprar ahí mismo los brazaletes del parque:$130 por persona,$260 ambos; sin pagar. Falta confirmar neopreno y política por clima. Acordar auto y equipaje con Oasis. Salida08:15 del hotel propuesta; ruta final hasta restaurante por verificar.",
-      "source": "Usuario ·04dic2026"
+      "note": "Cita 09:00 en marina al costado de restaurante Baja Mar, confirmada por usuario. Regreso aproximado 14:00 según usuario. Comprar ahí mismo los brazaletes del parque: $130 por persona, $260 ambos; sin pagar. Falta confirmar neopreno y política por clima. Acordar auto y equipaje con Oasis. Salida 08:15 del hotel propuesta; ruta final hasta restaurante por verificar.",
+      "source": "Usuario · 04 dic 2026"
     }
   ],
   "localPlans": [
     {
       "date": "2026-12-19",
-      "title": "Sábado19 · Todos Santos y atardecer en El Mirador",
+      "title": "Sábado 19 · Todos Santos y atardecer en El Mirador",
       "sourceUrl": "https://www.guaycura.com/restaurantes/el-mirador-restaurante",
-      "note": "Plan propuesto en hora localBCS UTC−7. Recomendación omitir Balandra del recorrido principal, conservarla opcional. Loreto–Todos Santos432.11km/5h22 calculados; prever5h45–6h15 de conducción más combustible y descansos. Salida07:15 tras amanecerLoreto cercano07:07. Puesta solarTodosSantos17:38; Mesa reservada16:30 según el usuario03dic2026. El Mirador no es económico: OpenTable publica más$500por persona como categoría orientativa; confirmar carta y no confundir mesa normal con experiencia especial.",
+      "note": "Plan propuesto en hora local BCS UTC−7. Recomendación omitir Balandra del recorrido principal, conservarla opcional. Loreto–Todos Santos 432.11 km/5 h 22 calculados; prever 5 h 45–6 h 15 de conducción más combustible y descansos. Salida 07:15 tras amanecerLoreto cercano 07:07. Puesta solarTodosSantos 17:38; Mesa reservada 16:30 según el usuario 03 dic 2026. El Mirador no es económico: OpenTable publica más $500 por persona como categoría orientativa; confirmar carta y no confundir mesa normal con experiencia especial.",
       "steps": [
         {
           "time": "Antes de07:15",
-          "description": "Check-out, equipaje y combustible inicial preparados. Revisar autonomía del vehículo real; no asumir tanque lleno. Cargar preferentemente en Loreto el18 si encaja, verificando horarios."
+          "description": "Check-out, equipaje y combustible inicial preparados. Revisar autonomía del vehículo real; no asumir tanque lleno. Cargar preferentemente en Loreto el 18 si encaja, verificando horarios."
         },
         {
           "time": "07:15 · salida propuesta",
@@ -2596,37 +2596,37 @@
         },
         {
           "time": "13:30–14:00 aprox.",
-          "description": "Llegada objetivo a Todos Santos, según demoras. Paseo y comida ligera45–60min por plaza/centro/galerías con horarios por comprobar. Estacionar en lugar permitido, no dejar maletas desatendidas: si no hay resguardo adecuado, ir primero a Palmita y omitir el paseo."
+          "description": "Llegada objetivo a Todos Santos, según demoras. Paseo y comida ligera 45–60 min por plaza/centro/galerías con horarios por comprobar. Estacionar en lugar permitido, no dejar maletas desatendidas: si no hay resguardo adecuado, ir primero a Palmita y omitir el paseo."
         },
         {
           "time": "15:00–15:30 · objetivo Palmita",
-          "description": "Dejar maletas y hacer check-in solo a hora autorizada. Web deGoogleHotel cita entrada15:00, pero reserva específica/recepción por confirmar. Conseguir instrucciones del camino y acceso nocturno durante esta visita diurna."
+          "description": "Dejar maletas y hacer check-in solo a hora autorizada. Web deGoogleHotel cita entrada 15:00, pero reserva específica/recepción por confirmar. Conseguir instrucciones del camino y acceso nocturno durante esta visita diurna."
         },
         {
           "time": "16:00 aprox. · salir de Palmita",
-          "description": "Hasta25–30min hacia El Mirador más margen para estacionar. Si el centro se retrasó, acortarlo; no retrasar esta salida para acumular actividades."
+          "description": "Hasta 25–30 min hacia El Mirador más margen para estacionar. Si el centro se retrasó, acortarlo; no retrasar esta salida para acumular actividades."
         },
         {
           "time": "16:30 · reservado",
-          "description": "Reserva informada por el usuario. Llegar con tiempo para estacionar y luz de tarde; atardecer17:38. Presupuesto2500paraambos; pago no informado. Confirmar carta y vista."
+          "description": "Reserva informada por el usuario. Llegar con tiempo para estacionar y luz de tarde; atardecer 17:38. Presupuesto 2500 paraambos; pago no informado. Confirmar carta y vista."
         },
         {
           "time": "Después de cenar ·20–30min de traslado",
-          "description": "Regreso directo a Palmita con ruta conocida. Es conducción nocturna: objetivo menor30, máximo60. No añadir visita nocturna larga; si no quieren conducir, coordinar transporte de ida y vuelta con hotel/restaurante antes, sin asumir Uber disponible."
+          "description": "Regreso directo a Palmita con ruta conocida. Es conducción nocturna: objetivo menor 30, máximo 60. No añadir visita nocturna larga; si no quieren conducir, coordinar transporte de ida y vuelta con hotel/restaurante antes, sin asumir Uber disponible."
         }
       ],
       "options": [
         {
           "title": "1 · Recomendada: Todos Santos, Palmita y El Mirador",
-          "detail": "Paseo breve si llegan a tiempo, resguardo de equipaje y cena16:30. Mantiene prioridades con margen y solo un traslado nocturno corto de referencia. Precios de comida, combustible y estacionamientos pendientes."
+          "detail": "Paseo breve si llegan a tiempo, resguardo de equipaje y cena 16:30. Mantiene prioridades con margen y solo un traslado nocturno corto de referencia. Precios de comida, combustible y estacionamientos pendientes."
         },
         {
           "title": "2 · Descanso: Palmita y El Mirador",
-          "detail": "Omitir Balandra y recortar Todos Santos si hay cansancio/retraso o no pueden custodiar equipaje. Hotel y camino final de día; cena de atardecer y regreso20–30min."
+          "detail": "Omitir Balandra y recortar Todos Santos si hay cansancio/retraso o no pueden custodiar equipaje. Hotel y camino final de día; cena de atardecer y regreso 20–30 min."
         },
         {
           "title": "3 · Balandra opcional, sin paseo de Todos Santos",
-          "detail": "Turno vespertino publicado13–17, usuario indica tarde. Solo visita corta si llegan para entrar pronto y salir14:00 como objetivo; luego Palmita y El Mirador. Añade aproximadamente1h de conducción respecto al corredor directo, más entrada, visita y equipaje. No quedarse hasta17:00: impediría llegar al atardecer. Acceso/cupo/comprobante y tiempos reales por confirmar; no prometer compatibilidad."
+          "detail": "Turno vespertino publicado 13–17, usuario indica tarde. Solo visita corta si llegan para entrar pronto y salir 14:00 como objetivo; luego Palmita y El Mirador. Añade aproximadamente 1 h de conducción respecto al corredor directo, más entrada, visita y equipaje. No quedarse hasta 17:00: impediría llegar al atardecer. Acceso/cupo/comprobante y tiempos reales por confirmar; no prometer compatibilidad."
         }
       ]
     }
@@ -2634,15 +2634,15 @@
   "currentDecisions": [
     {
       "title": "Vuelos compartidos y pagados",
-      "detail": "Ambas personas viajan juntas:15 dic BJX 16:39 → SJD 17:28;20 dic SJD 17:58 → BJX 20:34. Horas locales por aeropuerto; BCS tiene una hora menos."
+      "detail": "Ambas personas viajan juntas: 15 dic BJX 16:39 → SJD 17:28;20 dic SJD 17:58 → BJX 20:34. Horas locales por aeropuerto; BCS tiene una hora menos."
     },
     {
       "title": "Cinco noches previstas",
-      "detail": "Plaza Doradas 15–16, One 16–17, Oasis 17–19 y Palmita 19–20. Oasis 17–18 está confirmado por el hotel y pagado. Desayunos18y19 incluidos enOasis, confirmados por el hotel; horarios por confirmar."
+      "detail": "Plaza Doradas 15–16, One 16–17, Oasis 17–19 y Palmita 19–20. Oasis 17–18 está confirmado por el hotel y pagado. Desayunos 18 y 19 incluidos en Oasis, confirmados por el hotel; horarios por confirmar."
     },
     {
       "title": "Tours y restaurante reservados",
-      "detail": "Coronados18 confirmado con Sea and Land: total$3,200, pagado$320, saldo$2,880. Cita09:00 en marina junto al restaurante Baja Mar; regreso aproximado14:00 según usuario. Mirador19dic16:30 reservado; bolsa$2,500, pago no informado. Tarde18: elegir vinos en WineCellar, playaNopoló o centro+Zopilote; ver itinerario y presupuesto. Referencia$595tabla+dos copas, fuera del total hasta elegir; traslados adicionales sin cotizar."
+      "detail": "Coronados 18 confirmado con Sea and Land: total $3,200, pagado $320, saldo $2,880. Cita 09:00 en marina junto al restaurante Baja Mar; regreso aproximado 14:00 según usuario. Mirador 19 dic 16:30 reservado; bolsa $2,500, pago no informado. Tarde 18: elegir vinos en Wine Cellar, playaNopoló o centro+Zopilote; ver itinerario y presupuesto. Referencia $595 tabla+dos copas, fuera del total hasta elegir; traslados adicionales sin cotizar."
     },
     {
       "title": "Playas del cumpleaños por elegir",
@@ -2654,18 +2654,18 @@
     },
     {
       "title": "Presupuesto principal y opción del domingo",
-      "detail": "Proyección parcial principal $44,253.18; con tour opcional de Los Cabos $48,853.18. Pagado en reservas $26,819.18; saldo real $6,580. No incluyen todavía todos los gastos señalados en Presupuesto. Reembolso Zar recibido según el usuario; seguimiento cerrado; máximo60min de manejo nocturno, preferir menos30."
+      "detail": "Proyección parcial principal $44,253.18; con tour opcional de Los Cabos $48,853.18. Pagado en reservas $26,819.18; saldo real $6,580. No incluyen todavía todos los gastos señalados en Presupuesto. Reembolso Zar recibido según el usuario; seguimiento cerrado; máximo 60 min de manejo nocturno, preferir menos 30."
     },
     {
-      "title": "Domingo20 y regreso a Aguascalientes",
-      "detail": "Elegir Todos Santos, descanso o tour$4,600 según gasto y horarios. Álamo15:00, vuelo17:58→20:34 por hora local. Hampton Inn Silao–Aeropuerto Bajío: opción de descanso20–21, no reservado ni presupuestado. Confirmar llegada nocturna y resguardo del Virtus; mantener límite60min de manejo nocturno."
+      "title": "Domingo 20 y regreso a Aguascalientes",
+      "detail": "Elegir Todos Santos, descanso o tour $4,600 según gasto y horarios. Álamo 15:00, vuelo 17:58→20:34 por hora local. Hampton Inn Silao–Aeropuerto Bajío: opción de descanso 20–21, no reservado ni presupuestado. Confirmar llegada nocturna y resguardo del Virtus; mantener límite 60 min de manejo nocturno."
     }
   ],
   "summaryDays": [
     {
       "date": "2026-12-15",
       "title": "Llegada a Los Cabos",
-      "detail": "Salir Aguascalientes11:00 · terminalBJX14:30 · vuelo16:39 · SJD17:28 · Álamo18:00",
+      "detail": "Salir Aguascalientes 11:00 · terminal BJX 14:30 · vuelo 16:39 · SJD 17:28 · Álamo 18:00",
       "badge": "Reservado"
     },
     {
@@ -2683,7 +2683,7 @@
     {
       "date": "2026-12-18",
       "title": "Coronado y Loreto",
-      "detail": "Oasis desayuno incluido · cita09:00 junto a Baja Mar · regreso aprox14:00 · tarde por elegir: vinos / Nopoló / centro+Zopilote · nocheOasis pagada",
+      "detail": "Oasis desayuno incluido · cita 09:00 junto a Baja Mar · regreso aprox 14:00 · tarde por elegir: vinos / Nopoló / centro+Zopilote · noche Oasis pagada",
       "badge": "Tour confirmado"
     },
     {
@@ -2723,7 +2723,7 @@
     {
       "time": "12:05 · llegada estimada",
       "title": "Hotel Oasis · estancia 17–19",
-      "detail": "Confirmado y pagado: 17–18 $2,320 + 18–19 $2,001 = $4,321 MXN. Dejar equipaje antes de las playas solo con autorización; confirmar misma habitación y estacionamiento. Esta hora es llegada prevista, no check-in confirmado. Desayunos del18 y19 incluidos; horarios por confirmar."
+      "detail": "Confirmado y pagado: 17–18 $2,320 + 18–19 $2,001 = $4,321 MXN. Dejar equipaje antes de las playas solo con autorización; confirmar misma habitación y estacionamiento. Esta hora es llegada prevista, no check-in confirmado. Desayunos del 18 y 19 incluidos; horarios por confirmar."
     },
     {
       "time": "12:30 · corte para tres playas",
@@ -2760,17 +2760,17 @@
     {
       "time": "Antes de las08:15 · horario del desayuno por confirmar",
       "title": "Desayuno y preparación en Oasis",
-      "detail": "Desayuno incluido. Confirmar apertura para terminar antes de08:15; si no es compatible, acordar alternativa con Oasis. Auto y equipaje quedan sujetos al resguardo acordado con el hotel."
+      "detail": "Desayuno incluido. Confirmar apertura para terminar antes de 08:15; si no es compatible, acordar alternativa con Oasis. Auto y equipaje quedan sujetos al resguardo acordado con el hotel."
     },
     {
       "time": "08:15 · salida propuesta a pie",
       "title": "Oasis → marina de Loreto",
-      "detail": "Cita09:00 junto al restaurante Baja Mar. Referencia Oasis–marina:913m, planear20–25min caminando+10min para ubicar el encuentro; llegada objetivo08:50. La ruta exacta hasta el restaurante aún no está calculada: confirmar acceso con recepción y operador; adelantar salida si requiere más tiempo. Sin conducción ni estacionamiento adicional si el auto queda autorizado en Oasis."
+      "detail": "Cita 09:00 junto al restaurante Baja Mar. Referencia Oasis–marina: 913 m, planear 20–25 min caminando+10 min para ubicar el encuentro; llegada objetivo 08:50. La ruta exacta hasta el restaurante aún no está calculada: confirmar acceso con recepción y operador; adelantar salida si requiere más tiempo. Sin conducción ni estacionamiento adicional si el auto queda autorizado en Oasis."
     },
     {
       "time": "09:00 · cita confirmada por usuario",
       "title": "Isla Coronados · Sea and Land Tours",
-      "detail": "Marina de Loreto, al costado del restaurante Baja Mar. Dos personas; total$3,200, anticipo$320 pagado y saldo$2,880. Hora local BCS (UTC−7). Regreso aproximado14:00 según usuario. Comprar ahí mismo brazaletes de acceso al parque:$130 por persona ($260 ambos), no incluidos en los$3,200. Confirmar neopreno y demás inclusiones."
+      "detail": "Marina de Loreto, al costado del restaurante Baja Mar. Dos personas; total $3,200, anticipo $320 pagado y saldo $2,880. Hora local BCS (UTC−7). Regreso aproximado 14:00 según usuario. Comprar ahí mismo brazaletes de acceso al parque: $130 por persona ($260 ambos), no incluidos en los $3,200. Confirmar neopreno y demás inclusiones."
     },
     {
       "time": "Durante el tour · programa por confirmar",
@@ -2780,12 +2780,12 @@
     {
       "time": "14:00 aprox · regreso del tour",
       "title": "Volver a Oasis y descansar",
-      "detail": "Hora local BCS; estimación aportada por el usuario, sujeta al clima y operación. Desde la marina reservar20–25min caminando más margen de desembarque; llegada orientativa a Oasis14:30–14:45 si el regreso es puntual. Verificar desembarque exacto. Auto y equipaje bajo condiciones acordadas con Oasis."
+      "detail": "Hora local BCS; estimación aportada por el usuario, sujeta al clima y operación. Desde la marina reservar 20–25 min caminando más margen de desembarque; llegada orientativa a Oasis 14:30–14:45 si el regreso es puntual. Verificar desembarque exacto. Auto y equipaje bajo condiciones acordadas con Oasis."
     },
     {
       "time": "Desde15:00 · alternativas propuestas",
       "title": "Elegir tarde y cena en Loreto",
-      "detail": "Descansar en Oasis y elegir entre Wine Cellar, Playa Nopoló o centro+Zopilote. Ver tarjetas con Google Maps, costos y limitaciones. Nopoló requiere validar traslado; no programar todo ni asumir cena doble. Se duerme en Oasis18–19, confirmado y pagado."
+      "detail": "Descansar en Oasis y elegir entre Wine Cellar, Playa Nopoló o centro+Zopilote. Ver tarjetas con Google Maps, costos y limitaciones. Nopoló requiere validar traslado; no programar todo ni asumir cena doble. Se duerme en Oasis 18–19, confirmado y pagado."
     }
   ],
   "budgetEstimates": [
@@ -2793,7 +2793,7 @@
       "id": "coronado-park-estimate",
       "title": "Acceso al parque · dos personas",
       "amount": 260,
-      "note": "Brazaletes no incluidos en el tour: comprar ahí mismo a$130 por persona,$260 para dos. Importe informado por usuario; compra pendiente, no sumar como pago realizado. Son distintos de los brazaletes Balandra19 ya adquiridos.",
+      "note": "Brazaletes no incluidos en el tour: comprar ahí mismo a $130 por persona, $260 para dos. Importe informado por usuario; compra pendiente, no sumar como pago realizado. Son distintos de los brazaletes Balandra 19 ya adquiridos.",
       "sourceUrl": null,
       "checkedOn": "2026-12-04",
       "plannedFor": "2026-12-18"
@@ -2811,7 +2811,7 @@
       "id": "mirador-meal",
       "title": "El Mirador · cena para dos",
       "amount": 2500,
-      "note": "Mesa reservada19dic16:30. Presupuesto conjunto$2,500 indicado por el usuario, no precio final contratado. Pago/anticipo no informados; confirmar bebidas y propina.",
+      "note": "Mesa reservada 19 dic 16:30. Presupuesto conjunto $2,500 indicado por el usuario, no precio final contratado. Pago/anticipo no informados; confirmar bebidas y propina.",
       "sourceUrl": null,
       "checkedOn": "2026-12-02",
       "plannedFor": "2026-12-19"
@@ -2838,7 +2838,7 @@
       "id": "bjx-parking",
       "title": "Estacionamiento oficial BJX · seis días",
       "amount": 894,
-      "note": "$149 diarios ×6. Provisión15–20, no pagado. Confirmar fracciones; recoger el21 puede costar más. Cupo y condiciones de custodia por confirmar.",
+      "note": "$149 diarios ×6. Provisión 15–20, no pagado. Confirmar fracciones; recoger el 21 puede costar más. Cupo y condiciones de custodia por confirmar.",
       "sourceUrl": "https://www.aeropuertosgap.com.mx/es/guanajuato/estacionamiento.html",
       "checkedOn": "2026-12-02",
       "plannedFor": null
@@ -2847,7 +2847,7 @@
       "id": "virtus-fuel",
       "title": "Virtus 2026 · gasolina Aguascalientes–BJX ida y vuelta",
       "amount": 600,
-      "note": "320km presupuestados/15km por litro supuesto ×$25 = $533; reserva$600. Aparte de la SUV en BCS. Versión y rendimiento real desconocidos; no incluye peajes.",
+      "note": "320 km presupuestados/15 km por litro supuesto ×$25 = $533; reserva $600. Aparte de la SUV en BCS. Versión y rendimiento real desconocidos; no incluye peajes.",
       "sourceUrl": null,
       "checkedOn": "2026-12-02",
       "plannedFor": null
@@ -2856,17 +2856,17 @@
       "id": "tolls-estimate",
       "title": "Casetas · provisión de ambos autos",
       "amount": 1100,
-      "note": "Aguascalientes–León ida/vuelta y posibles libramientos en LosCabos. Reserva provisional; ruta final, accesos y tarifas por confirmar. No pagado.",
+      "note": "Aguascalientes–León ida/vuelta y posibles libramientos en Los Cabos. Reserva provisional; ruta final, accesos y tarifas por confirmar. No pagado.",
       "sourceUrl": "https://redviacorta.mx/documents/d/red-v%C3%ADa-corta/tarifas-vigentes-farac",
       "checkedOn": "2026-12-02",
       "plannedFor": null
     },
     {
       "id": "cabos-optional",
-      "title": "Tour en Los Cabos · domingo20 · dos personas",
+      "title": "Tour en Los Cabos · domingo 20 · dos personas",
       "amount": 4600,
       "optional": true,
-      "note": "Opcional por decisión del usuario. Evaluar después de revisar gastos reales de los días15–19; no reservado ni pagado. Horario y compatibilidad con devolución15:00/vuelo17:58 por confirmar.",
+      "note": "Opcional por decisión del usuario. Evaluar después de revisar gastos reales de los días 15–19; no reservado ni pagado. Horario y compatibilidad con devolución 15:00/vuelo 17:58 por confirmar.",
       "sourceUrl": null,
       "checkedOn": "2026-12-02",
       "plannedFor": "2026-12-20"
@@ -2893,10 +2893,10 @@
     "minKmPerLiter": 12,
     "maxKmPerLiter": 15,
     "reserveAmount": 3000,
-    "note": "Kilometraje presupuestado, no ruta completa medida: el recorrido principal calculado suma aproximadamente 1244 km; se completa hasta 1,400 km como provisión para aeropuerto–hotel del15, Palmita–SJD del20, accesos y movimientos locales todavía sin medir. Balandra opcional y cambios de circuito requieren recalcular. Consumo 12–15 km/L y base13 son supuestos prudentes de planificación para Creta o similar, no rendimiento homologado ni garantizado. Precio Magna$25/L indicado por el usuario, no cotización en estaciones. Revisar combustible requerido por el vehículo entregado. Se presupuesta reponer lo consumido, sin asumir tanque inicial lleno, garantía ni cargos de abastecimiento."
+    "note": "Kilometraje presupuestado, no ruta completa medida: el recorrido principal calculado suma aproximadamente 1244 km; se completa hasta 1,400 km como provisión para aeropuerto–hotel del 15, Palmita–SJD del 20, accesos y movimientos locales todavía sin medir. Balandra opcional y cambios de circuito requieren recalcular. Consumo 12–15 km/L y base 13 son supuestos prudentes de planificación para Creta o similar, no rendimiento homologado ni garantizado. Precio Magna $25/L indicado por el usuario, no cotización en estaciones. Revisar combustible requerido por el vehículo entregado. Se presupuesta reponer lo consumido, sin asumir tanque inicial lleno, garantía ni cargos de abastecimiento."
   },
   "budgetMissing": [
-    "Elegir tarde/cena18: Wine Cellar, playa Nopoló o centro+Zopilote. Consumos, taxi, accesos y propinas sin bolsa asignada; referenciaWineCellar$595por tabla+dos copas, no cena completa. No sumar alternativas como gastos simultáneos.",
+    "Elegir tarde/cena 18: Wine Cellar, playa Nopoló o centro+Zopilote. Consumos, taxi, accesos y propinas sin bolsa asignada; referenciaWineCellar $595 por tabla+dos copas, no cena completa. No sumar alternativas como gastos simultáneos.",
     "Confirmar cobro final de casetas (provisión ya incluida) y estacionamientos adicionales.",
     "Propinas y bebidas si no caben en los presupuestos de comida.",
     "Taxi/Uber si se necesitan y margen para imprevistos.",
@@ -2912,7 +2912,7 @@
         {
           "time": "Antes de salir",
           "title": "Desayuno y check-out de Oasis",
-          "detail": "Desayuno incluido en Oasis, confirmado por el hotel para la mañana del19. Confirmar servicio temprano y preparar equipaje y combustible para salir07:15."
+          "detail": "Desayuno incluido en Oasis, confirmado por el hotel para la mañana del 19. Confirmar servicio temprano y preparar equipaje y combustible para salir 07:15."
         },
         {
           "time": "07:15 · propuesta",
@@ -2942,7 +2942,7 @@
         {
           "time": "16:30 · reservado",
           "title": "El Mirador · cena y atardecer",
-          "detail": "Mesa reservada para ambos. Presupuesto$2,500; no se ha informado pago/anticipo. Atardecer de referencia17:38; confirmar vista y carta."
+          "detail": "Mesa reservada para ambos. Presupuesto $2,500; no se ha informado pago/anticipo. Atardecer de referencia 17:38; confirmar vista y carta."
         },
         {
           "time": "Después de cenar",
@@ -2963,7 +2963,7 @@
         {
           "time": "Solo si presupuesto y horarios lo permiten",
           "title": "Tour en Los Cabos · opcional · $4,600 para ambos",
-          "detail": "No incluido en el plan principal ni reservado. Confirmar operador, actividad, punto de salida, tiempo desde Palmita, estacionamiento/equipaje y regreso. Recalcular toda la mañana antes de aceptarlo; conservar devolución de auto15:00 y vuelo17:58."
+          "detail": "No incluido en el plan principal ni reservado. Confirmar operador, actividad, punto de salida, tiempo desde Palmita, estacionamiento/equipaje y regreso. Recalcular toda la mañana antes de aceptarlo; conservar devolución de auto 15:00 y vuelo 17:58."
         },
         {
           "time": "12:00 · salida propuesta",
@@ -2993,7 +2993,7 @@
         {
           "time": "20:34 · llegada a BJX",
           "title": "Equipaje y Virtus · regreso terrestre por resolver",
-          "detail": "Recuperar equipaje tras aterrizar20:34. Hampton Inn Silao–Aeropuerto Bajío es opción para descansar20–21, no reservado. Confirmar disponibilidad y traslado nocturno; evitar casi2h de conducción nocturna aAguascalientes. Precio y estacionamiento por verificar."
+          "detail": "Recuperar equipaje tras aterrizar 20:34. Hampton Inn Silao–Aeropuerto Bajío es opción para descansar 20–21, no reservado. Confirmar disponibilidad y traslado nocturno; evitar casi 2 h de conducción nocturna a Aguascalientes. Precio y estacionamiento por verificar."
         }
       ]
     }
@@ -3012,7 +3012,7 @@
     "fuelDistanceKm": 320,
     "fuelKmPerLiter": 15,
     "fuelPricePerLiter": 25,
-    "note": "Origen aproximado centro de Aguascalientes, no domicilio. Ajustar salida al origen real y tráfico. Reservar3h de carretera más30min para estacionar y caminar. Meta terminal14:30,2h09 antes del vuelo. Estacionamiento abierto24h no garantiza cupo ni custodia. Guardar boleto, no dejar objetos visibles y revisar condiciones. Recordatorio app15dic10:30 hora del centro.",
+    "note": "Origen aproximado centro de Aguascalientes, no domicilio. Ajustar salida al origen real y tráfico. Reservar 3 h de carretera más 30 min para estacionar y caminar. Meta terminal 14:30, 2 h 09 antes del vuelo. Estacionamiento abierto 24 h no garantiza cupo ni custodia. Guardar boleto, no dejar objetos visibles y revisar condiciones. Recordatorio app 15 dic 10:30 hora del centro.",
     "routeUrl": "https://router.project-osrm.org/route/v1/driving/-102.296,21.8818;-101.479064,20.985547?overview=false",
     "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Aguascalientes+Centro&destination=Aeropuerto+Internacional+del+Bajio&travelmode=driving",
     "parkingSourceUrl": "https://www.aeropuertosgap.com.mx/es/guanajuato/estacionamiento.html",
@@ -3161,7 +3161,7 @@
         {
           "id": "toiletries",
           "title": "Cepillo, pasta y artículos de higiene",
-          "note": "Envases de hasta100ml si van en equipaje de mano; revisar reglas de Volaris."
+          "note": "Envases de hasta 100 ml si van en equipaje de mano; revisar reglas de Volaris."
         },
         {
           "id": "meds",
@@ -3217,14 +3217,14 @@
     }
   ],
   "tollInfo": {
-    "note": "Sí hay peajes. Aguascalientes–León por45D: tablas RCO noviembre2026 publican Encarnación182 y León192, corredor completo374 por sentido,748 ida/vuelta. El importe exacto aBJX depende de entradas/salidas. LosCabos: CAPUFE publica aeropuerto–SanJosé52, SanJosé–CaboSanLucas95 y aeropuerto–CaboSanLucas120 para auto. Son recorridos distintos, no sumar todos por un único paso. ElMangle de la autopista es un enlace, no el estacionamientoMANGLE deLaPaz. Para planificar se apartan1100:748 corredor principal más bolsa352 de libramientos/variaciones. No es cotización de ruta cerrada; validar navegación antes de salir. Elegir libre cambia tiempos y requiere recalcular la salida.",
+    "note": "Sí hay peajes. Aguascalientes–León por 45 D: tablas RCO noviembre 2026 publican Encarnación 182 y León 192, corredor completo 374 por sentido,748 ida/vuelta. El importe exacto aBJX depende de entradas/salidas. Los Cabos: CAPUFE publica aeropuerto–SanJosé 52, SanJosé–CaboSanLucas 95 y aeropuerto–CaboSanLucas 120 para auto. Son recorridos distintos, no sumar todos por un único paso. ElMangle de la autopista es un enlace, no el estacionamientoMANGLE deLaPaz. Para planificar se apartan 1100:748 corredor principal más bolsa 352 de libramientos/variaciones. No es cotización de ruta cerrada; validar navegación antes de salir. Elegir libre cambia tiempos y requiere recalcular la salida.",
     "sources": [
       {
-        "title": "RCO · tarifas noviembre2026",
+        "title": "RCO · tarifas noviembre 2026",
         "url": "https://redviacorta.mx/documents/d/red-v%C3%ADa-corta/tarifas-vigentes-farac"
       },
       {
-        "title": "CAPUFE · tarifas desde30nov2026",
+        "title": "CAPUFE · tarifas desde 30 nov2026",
         "url": "https://pot.capufe.mx/gobmx/transparencia/Doc/TransparenciaF/Tarifas/Vigentes/2026/Tarifas-vigentes-2026.pdf"
       }
     ]
@@ -3232,36 +3232,36 @@
   "sundayOptions": [
     {
       "title": "1 · Recomendada: Todos Santos por la mañana",
-      "detail": "Salir de Palmita09:00; prever20–25min al centro. Pasear09:30–11:00; volver a Palmita11:00–11:30 si el hotel autorizó guardar equipaje. Resolver check-out y salir hacia SJD12:00. Confirmar estacionamiento y resguardo; si las maletas deben ir en el auto sin custodia adecuada, omitir el paseo. Alternativa directa TodosSantos–SJD:111km/1h33calculados, prever1h50–2h10 másgasolina y accesoÁlamo; no usar ese tiempo como cita garantizada. Este paseo sustituye al tour de4600, no se combina con él. Entradas/café/estacionamiento sin presupuesto asignado.",
+      "detail": "Salir de Palmita 09:00; prever 20–25 min al centro. Pasear 09:30–11:00; volver a Palmita 11:00–11:30 si el hotel autorizó guardar equipaje. Resolver check-out y salir hacia SJD 12:00. Confirmar estacionamiento y resguardo; si las maletas deben ir en el auto sin custodia adecuada, omitir el paseo. Alternativa directa Todos Santos–SJD: 111 km/1 h 33 calculados, prever 1 h 50–2 h 10 másgasolina y accesoÁlamo; no usar ese tiempo como cita garantizada. Este paseo sustituye al tour de 4600, no se combina con él. Entradas/café/estacionamiento sin presupuesto asignado.",
       "url": "https://www.google.com/maps/search/?api=1&query=Centro+Todos+Santos+Baja+California+Sur"
     },
     {
       "title": "2 · Más descanso: Palmita y aeropuerto",
-      "detail": "Desayuno tranquilo, equipaje y salida12:00 como en la línea de tiempo principal. Menos desplazamientos; buena alternativa si ya pasearon por Todos Santos el sábado.",
+      "detail": "Desayuno tranquilo, equipaje y salida 12:00 como en la línea de tiempo principal. Menos desplazamientos; buena alternativa si ya pasearon por Todos Santos el sábado.",
       "url": null
     },
     {
       "title": "3 · Tour en Los Cabos · opcional $4,600",
-      "detail": "Evaluar gastos de15–19 antes de reservar. Operador, salida, regreso y traslados pendientes. No darlo por compatible con devolución15:00 y vuelo17:58 sin confirmar toda la logística.",
+      "detail": "Evaluar gastos de 15–19 antes de reservar. Operador, salida, regreso y traslados pendientes. No darlo por compatible con devolución 15:00 y vuelo 17:58 sin confirmar toda la logística.",
       "url": null
     }
   ],
   "todosSantosActivities": [
     {
       "title": "Museo de Historia Regional · Centro Cultural Néstor Agúndez",
-      "detail": "Primera opción cultural: fotografías, historia local, pinacoteca y jardín. Secretaría de Cultura publica sábado/domingo08:00–15:00. Reservar30–45min de visita como propuesta; confirmar apertura20dic y tarifa, aún desconocida. BenitoJuárez s/n, Centro.",
+      "detail": "Primera opción cultural: fotografías, historia local, pinacoteca y jardín. Secretaría de Cultura publica sábado/domingo 08:00–15:00. Reservar 30–45 min de visita como propuesta; confirmar apertura 20 dic y tarifa, aún desconocida. BenitoJuárez s/n, Centro.",
       "url": "https://sic.cultura.gob.mx/ficha.php?estado_id=0&table=museo&table_id=560",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Historia+Regional+Todos+Santos+Nestor+Agundez"
     },
     {
       "title": "Plaza Guadalupana, misión y teatro por fuera",
-      "detail": "Paseo breve alrededor de la plaza, NuestraSeñora delPilar y fachada delTeatroMárquezdeLeón. Prever20–30min de paseo, sin asumir acceso a interiores o funciones.",
+      "detail": "Paseo breve alrededor de la plaza, NuestraSeñora delPilar y fachada delTeatroMárquezdeLeón. Prever 20–30 min de paseo, sin asumir acceso a interiores o funciones.",
       "url": "https://turismo.lapaz.gob.mx/atractivos/plaza-guadalupana-116",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plaza+Guadalupana+Todos+Santos"
     },
     {
       "title": "Artesanías, galerías y café en el centro",
-      "detail": "Elegir una galería o tienda que esté abierta y terminar con café. Prever20–30min; apertura dominical y gasto por confirmar. No esperar aperturas tardías si consumen el margen del aeropuerto.",
+      "detail": "Elegir una galería o tienda que esté abierta y terminar con café. Prever 20–30 min; apertura dominical y gasto por confirmar. No esperar aperturas tardías si consumen el margen del aeropuerto.",
       "url": "https://turismo.lapaz.gob.mx/delegacion/todos-santos/atractivos",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Galerias+Centro+Todos+Santos"
     }
@@ -3306,8 +3306,8 @@
     "title": "¿Noche larga? Dormir cerca de BJX",
     "date": "2026-12-20",
     "name": "Hampton Inn by Hilton Silao–Aeropuerto Bajío",
-    "note": "Opción para la noche20–21 si llegan cansados. Sin reserva y precio por cotizar; no está sumado al presupuesto. Decidir y confirmar disponibilidad antes de viajar, sin esperar a estar agotados.",
-    "transferNote": "Hilton lo ubica a unos4km del aeropuerto. Prever15–20min de traslado como margen provisional más espera del transporte; no es navegación en vivo. Confirmar punto de recogida y servicio nocturno. Si recuperan el Virtus, coordinar estacionamiento en el hotel; si queda enBJX hasta el21, revisar posible cobro adicional.",
+    "note": "Opción para la noche 20–21 si llegan cansados. Sin reserva y precio por cotizar; no está sumado al presupuesto. Decidir y confirmar disponibilidad antes de viajar, sin esperar a estar agotados.",
+    "transferNote": "Hilton lo ubica a unos 4 km del aeropuerto. Prever 15–20 min de traslado como margen provisional más espera del transporte; no es navegación en vivo. Confirmar punto de recogida y servicio nocturno. Si recuperan el Virtus, coordinar estacionamiento en el hotel; si queda enBJX hasta el 21, revisar posible cobro adicional.",
     "sourceUrl": "https://www.hilton.com/es/hotels/bjxsghx-hampton-silao-aeropuerto-bajio/",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hampton+Inn+by+Hilton+Silao+Aeropuerto+Bajio",
     "checkedOn": "2026-12-03"
@@ -3338,17 +3338,17 @@
   "loretoAfternoon": {
     "date": "2026-12-18",
     "title": "Después de las 15:00 · elegir juntos",
-    "note": "Regreso del tour aprox14:00; llegada propuesta a Oasis14:30–14:45 y descanso. Son alternativas, no actividades acumuladas ni reservas. Se duerme otra noche en Oasis, ya pagada. Todos los horarios son locales BCS.",
+    "note": "Regreso del tour aprox 14:00; llegada propuesta a Oasis 14:30–14:45 y descanso. Son alternativas, no actividades acumuladas ni reservas. Se duerme otra noche en Oasis, ya pagada. Todos los horarios son locales BCS.",
     "budgetNote": "Estos consumos no se suman todavía al total principal: falta elegir opción y asignar un límite. Wine Cellar sustituiría la cena de Zopilote si cenan ahí; si solo toman vino y después cenan, se pagan ambos consumos. No usar dos veces la bolsa de comidas de Oasis. Taxi, propinas, estacionamiento y posible acceso a playa siguen sin precio.",
-    "thermalNote": "San Cosme tiene referencias de termales, pero no se incorpora al18por la tarde: acceso de terracería, ruta y estado actual sin verificar. Requiere otro plan con margen diurno; no se asegura agua caliente en Nopoló.",
+    "thermalNote": "San Cosme tiene referencias de termales, pero no se incorpora al 18 por la tarde: acceso de terracería, ruta y estado actual sin verificar. Requiere otro plan con margen diurno; no se asegura agua caliente en Nopoló.",
     "thermalUrl": "https://atmex.org/destinos-de-aventura/loreto/",
     "options": [
       {
         "id": "wine-nopolo",
         "title": "1. Wine Cellar @ Nopoló · para vinos",
         "reason": "Primera opción si quieren una experiencia de vinos. Bar con carta mexicana e internacional; no es viñedo ni cata guiada confirmada.",
-        "schedule": "Propuesta16:30–18:00, sujeta a confirmar traslado. Publica miércoles–lunes16:00–22:00; confirmar apertura18dic.",
-        "cost": "Referencia de carta: tabla de quesos$295 +2copas de$150 = $595para dos, IVAincluido según menú; sin propina ni taxi. No equivale a cena completa. Vino regional Desert Wine5 rosé publicado$135/copa; disponibilidad por confirmar.",
+        "schedule": "Propuesta 16:30–18:00, sujeta a confirmar traslado. Publica miércoles–lunes 16:00–22:00; confirmar apertura 18 dic.",
+        "cost": "Referencia de carta: tabla de quesos $295 +2 copas de $150 = $595 para dos, IVAincluido según menú; sin propina ni taxi. No equivale a cena completa. Vino regional Desert Wine 5 rosé publicado $135/copa; disponibilidad por confirmar.",
         "referenceAmount": 595,
         "budgetStatus": "Referencia de consumo; no incluida en el total ni pagada.",
         "transfer": "Oasis → Wine Cellar en Loreto Bay/Nopoló: distancia, tiempo y tarifa de taxi pendientes; no fijar salida hasta cotizar ida y regreso. Si ambos toman vino, usar taxi con recogida acordada; espera y punto exacto por confirmar.",
@@ -3364,11 +3364,11 @@
         "id": "beach-nopolo",
         "title": "2. Playa Nopoló · paseo corto",
         "reason": "Para caminar y meter los pies si todavía tienen energía. No es termal; temperatura y condiciones del agua no verificadas para diciembre.",
-        "schedule": "Propuesta15:30–16:30 solo si acceso y ruta se validan. Priorizar regreso de día; no asumir que cabe si el tour se retrasa.",
+        "schedule": "Propuesta 15:30–16:30 solo si acceso y ruta se validan. Priorizar regreso de día; no asumir que cabe si el tour se retrasa.",
         "cost": "Precio de acceso, estacionamiento o club: por verificar. No se afirma que sea gratuito; consumos y servicios aparte.",
         "referenceAmount": null,
         "budgetStatus": "Sin importe; fuera del total hasta confirmar acceso y traslado.",
-        "transfer": "Oasis → acceso público de Playa Nopoló: origen conocido, entrada exacta pendiente; distancia y duración no calculadas. Google Maps es consulta, no ruta validada. Definir acceso antes de salir; calcular regreso y luz diurna para respetar máximo60min nocturnos, preferir menos30.",
+        "transfer": "Oasis → acceso público de Playa Nopoló: origen conocido, entrada exacta pendiente; distancia y duración no calculadas. Google Maps es consulta, no ruta validada. Definir acceso antes de salir; calcular regreso y luz diurna para respetar máximo 60 min nocturnos, preferir menos 30.",
         "parking": "Pendiente confirmar acceso, tarifa, horario, cupoSUV y vigilancia; no dejar equipaje visible. Si no se puede resolver, elegir centro/Zopilote. El club de Arturo ofrece servicios, pero no se asumen incluidos en acceso público.",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Playa%20Nopolo%20Loreto%20Baja%20California%20Sur",
         "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur&destination=Playa%20Nopolo%20Loreto%20Baja%20California%20Sur&travelmode=driving",
@@ -3381,11 +3381,11 @@
         "id": "zopilote-walk",
         "title": "3. Centro + Zopilote · la opción sencilla",
         "reason": "Paseo por plaza, fachada de misión y malecón; después cena y vino o cerveza. Recomendable si prefieren evitar traslados adicionales.",
-        "schedule": "Paseo propuesto15:30–17:00 y cena18:00–19:00. Horarios publicados de Zopilote discrepan; confirmar apertura. Museo cierra15:00, no incluirlo después de esa hora.",
-        "cost": "Total para dos y carta de vinos vigente: por confirmar. La referencia anterior de terceros$360–900para dos se conserva en cena, no como cotización ni límite aprobado; bebidas/propinas pueden elevarlo.",
+        "schedule": "Paseo propuesto 15:30–17:00 y cena 18:00–19:00. Horarios publicados de Zopilote discrepan; confirmar apertura. Museo cierra 15:00, no incluirlo después de esa hora.",
+        "cost": "Total para dos y carta de vinos vigente: por confirmar. La referencia anterior de terceros $360–900 para dos se conserva en cena, no como cotización ni límite aprobado; bebidas/propinas pueden elevarlo.",
         "referenceAmount": null,
         "budgetStatus": "Cena aún sin bolsa asignada, no pagada y fuera del total previsto.",
-        "transfer": "Oasis → Zopilote: referencia de ruta peatonal1.34km/18min de cálculo; planear22–27min por trayecto. Sumar tiempo del paseo y descansos. Si cansancio o condiciones no convienen, taxi con tarifa y espera por consultar.",
+        "transfer": "Oasis → Zopilote: referencia de ruta peatonal 1.34 km/18 min de cálculo; planear 22–27 min por trayecto. Sumar tiempo del paseo y descansos. Si cansancio o condiciones no convienen, taxi con tarifa y espera por consultar.",
         "parking": "Auto y equipaje en Oasis bajo condiciones acordadas; no requiere estacionamiento adicional caminando. Confirmar acceso al hotel al regresar.",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Zopilote%20Brewing%20Co%20Calle%20Davis%2013%20Loreto%20Baja%20California%20Sur",
         "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Oasis%20Loreto%20Baja%20California%20Sur&destination=El%20Zopilote%20Brewing%20Co%20Calle%20Davis%2013%20Loreto%20Baja%20California%20Sur&travelmode=walking",
@@ -3404,12 +3404,12 @@
     },
     {
       "name": "Mi Loreto · comida y paseo",
-      "note": "Cocina mexicana en el centro. Desde Oasis: 1.54 km, reservar25–30min a pie. Total para dos y apertura por confirmar.",
+      "note": "Cocina mexicana en el centro. Desde Oasis: 1.54 km, reservar 25–30 min a pie. Total para dos y apertura por confirmar.",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mi+Loreto+Restaurante+Loreto+BCS"
     },
     {
       "name": "Restaurante del Carmen · Oasis",
-      "note": "Pescado y cocina local frente al mar, sin traslado. Comida/cena publicada13:00–22:00; confirmar platos y precios. Usar la bolsa de comidas Oasis sin duplicarla.",
+      "note": "Pescado y cocina local frente al mar, sin traslado. Comida/cena publicada 13:00–22:00; confirmar platos y precios. Usar la bolsa de comidas Oasis sin duplicarla.",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante+del+Carmen+Hotel+Oasis+Loreto"
     }
   ],
@@ -3421,9 +3421,9 @@
       "offset": "-06:00",
       "title": "Salir de Aguascalientes hacia BJX",
       "location": "Aeropuerto Internacional del Bajío BJX",
-      "detail": "Salida propuesta desde origen aproximado; planear3h de traslado y30min de estacionamiento/trámites. Terminalobjetivo14:30 para vuelo16:39. Confirmar domicilio de salida y ruta.",
-      "parking": "Estacionamiento oficialBJX: provisión894por6días; confirmar tarifa, cupo y condiciones de resguardo.",
-      "source": "Plan BJX del repositorio ·02dic2026"
+      "detail": "Salida propuesta desde origen aproximado; planear 3 h de traslado y 30 min de estacionamiento/trámites. Terminalobjetivo 14:30 para vuelo 16:39. Confirmar domicilio de salida y ruta.",
+      "parking": "Estacionamiento oficialBJX: provisión 894 por 6 días; confirmar tarifa, cupo y condiciones de resguardo.",
+      "source": "Plan BJX del repositorio · 02 dic 2026"
     },
     {
       "id": "salida-paz",
@@ -3432,9 +3432,9 @@
       "offset": "-07:00",
       "title": "Salir de Plaza Doradas hacia One La Paz",
       "location": "One La Paz hotel Baja California Sur",
-      "detail": "Salida propuesta06:25; llegadaOne09:10–09:25, estacionar y dejar equipaje antes de ir al muelle. Cita10:45. Revisar ruta/clima y luz; máximo60min nocturnos, preferir menos30.",
+      "detail": "Salida propuesta 06:25; llegadaOne 09:10–09:25, estacionar y dejar equipaje antes de ir al muelle. Cita 10:45. Revisar ruta/clima y luz; máximo 60 min nocturnos, preferir menos 30.",
       "parking": "One autorizó dejar el auto; acceso temprano, equipaje y condiciones de resguardo por confirmar. MANGLE solo respaldo.",
-      "source": "Plan de salida16 del repositorio ·02dic2026"
+      "source": "Plan de salida 16 del repositorio · 02 dic 2026"
     },
     {
       "id": "salida-loreto",
@@ -3443,9 +3443,9 @@
       "offset": "-07:00",
       "title": "Salir de One rumbo a Loreto",
       "location": "Hotel Oasis Loreto Baja California Sur",
-      "detail": "Salida máxima propuesta07:15 después de desayuno temprano. Combustible en Constitución20min; baseLoreto12:05. Playas solo con margen para volver de día.",
+      "detail": "Salida máxima propuesta 07:15 después de desayuno temprano. Combustible en Constitución 20 min; baseLoreto 12:05. Playas solo con margen para volver de día.",
       "parking": "Acordar conOasis equipaje temprano, estacionamiento y continuidad de habitación; condiciones de custodia pendientes.",
-      "source": "Plan de carretera17 del repositorio ·02dic2026"
+      "source": "Plan de carretera 17 del repositorio · 02 dic 2026"
     },
     {
       "id": "salida-marina",
@@ -3454,9 +3454,9 @@
       "offset": "-07:00",
       "title": "Salir caminando de Oasis a la marina",
       "location": "Restaurante Baja Mar Marina Loreto Baja California Sur",
-      "detail": "Salida propuesta08:15; referencia913m,20–25min a pie+10min de acceso. Objetivo08:50 para cita09:00. Ruta exacta hastaBajaMar por verificar; confirmar desayuno temprano.",
-      "parking": "Auto y equipaje enOasis bajo acuerdo de resguardo; no requiere estacionamiento extra caminando.",
-      "source": "Plan18 y cita aportados por usuario ·04dic2026"
+      "detail": "Salida propuesta 08:15; referencia 913 m,20–25 min a pie+10 min de acceso. Objetivo 08:50 para cita 09:00. Ruta exacta hastaBajaMar por verificar; confirmar desayuno temprano.",
+      "parking": "Auto y equipaje en Oasis bajo acuerdo de resguardo; no requiere estacionamiento extra caminando.",
+      "source": "Plan 18 y cita aportados por usuario · 04 dic 2026"
     },
     {
       "id": "salida-sur",
@@ -3465,9 +3465,9 @@
       "offset": "-07:00",
       "title": "Salir de Oasis hacia Todos Santos y Palmita",
       "location": "Proyecto Palmita El Pescadero Baja California Sur",
-      "detail": "Salida propuesta07:15; confirmar desayuno temprano. Parada combustible/descanso enConstitución20–30min. TodosSantos13:30–14:00 solo con margen; Palmita15:00–15:30 y Mirador16:30.",
-      "parking": "Confirmar equipaje/estacionamiento enTodosSantos y acceso aPalmita. Si no hay resguardo, recortar paseo.",
-      "source": "Plan19 del repositorio ·02dic2026"
+      "detail": "Salida propuesta 07:15; confirmar desayuno temprano. Parada combustible/descanso enConstitución 20–30 min. Todos Santos 13:30–14:00 solo con margen; Palmita 15:00–15:30 y Mirador 16:30.",
+      "parking": "Confirmar equipaje/estacionamiento enTodosSantos y acceso a Palmita. Si no hay resguardo, recortar paseo.",
+      "source": "Plan 19 del repositorio · 02 dic 2026"
     },
     {
       "id": "salida-sjd",
@@ -3476,9 +3476,9 @@
       "offset": "-07:00",
       "title": "Salir de Palmita hacia SJD y Álamo",
       "location": "Alamo Los Cabos Aeropuerto Check In Julio Pimentel Green",
-      "detail": "Salida propuesta12:00. Referencia101km/83.5min de motor; reservar105–120min+30–45min para gasolina/acceso. Devolver15:00; vuelo17:58. Ubicación exacta del mostrador y traslado a terminal pendientes.",
+      "detail": "Salida propuesta 12:00. Referencia 101 km/83.5 min de motor; reservar 105–120 min+30–45 min para gasolina/acceso. Devolver 15:00; vuelo 17:58. Ubicación exacta del mostrador y traslado a terminal pendientes.",
       "parking": "DevoluciónÁlamo y traslado al aeropuerto por confirmar; no programar tour opcional sin validar sus tiempos.",
-      "source": "Plan20 del repositorio ·02dic2026"
+      "source": "Plan 20 del repositorio · 02 dic 2026"
     }
   ]
 }

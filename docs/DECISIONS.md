@@ -422,3 +422,22 @@ Autorizados. Estadooffline comprueba cachéHTML/entryJS/CSSycontroldelworker, on
 PrevisionesplannedFor:18parque260,16cena1000,19Mirador2500,20opcional4600; resto nullcompartido. Saldos porfechaactividad no afirman fechadecobro. DailyPayments enResumen/Hoy/Itinerario, separa desconocidoMirador yevita cobrarBalandrapagada. Test asegura6580saldos,10854previsionescompartidas+fechadas sin duplicación. Totales44253.18/48853.18intactos.
 
 Validación04dic:45tests/build yPages e2fa24b correctos. Browser390×844 aplicóactualizaciónPWA; OfflineStatus detectaInformaciónesencialguardada ypermiteComprobararchivos. Día18visible2880saldo+260previsión=3140. Guíademodoavión/externosvisible; checkboxprueba permanecefalse,noseafirmanavegaciónsinred nivalidaciónSafari físico. Presupuesto global sin cambios.
+
+## 2026-12-09 · Revisión integral y mejoras visuales, móviles y de rendimiento (rama `antigravity/gemini-pro-mejoras`)
+
+- **Correcciones visuales y PWA (Paquete 1)**:
+  - Selector de días en `Itinerario` corregido con `repeat(6, minmax(0, 1fr))` y etiqueta compacta `DIC`, eliminando el desbordamiento horizontal en móvil (`390 px`) y el recorte del día 20 en escritorio (`1280 px`).
+  - Contexto de apilamiento aislado (`isolation: isolate; z-index: 1`) en `.map` para que los controles de Leaflet no queden encima de la barra superior ni del menú inferior móvil.
+  - Botón flotante `Arriba` visible solo tras desplazar la página (`scrollY > 320`), evitando superposiciones al cargar.
+  - Generados íconos PNG a partir de `public/icon.svg` (`apple-touch-icon.png` 180×180, `icon-192.png`, `icon-512.png`, `favicon.ico`) e incorporados en `index.html`, manifest PWA y precaché Workbox.
+  - Actualizadas etiquetas desactualizadas en `places` (`loreto`, `oasis-map`, `coronado-map`), alerta 3 de `alamo` (Plaza Doradas ya confirmado) y prioridad visible de `La Escondida` en galería (`5`, tras archivarse Armenta), sin modificar reservas, importes ni historial. Normalizados espacios faltantes en textos activos de `src/data/trip.json` y componentes.
+- **Ergonomía móvil/escritorio y navegación por hash (Paquete 2)**:
+  - Compactado `OfflineStatus` en una barra desplegable discreta junto al aviso de huso horario (manteniendo comprobación de caché y marca manual de modo avión); `NoticesFeedback` se oculta cuando está vacío o dentro de `Mis avisos`.
+  - Reordenado `Resumen` para mostrar la portada postal arriba del pliegue; ocultada la lista duplicada de pendientes en escritorio (donde `PendingRail` ya es visible); rejillas `2×2` en resumen (`<1440 px`) y `2` columnas en `RemainingBudget`.
+  - Menú lateral agrupado en tres bloques; `src/routing.ts` sincroniza pestañas y días con el hash de la URL (`#itinerario/18`, `#galeria`, etc.) permitiendo usar el botón Atrás y compartir enlaces directos. `<details className="full-day-details">` usa `key={selected}` para restablecerse al cambiar de día.
+- **Rendimiento y elecciones compartidas (Paquete 3)**:
+  - `TripMap` y Leaflet cargados bajo demanda con `React.lazy` + `Suspense` (reduciendo el bundle inicial de `672 kB` a `510 kB` y el CSS inicial de `62 kB` a `35 kB`, conservando los chunks en el precaché PWA).
+  - Consolidados y formateados `src/style.css`, `src/baja-theme.css` y `src/main.tsx`, eliminando el bloque de tema duplicado anterior.
+  - Añadido `SharedChoicePicker` (guardado solo en `localStorage` y compartible, sin sincronizar ni alterar reservas/presupuesto) para la cena del 16 en La Paz y la mañana del domingo 20.
+- **Validación**: 47 pruebas aprobadas (`npm test`), build de producción y precaché PWA de 22 entradas (`npm run build`), más inspección visual real en navegador a `390×844` y `1280×800`. Sin cambios financieros ni modificación de reservaciones; listo en rama `antigravity/gemini-pro-mejoras` sin publicar en `main`.
+

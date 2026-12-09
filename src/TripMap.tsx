@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { MapContainer, TileLayer, CircleMarker, Popup, Polyline, useMap } from 'react-leaflet';
+import 'leaflet/dist/leaflet.css';
 import trip from './data/trip.json';
 import routes from './data/map-routes.json';
 import type { Place } from './model';

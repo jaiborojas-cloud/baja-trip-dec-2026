@@ -21,14 +21,14 @@ export function journeyEvents(trip:TripData):JourneyEvent[] {
       for(const l of r.flightLegs) {
         const id=`flight-${l.date}-${l.origin}-${l.destination}`;
         if(result.some(e=>e.id===id))continue;
-        result.push({...common,id,title:`Vuelo ${l.origin} → ${l.destination} · ambas personas`,date:l.date,at:`${l.date}T${l.departureTime}:00${l.departureOffset}`,end:`${l.date}T${l.arrivalTime}:00${l.arrivalOffset}`,location:l.origin==='BJX'?'Aeropuerto Internacional del Bajío BJX':'Aeropuerto Internacional de Los Cabos SJD',detail:`${r.note}\nSalida local ${l.departureTime} ${l.origin} UTC${l.departureOffset}; llegada local ${l.arrivalTime} ${l.destination} UTC${l.arrivalOffset}.`,balance:0,parking:l.origin==='BJX'?'BJX: provisión894por6días; confirmar tarifa y resguardo.':'Devolver Álamo15:00 y confirmar traslado a terminal.'});
+        result.push({...common,id,title:`Vuelo ${l.origin} → ${l.destination} · ambas personas`,date:l.date,at:`${l.date}T${l.departureTime}:00${l.departureOffset}`,end:`${l.date}T${l.arrivalTime}:00${l.arrivalOffset}`,location:l.origin==='BJX'?'Aeropuerto Internacional del Bajío BJX':'Aeropuerto Internacional de Los Cabos SJD',detail:`${r.note}\nSalida local ${l.departureTime} ${l.origin} UTC${l.departureOffset}; llegada local ${l.arrivalTime} ${l.destination} UTC${l.arrivalOffset}.`,balance:0,parking:l.origin==='BJX'?'BJX: provisión $894 por 6 días; confirmar tarifa y resguardo.':'Devolver Álamo 15:00 y confirmar traslado a terminal.'});
       }
     } else if(r.rentalDetails&&r.start&&r.end) {
       for(const [suffix,title,date,at] of [['pickup','Recoger SUV Álamo',r.start,r.rentalDetails.pickupAt],['return','Devolver SUV Álamo',r.end,r.rentalDetails.dropoffAt]]) {
         result.push({...common,id:`${r.id}-${suffix}`,title,date,at,location:r.rentalDetails.branch,parking:r.rentalDetails.alerts.join(' ')});
       }
     } else if(r.start&&r.time&&r.itineraryRole!=='opcional'&&['tour','comida'].includes(r.kind)) {
-      result.push({...common,id:r.id,title:r.title,date:r.start,at:`${r.start}T${r.meetingTime??r.time}:00-07:00`,parking:r.id==='espiritu'?'One autorizó dejar auto; confirmar equipaje y acceso temprano.':r.id==='loreto-tour'?'Auto y equipaje en Oasis bajo resguardo acordado. Brazaletes aparte: $260 ambos.':r.id==='mirador'?'Confirmar estacionamiento y custodia en El Mirador. Regreso a Palmita20–30min propuestos.':common.parking});
+      result.push({...common,id:r.id,title:r.title,date:r.start,at:`${r.start}T${r.meetingTime??r.time}:00-07:00`,parking:r.id==='espiritu'?'One autorizó dejar auto; confirmar equipaje y acceso temprano.':r.id==='loreto-tour'?'Auto y equipaje en Oasis bajo resguardo acordado. Brazaletes aparte: $260 ambos.':r.id==='mirador'?'Confirmar estacionamiento y custodia en El Mirador. Regreso a Palmita 20–30 min propuestos.':common.parking});
     }
   }
   return result.sort((a,b)=>Date.parse(a.at)-Date.parse(b.at));
@@ -44,7 +44,7 @@ export function eventClock(event:JourneyEvent) {
 export function manualAlarms(trip:TripData) {
   const departures=trip.navigationPlans.map(p=>({id:p.id,title:p.title,at:`${p.date}T${p.time}:00${p.offset}`,date:p.date,offset:p.offset,source:p.source}));
   const mirador=trip.closingDays.find(d=>d.date==='2026-12-19')?.steps.find(s=>s.title==='Salir hacia El Mirador');
-  if(mirador&&/^\d{2}:\d{2}/.test(mirador.time))departures.push({id:'salida-mirador',title:mirador.title,at:`2026-12-19T${mirador.time.slice(0,5)}:00-07:00`,date:'2026-12-19',offset:'-07:00',source:'Plan del19 en el repositorio; horario propuesto'});
+  if(mirador&&/^\d{2}:\d{2}/.test(mirador.time))departures.push({id:'salida-mirador',title:mirador.title,at:`2026-12-19T${mirador.time.slice(0,5)}:00-07:00`,date:'2026-12-19',offset:'-07:00',source:'Plan del 19 en el repositorio; horario propuesto'});
   return departures.sort((a,b)=>Date.parse(a.at)-Date.parse(b.at)).map(d=>({...d,alarmAt:new Date(Date.parse(d.at)-15*60000).toISOString()}));
 }
 const escapeText=(s:string)=>s.replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,');

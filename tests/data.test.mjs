@@ -67,3 +67,18 @@ test('pagos por día separan saldos, compras previstas, opcionales y bolsas comp
  assert.equal(days.reduce((s,d)=>s+d.expectedTotal,0)+d.shared.reduce((s,e)=>s+e.amount,0),10854);
  assert.deepEqual(budgetProjection(data),{paid:26819.18,confirmedBalance:6580,base:44253.18,optional:4600,withOptional:48853.18});
 });
+
+test('mapa vigente, íconos PWA iOS y textos activos coherentes con confirmaciones',()=>{
+  const loreto=data.places.find(p=>p.id==='loreto');
+  const oasisMap=data.places.find(p=>p.id==='oasis-map');
+  const coronadoMap=data.places.find(p=>p.id==='coronado-map');
+  assert.ok(!/por reservar|pendiente/i.test(loreto.description));
+  assert.ok(!/pendiente/i.test(oasisMap.statusLabel));
+  assert.ok(!/cita pendiente/i.test(coronadoMap.statusLabel));
+  assert.match(coronadoMap.statusLabel,/09:00/);
+  assert.equal(data.gallery.find(g=>g.id==='escondida').priority,'5 · candidata a omitir primero');
+  for(const icon of ['icon.svg','favicon.ico','apple-touch-icon.png','icon-192.png','icon-512.png']){
+    assert.ok(readFileSync(new URL('../public/'+icon,import.meta.url)).length>0,icon);
+  }
+});
+
